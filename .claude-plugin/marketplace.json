@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "considered",
+  "description": "Considered, a design framework for agents.",
+  "owner": { "name": "Peter Balazs Polgar" },
+  "plugins": [
+    {
+      "name": "considered",
+      "description": "A design framework for product design: one process (frame, direct, make, judge, refine), a per-project record, and accumulated guidance (jigs).",
+      "source": "./",
+      "license": "Apache-2.0",
+      "strict": false,
+      "skills": ["./considered"]
+    }
+  ]
+}

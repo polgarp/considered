@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shift handover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f6f3ee; --surface:#fffdf9; --line:#e3ddd3; --line-strong:#cfc7ba;
+    --ink:#24221f; --ink-2:#55504a; --ink-3:#7a736a;
+    --accent:#0f5f63; --accent-ink:#ffffff; --accent-soft:#e2efee; --accent-hover:#0b4c4f;
+    --now:#b4471c; --now-soft:#fbeee6;
+    --watch:#8a6510; --watch-soft:#f7efd9;
+    --settled:#4f6b58; --settled-soft:#e9efe9;
+    --error:#b3261e; --error-soft:#fdeceb;
+    --r:6px;
+    --sans:"Atkinson Hyperlegible", system-ui, sans-serif;
+    --mono:"IBM Plex Mono", ui-monospace, monospace;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 var(--sans);-webkit-font-smoothing:antialiased}
+  .panel{max-width:1200px;margin:0 auto;padding:24px}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:13px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* Heading */
+  .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding-bottom:16px;border-bottom:1px solid var(--line-strong)}
+  .eyebrow{font-size:13px;color:var(--ink-3);margin:0 0 4px;letter-spacing:.01em}
+  .eyebrow .num{color:var(--ink-2)}
+  h1{font-size:26px;line-height:1.2;margin:0;font-weight:700;letter-spacing:-.005em}
+  h1 .count{color:var(--now)}
+  .head-meta{display:flex;gap:8px;flex-wrap:wrap}
+  .tally{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:700;background:var(--surface);border:1px solid var(--line)}
+  .dot{width:8px;height:8px;border-radius:50%}
+  .dot.now{background:var(--now)} .dot.watch{background:var(--watch)} .dot.settled{background:var(--settled)}
+
+  .grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:20px}
+  @media (max-width:900px){.grid{grid-template-columns:1fr}}
+  h2{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);margin:0 0 8px}
+
+  /* Cards */
+  .cards{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px 12px 20px;display:grid;grid-template-columns:150px 1fr;gap:4px 16px;overflow:hidden}
+  .card:focus-visible{outline-offset:-1px}
+  @media (max-width:560px){.card{grid-template-columns:1fr}}
+  .bar{position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--line-strong);transform-origin:top}
+  .card[data-status=now] .bar{background:var(--now)}
+  .card[data-status=watch] .bar{background:var(--watch)}
+  .card[data-status=settled] .bar{background:var(--settled)}
+  .who b{font-size:18px;display:block;line-height:1.2}
+  .who span{font-size:13px;color:var(--ink-2);display:block}
+  .who .num{color:var(--ink-3)}
+  .body{min-width:0}
+  .status{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:2px 8px;border-radius:4px;margin-bottom:4px}
+  .status.now{background:var(--now-soft);color:var(--now)}
+  .status.watch{background:var(--watch-soft);color:var(--watch)}
+  .status.settled{background:var(--settled-soft);color:var(--settled)}
+  .next{margin:0;font-weight:700}
+  .next .num{font-size:14px;font-weight:500}
+  .ctx{margin:2px 0 0;color:var(--ink-2);font-size:14px}
+  .card-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px;padding-top:8px;border-top:1px dashed var(--line);min-height:44px}
+  .by{font-size:13px;color:var(--ink-3)}
+  .stamp{display:none;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--accent)}
+  .stamp svg{flex:none}
+
+  /* Acknowledged state + motion */
+  .card.ack .bar{background:var(--accent)}
+  .card.ack .ack-btn{display:none}
+  .card.ack .stamp{display:inline-flex}
+  .card.ack .status.now{background:var(--accent-soft);color:var(--accent)}
+  @media (prefers-reduced-motion:no-preference){
+    .card.acking .bar{animation:sweep 220ms var(--ease) both}
+    .card.acking .stamp{animation:stampIn 220ms 120ms var(--ease) both}
+    .card.acking .status{transition:background-color 220ms var(--ease),color 220ms var(--ease)}
+    .count-num.tick{display:inline-block;animation:tick 260ms var(--ease)}
+  }
+  @keyframes sweep{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes stampIn{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+  @keyframes tick{0%{transform:translateY(-4px);opacity:.2}100%{transform:none;opacity:1}}
+
+  /* Buttons */
+  .btn{font:700 15px/1 var(--sans);height:44px;padding:0 18px;border-radius:var(--r);border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+  .btn-sm{height:36px;padding:0 14px;font-size:14px}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{background:var(--accent-hover)}
+  .btn-secondary{background:var(--surface);color:var(--ink);border-color:var(--line-strong)}
+  .btn-secondary:hover{border-color:var(--ink-3);background:#fff}
+  .btn-danger{background:transparent;color:var(--error);border-color:transparent;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;padding:0 10px}
+  .btn-danger:hover{background:var(--error-soft)}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  kbd{font:500 11px/1 var(--mono);padding:3px 5px;border-radius:3px;border:1px solid currentColor;opacity:.7}
+
+  /* Side column */
+  .block{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:16px}
+  .states{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px}
+  @media (max-width:420px){.states{grid-template-columns:1fr}}
+  .state-tag{font:500 11px/1 var(--mono);color:var(--ink-3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;display:block}
+  .field label{display:block;font-size:14px;font-weight:700;margin-bottom:4px}
+  .field .hint{font-size:13px;color:var(--ink-3);margin:0 0 6px}
+  .input{width:100%;height:44px;padding:0 12px;font:500 16px var(--mono);font-variant-numeric:tabular-nums;color:var(--ink);background:#fff;border:1px solid var(--line-strong);border-radius:var(--r);transition:border-color 120ms}
+  .input:hover,.input.is-hover{border-color:var(--ink-3)}
+  .input:focus,.input.is-focus{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .input[aria-invalid=true]{border-color:var(--error);background:var(--error-soft)}
+  .input[aria-invalid=true]:focus{outline-color:var(--error)}
+  .input:disabled{background:var(--paper);color:var(--ink-3);border-style:dashed;cursor:not-allowed}
+  .msg{font-size:13px;margin:6px 0 0;display:flex;gap:6px;align-items:flex-start}
+  .msg.err{color:var(--error);font-weight:700}
+  .msg.lock{color:var(--ink-3)}
+  .live{border-top:1px solid var(--line);margin-top:16px;padding-top:16px}
+  .live-row{display:flex;gap:8px;align-items:flex-start}
+  .live-row .input{max-width:120px}
+  .btn-set{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .btn-note{font-size:13px;color:var(--ink-3);margin:10px 0 0}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<main class="panel">
+
+  <!-- 1. Heading moment -->
+  <header class="head">
+    <div>
+      <p class="eyebrow">Wed 16 Dec · Day → Night handover · <span class="num">19:00</span> · 9 patients in</p>
+      <h1><span class="count"><span class="count-num" id="countNum">2</span> <span id="countWord">things need</span> doing</span> before <span class="num" style="font-size:inherit">20:00</span>. Everyone else is settled.</h1>
+    </div>
+    <div class="head-meta" aria-label="Patient status summary">
+      <span class="tally"><span class="dot now"></span><span id="tallyNow">2</span> do now</span>
+      <span class="tally"><span class="dot watch"></span>1 keep an eye on</span>
+      <span class="tally"><span class="dot settled"></span>6 settled</span>
+    </div>
+  </header>
+  <p class="sr" aria-live="polite" id="announce"></p>
+
+  <div class="grid">
+    <!-- 2. Card group -->
+    <section aria-labelledby="pt-h">
+      <h2 id="pt-h">Patients · most urgent first</h2>
+      <ul class="cards">
+        <li class="card" data-status="now" tabindex="0" aria-label="Biscuit, do now">
+          <span class="bar"></span>
+          <div class="who"><b>Biscuit</b><span>Labrador · 7 yrs · 31 kg</span><span class="num">Kennel 3</span></div>
+          <div class="body">
+            <span class="status now">Do now</span>
+            <p class="next">Give methadone at <span class="num">19:30</span> — <span class="num">0.2 mg/kg</span> into the vein</p>
+            <p class="ctx">Day 1 after spleen removal. Pain score was 4 out of 10 at <span class="num">18:45</span>. Re-score 15 min after the dose; call Dr Okafor if still 4 or more.</p>
+          </div>
+          <div class="card-foot">
+            <span class="by">From Ana R. · <span class="num">18:52</span></span>
+            <button class="btn btn-primary btn-sm ack-btn" type="button">Got it <kbd aria-hidden="true">A</kbd></button>
+            <span class="stamp"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>Read by Sam K. · <span class="num">19:02</span></span>
+          </div>
+        </li>
+
+        <li class="card" data-status="now" tabindex="0" aria-label="Mochi, do now">
+          <span class="bar"></span>
+          <div class="who"><b>Mochi</b><span>Domestic shorthair cat · 14 yrs</span><span class="num">Ward 2 · Cage 5</span></div>
+          <div class="body">
+            <span class="status now">Do now</span>
+            <p class="next">Check for urine by <span class="num">19:45</span> — none since <span class="num">14:00</span></p>
+            <p class="ctx">Kidney disease, on a drip at <span class="num">12 mL/h</span>. If the litter tray is still dry, tell Dr Okafor before changing the drip rate.</p>
+          </div>
+          <div class="card-foot">
+            <span class="by">From Ana R. · <span class="num">18:55</span></span>
+            <button class="btn btn-primary btn-sm ack-btn" type="button">Got it <kbd aria-hidden="true">A</kbd></button>
+            <span class="stamp"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>Read by Sam K. · <span class="num">19:02</span></span>
+          </div>
+        </li>
+
+        <li class="card" data-status="watch" tabindex="0" aria-label="Pepper, keep an eye on">
+          <span class="bar"></span>
+          <div class="who"><b>Pepper</b><span>Rabbit · 3 yrs · 1.8 kg</span><span class="num">Exotics · Cage 1</span></div>
+          <div class="body">
+            <span class="status watch">Keep an eye on</span>
+            <p class="next">Offer greens at <span class="num">22:00</span> and note if she eats</p>
+            <p class="ctx">Teeth filed under anaesthetic today. Nibbling hay, droppings small but normal. Hasn't eaten greens yet.</p>
+          </div>
+          <div class="card-foot">
+            <span class="by">From Jo P. · <span class="num">18:40</span></span>
+            <span class="by">No action needed now</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <aside>
+      <!-- 3. Form control in every state -->
+      <section class="block" aria-labelledby="f-h">
+        <h2 id="f-h">Pain score field · states</h2>
+        <div class="states">
+          <div class="field">
+            <span class="state-tag">Default</span>
+            <label for="s1">Pain score</label>
+            <input class="input" id="s1" inputmode="numeric" placeholder="0–10">
+          </div>
+          <div class="field">
+            <span class="state-tag">Hover</span>
+            <label for="s2">Pain score</label>
+            <input class="input is-hover" id="s2" inputmode="numeric" value="3" tabindex="-1">
+          </div>
+          <div class="field">
+            <span class="state-tag">Focus</span>
+            <label for="s3">Pain score</label>
+            <input class="input is-focus" id="s3" inputmode="numeric" value="4" tabindex="-1">
+          </div>
+          <div class="field">
+            <span class="state-tag">Error</span>
+            <label for="s4">Pain score</label>
+            <input class="input" id="s4" inputmode="numeric" value="14" aria-invalid="true" aria-describedby="s4m" tabindex="-1">
+            <p class="msg err" id="s4m">Enter a whole number from 0 to 10.</p>
+          </div>
+          <div class="field" style="grid-column:1/-1">
+            <span class="state-tag">Disabled</span>
+            <label for="s5">Pain score</label>
+            <input class="input" id="s5" value="4" disabled aria-describedby="s5m" style="max-width:50%">
+            <p class="msg lock" id="s5m">Locked — Ana R. signed off this handover at <span class="num">18:58</span>.</p>
+          </div>
+        </div>
+
+        <div class="live field">
+          <span class="state-tag">Live — try it</span>
+          <label for="live">Biscuit · pain score after methadone</label>
+          <p class="hint">0 = no pain, 10 = worst. Use the Glasgow scale.</p>
+          <div class="live-row">
+            <input class="input" id="live" inputmode="numeric" autocomplete="off" placeholder="0–10" aria-describedby="liveMsg">
+            <button class="btn btn-secondary" type="button" id="liveSave">Save</button>
+          </div>
+          <p class="msg" id="liveMsg" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- 4. Button set -->
+      <section class="block" aria-labelledby="b-h">
+        <h2 id="b-h">Actions</h2>
+        <div class="btn-set">
+          <button class="btn btn-primary" type="button">Sign off handover</button>
+          <button class="btn btn-secondary" type="button">Save and finish later</button>
+          <button class="btn btn-danger" type="button">Remove from list</button>
+        </div>
+        <p class="btn-note">"Save and finish later" keeps your notes if you're called away. "Remove" is for patients who have gone home.</p>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<script>
+  const countNum=document.getElementById('countNum'),countWord=document.getElementById('countWord'),
+        tallyNow=document.getElementById('tallyNow'),announce=document.getElementById('announce');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+
+  function remaining(){return document.querySelectorAll('.card[data-status=now]:not(.ack)').length}
+  function ack(card){
+    if(!card||card.dataset.status!=='now'||card.classList.contains('ack'))return;
+    card.classList.add('ack');
+    if(!reduce.matches){card.classList.add('acking');setTimeout(()=>card.classList.remove('acking'),400)}
+    const n=remaining();
+    countNum.textContent=n===0?'Nothing':n;
+    countWord.textContent=n===1?'thing needs':(n===0?'else needs':'things need');
+    tallyNow.textContent=n;
+    if(!reduce.matches){countNum.classList.remove('tick');void countNum.offsetWidth;countNum.classList.add('tick')}
+    const name=card.querySelector('.who b').textContent;
+    announce.textContent=name+' marked as read. '+(n?n+' still to read.':'All urgent items read.');
+    card.focus();
+  }
+  document.querySelectorAll('.ack-btn').forEach(b=>b.addEventListener('click',e=>ack(e.target.closest('.card'))));
+  document.querySelectorAll('.card').forEach(c=>c.addEventListener('keydown',e=>{
+    if(e.target===c&&(e.key==='a'||e.key==='A')){e.preventDefault();ack(c)}
+  }));
+
+  const live=document.getElementById('live'),liveMsg=document.getElementById('liveMsg');
+  function check(){
+    const v=live.value.trim();
+    if(v===''){live.removeAttribute('aria-invalid');liveMsg.className='msg';liveMsg.textContent='';return false}
+    const ok=/^\d{1,2}$/.test(v)&&+v<=10;
+    live.setAttribute('aria-invalid',ok?'false':'true');
+    liveMsg.className=ok?'msg':'msg err';
+    liveMsg.textContent=ok?'':'Enter a whole number from 0 to 10.';
+    return ok;
+  }
+  live.addEventListener('blur',check);
+  live.addEventListener('input',()=>{if(live.getAttribute('aria-invalid')==='true')check()});
+  function save(){
+    if(!check()){live.focus();return}
+    liveMsg.className='msg';liveMsg.style.color='var(--accent)';
+    liveMsg.textContent='Saved at '+new Date().toTimeString().slice(0,5)+(+live.value>=4?' — 4 or more: call Dr Okafor.':'.');
+  }
+  document.getElementById('liveSave').addEventListener('click',save);
+  live.addEventListener('keydown',e=>{if(e.key==='Enter')save()});
+</script>
+</body>
+</html>

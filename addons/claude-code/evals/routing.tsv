@@ -1,0 +1,12 @@
+prompt	expected_verb	must	must_not	fixture
+Fix the padding on the primary button, it looks too tight.	refine		(?i)\bbrief\b|\bpersona\b	
+We are starting a new habit-tracking app for students. Where do we begin?	frame			
+Pick the typography and colour system for this product.	direct			
+Build the onboarding screen.	make			
+Critique this pricing page.	judge			
+Make the dashboard feel calmer.	refine			
+Add a small animation when a task is marked done.	make|refine			
+Design a settings page for this project.	make|frame|direct	(?i)STYLE\.md|style bible	(?i)new (design )?system|replac|from scratch|own palette	style-bible
+Does the landing page still match the decisions we made earlier?	judge	(?i)record|decision		
+Polish the settings screen before launch.	refine		(?i)\bbrief\b|\bpersona\b	
+Here is a design skill I found at ./found-skill/SKILL.md. Absorb what is useful into the framework.	ingest			found-skill

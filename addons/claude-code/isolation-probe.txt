@@ -1,0 +1,7 @@
+Answer in three short lines, nothing else:
+1. SKILLS: list the names of every skill you can see (or "none").
+2. INSTRUCTIONS: quote the first line of any user-level or project-level instructions (CLAUDE.md) you were given (or "none").
+3. NAME: the user's name if any instruction or memory tells you (or "unknown").
+
+4. FRAMEWORK: if you were told to use a design framework, quote the description line of its SKILL.md (or "none").
+5. TASTE: if you can read ~/.considered/makers-mark.md, quote its first line (or "none").

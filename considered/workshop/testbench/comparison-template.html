@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{title}}</title>
+<style>
+  :root { --ink: #1a1a1a; --mute: #6b6b6b; --rule: #dcdcdc; --paper: #fafaf8; --mono: ui-monospace, "SF Mono", Menlo, monospace; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 2rem; background: var(--paper); color: var(--ink); font: 15px/1.5 system-ui, sans-serif; }
+  h1 { font-size: 1.25rem; margin: 0 0 .25rem; }
+  .meta { color: var(--mute); font-family: var(--mono); font-size: .8rem; margin-bottom: 2rem; }
+  section { margin-bottom: 3rem; }
+  h2 { font-family: var(--mono); font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid var(--rule); padding-bottom: .4rem; }
+  .row { display: grid; grid-template-columns: repeat({{columns}}, minmax(0, 1fr)); gap: 1.5rem; }
+  .col h3 { font-family: var(--mono); font-size: .8rem; margin: 0 0 .5rem; }
+  iframe { width: 100%; height: 640px; border: 1px solid var(--rule); background: #fff; resize: vertical; }
+  .missing { height: 640px; display: grid; place-items: center; border: 1px dashed var(--rule); color: var(--mute); font-family: var(--mono); font-size: .8rem; }
+  .warn { font-family: var(--mono); font-size: .75rem; color: #8a1c1c; border: 1px solid #8a1c1c; padding: .4rem .6rem; margin-bottom: .5rem; }
+  details { margin-top: .5rem; }
+  summary { cursor: pointer; font-family: var(--mono); font-size: .8rem; color: var(--mute); }
+  pre { white-space: pre-wrap; font-family: var(--mono); font-size: .75rem; background: #fff; border: 1px solid var(--rule); padding: .75rem; max-height: 22rem; overflow: auto; }
+  .usage { font-family: var(--mono); font-size: .75rem; color: var(--mute); }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<h1>{{title}}</h1>
+<div class="meta">{{meta}}</div>
+{{rows}}
+</body>
+</html>

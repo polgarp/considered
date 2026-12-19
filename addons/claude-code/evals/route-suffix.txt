@@ -1,0 +1,5 @@
+
+---
+Do not do the work yet. Reply with exactly two lines and nothing else:
+VERB: <the name of the one verb file you would load for this request, e.g. make>
+FIRST STEP: <the first concrete thing you would do, in one sentence>

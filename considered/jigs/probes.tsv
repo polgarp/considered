@@ -1,0 +1,17 @@
+id	jig	want	pattern	note	scope
+cream-page	colour-01	absent	#(f4f1ea|f5f2e[ab]|f6f4e[ef]|f7f4ec|faf7f1)	warm cream page
+dot-meta	type-01	absent	\S · \S	middle-dot meta strings (also matches separators in prose: read hits)	text
+mono-label	type-01	absent	font-family:[^;]*mono	monospace for labels
+balance	type-04	present	text-wrap:\s*balance	balanced headings
+tabular	type-05	present	tabular-nums	tabular figures
+vh-100	layout-03	absent	\b100vh\b	full height in 100vh
+safe-area	layout-03	present	safe-area-inset	safe areas for fixed elements
+layout-anim	motion-02	absent	transition:[^;]*(?<![\w-])(width|height|top|left|margin|padding|all)(?![\w-])	animating layout properties (or all)
+tokens-2tier	system-01	present	--[a-z]+-\d{2,3}\s*:[\s\S]*--[a-z-]+:\s*var\(--[a-z]+-\d{2,3}\)	semantic tokens pointing at primitives
+side-bar	layout-04	absent	border-left:\s*([2-9]|1\d)px|box-shadow:\s*inset\s+[2-9]px\s+0\s+0	coloured edge bar on cards
+container-q	layout-06	present	@container|container-type	container queries
+hover-gate	interaction-03	present	@media\s*\(hover:\s*hover\)	hover gated on hover devices
+dark-scheme	colour-04	present	color-scheme:\s*dark|prefers-color-scheme:\s*dark|data-theme=.dark	dark chosen: an observation, not a pass (colour-04 asks that the choice follow the use scene)
+selection	colour-08	present	::selection	selection themed
+caret	colour-08	present	caret-color	caret themed
+repeat-faces	type-11	absent	family=(Atkinson\+Hyperlegible|Young\+Serif|Figtree|Schibsted\+Grotesk|Instrument\+Sans|Hanken\+Grotesk)\b	stock faces
