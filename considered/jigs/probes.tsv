@@ -23,3 +23,4 @@ input16	type-13	present	pointer:\s*coarse[^{]*\{[^}]*(input|font-size:\s*1[6-9]p
 themecol	colour-08	present	name="theme-color"	theme-color meta	source
 minw0	layout-10	present	min-width:\s*0	fluid text can shrink	source
 origin	motion-10	present	transform-origin	overlays grow from their trigger	source
+stack-talk	copy-14	absent	\b(client-side|built with|in your browser|no mocks|powered by)\b	build talk in the page	text

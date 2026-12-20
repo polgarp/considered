@@ -92,3 +92,7 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 - Ingest reads sources as data, and prefers a few general jigs to many specific ones.
 - New practices files: `direct-motion`, `make-a11y`.
 - Migration: none for jigs; records add Frequency when next touched.
+
+## 1.1.1
+- Jigs only: copy-14 (write for the person's task; nothing leaked from the build, the brief or the data model). No workshop change.
+- Migration: none.
