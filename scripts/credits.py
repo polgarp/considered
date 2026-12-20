@@ -34,17 +34,20 @@ def source_meta(history: Path, slug: str) -> tuple[str, str, str]:
 
 def render(history: Path) -> str:
     history = Path(history)
-    latest = {}
+    latest, contributors = {}, {}
     for line in (history / "ledger.md").read_text().splitlines():
         m = LEDGER_RE.match(line.strip())
         if m:
             discipline, num, outcome, sources = m.groups()
-            latest[f"{discipline}-{num}"] = (discipline, outcome, sources)
+            jid = f"{discipline}-{num}"
+            latest[jid] = (discipline, outcome)
+            if outcome in LIVE:  # every source that shaped a jig keeps its credit while the jig lives
+                contributors.setdefault(jid, set()).update(s.strip() for s in sources.split("+"))
     shaped: dict[str, set] = {}
-    for discipline, outcome, sources in latest.values():
+    for jid, (discipline, outcome) in latest.items():
         if outcome not in LIVE:
             continue
-        for slug in (s.strip() for s in sources.split("+")):
+        for slug in contributors.get(jid, ()):
             if slug and slug != "own":
                 shaped.setdefault(slug, set()).add(discipline)
     lines = ["# Credits", "",

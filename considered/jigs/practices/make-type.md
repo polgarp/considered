@@ -9,3 +9,8 @@ Check: every heading has a balanced wrap or deliberate breaks.
 Why: proportional figures shift column alignment and make numbers jump when they update.
 Not when: a single number set as display type, where proportional figures look better.
 Check: numeric columns and live-updating numbers use tabular figures.
+
+[type-13] On touch screens, set form inputs at 16px or larger.
+Why: phones zoom into smaller fields on focus and stay zoomed, so the layout breaks at the moment someone starts typing.
+Not when: surfaces used only with a mouse; dense desktop tools keep their scale.
+Check: a coarse-pointer rule sets inputs to at least 16px.

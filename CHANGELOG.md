@@ -85,3 +85,10 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 - Public launch. Considered is described as a design framework (no longer "practice"). `scripts/export.py` installs the workshop with or without the jigs (`--workshop-only`). The linter is `scripts/lint.py`; it reads a ledger only when given `--history`.
 - The owner's layer (maker's mark, records index, ledger, source reports) moved out of the skill to `~/.considered/`: updates never touch it and nothing in the repo mentions it.
 - Migration: none.
+
+## 1.1.0
+- The owner's corrections become decisions in the project's record; lasting ones are offered to the maker's mark. Decisions the owner made carry a date; reasons the designer supplied are marked inferred until confirmed.
+- direct looks at two or three real products before solving a known pattern, and each direction names the axis it varies. make fills lists across the brief's content ranges, builds variants when the system leaves a form open, and says what it couldn't check. judge plays motion slowed, sharpens a decision broken twice, and lists what held up. The brief gains Frequency; content range maximums are real limits.
+- Ingest reads sources as data, and prefers a few general jigs to many specific ones.
+- New practices files: `direct-motion`, `make-a11y`.
+- Migration: none for jigs; records add Frequency when next touched.

@@ -55,3 +55,19 @@ class TestCreditsUrl(unittest.TestCase):
         out = credits.render(history("copy-02 · add · x · 2026-12-14 · a\n", src))
         self.assertIn("- Some skill · MIT", out)
         self.assertNotIn("](unknown", out)
+
+
+class TestReframeKeepsCredit(unittest.TestCase):
+    def test_a_reframe_by_a_new_source_keeps_the_original_source(self):
+        src = dict(SRC, base="# Source: base\nType: skill · URL: https://example.com/base · Version: 1 · License: MIT · Ingested: 2026-12-15\n")
+        out = credits.render(history(
+            "layout-03 · add · base · 2026-12-15 · a\nlayout-03 · reframe · emil · 2026-12-20 · b\n", src))
+        self.assertIn("[base]", out)
+        self.assertIn("Emil", out)
+
+    def test_a_retired_jig_credits_nobody(self):
+        src = dict(SRC, base="# Source: base\nType: skill · URL: · Version: 1 · License: MIT · Ingested: 2026-12-15\n")
+        out = credits.render(history(
+            "layout-03 · add · base · 2026-12-15 · a\nlayout-03 · reframe · emil · 2026-12-20 · b\nlayout-03 · retire · own · 2027-01-02 · c\n", src))
+        self.assertNotIn("base", out)
+        self.assertNotIn("Emil", out)
