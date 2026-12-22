@@ -229,3 +229,12 @@ class TestLint(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestA11yIds(unittest.TestCase):
+    def test_discipline_names_with_digits_are_jigs(self):
+        jig = GOOD_JIG.replace("[motion-07]", "[a11y-07]").replace("Make · motion", "Make · a11y")
+        skill = make_skill({"jigs/practices/make-motion.md": None, "jigs/practices/make-a11y.md": jig,
+                            "workshop/verbs/make.md": "# make\n\n1. Load `jigs/practices/make-a11y.md`.\n"})
+        hist = Path(tempfile.mkdtemp()); (hist / "ledger.md").write_text("ID · outcome\n")
+        self.assertIn("ORPHAN", rules(skill, history=hist))

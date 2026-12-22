@@ -5,15 +5,15 @@ Why: structure is read as meaning; numbering a list that isn't a sequence, or la
 Not when: the content really is a sequence or a set that needs naming; then the device is the information.
 Check: every numbered marker sits on a real sequence; every label above content says something the content doesn't.
 
-[layout-03] Size first screens and heroes with small viewport units (`svh`) and app shells and overlays with dynamic ones (`dvh`), and keep fixed elements clear of the device's safe areas, which needs `viewport-fit=cover`.
+[layout-03] Size first screens and heroes with small viewport units (`svh`) and app shells and overlays with dynamic ones (`dvh`), and keep fixed elements clear of the device's safe areas, which needs `viewport-fit=cover`, and of the content they cover: anchors and focus land below a sticky header.
 Why: on phones `100vh` ignores the browser's toolbars and fixed bars sit under the home indicator or notch, so the layout breaks exactly where most visitors are.
 Not when: there is nothing full-height or fixed on the screen.
-Check: no `100vh` or `100vw` for full-size areas; fixed bars pad with `env(safe-area-inset-*)` and the viewport meta has `viewport-fit=cover`.
+Check: no `100vh` or `100vw` for full-size areas; fixed bars pad with `env(safe-area-inset-*)` and the viewport meta has `viewport-fit=cover`; a sticky header is matched by `scroll-padding-top`.
 
-[layout-05] Group by proximity first; use cards only for items that are equivalent and separable, and don't put a card inside a card.
+[layout-05] Group by space first, then by background, and only then by lines; keep the gap between groups clearly larger than the gaps inside them; use cards only for items that are equivalent and separable, and don't put a card inside a card.
 Why: cards are the lazy container: when everything is a card, grouping stops carrying meaning and the page reads as a kit.
 Not when: items really are separate objects the person moves, opens or compares one by one.
-Check: no nested cards; card groups contain items of the same kind.
+Check: no nested cards; card groups contain items of the same kind; gaps between groups are at least twice those inside; no stack of hairline rules doing a gap's job.
 
 [layout-06] Let components that appear at different widths respond to their container (container queries), and keep the DOM and focus order the same as the visual order when the layout rearranges.
 Why: a component sized by the viewport breaks in a sidebar; a visual reorder that the keyboard doesn't follow strands keyboard and screen-reader users.
@@ -23,9 +23,9 @@ Check: reused components use `@container`; no `order:` or grid placement that co
 [layout-10] In a row that mixes fixed and fluid parts, decide what gives way: icons, avatars, badges and trailing actions keep their size, the text shrinks and then wraps or truncates, and long unbroken strings break only where they must.
 Why: rows are built against short sample data and fail on the first long name or email, squashing the avatar or pushing the action off screen.
 Not when: a row with one part only.
-Check: fluid text columns have `min-width: 0`; fixed parts don't shrink.
+Check: fluid text columns have `min-width: 0`; fixed parts don't shrink; long strings people type (emails, links) may break anywhere.
 
 [layout-11] Choose truncation per field: wrap what identifies (names, titles), cut secondary detail at the end, cut values that differ at the end in the middle, never truncate numbers or anything people compare, and let every truncated value be read in full.
 Why: one blanket ellipsis hides the part that matters; a list of identical-looking truncated names is useless.
 Not when: content that is never longer than its space (content ranges say so).
-Check: no ellipsis on identifying fields or numbers; truncated values have a title, tooltip or detail view.
+Check: no ellipsis on identifying fields or numbers; truncated values can be read in full by keyboard and touch, not only by hovering a title.

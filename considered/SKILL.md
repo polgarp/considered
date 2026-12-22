@@ -44,7 +44,7 @@ Every verb reads the record first and writes back last; `workshop/formats/record
 - Look it up in `~/.considered/history/records.md`. No entry: ask once where the record should live, and whether the project already has a style bible or doctrine. If it does, the record points to it as upstream.
 - A small request with no record: proceed; offer to start one afterwards.
 - If you can't write where the record lives, show the entry for the user to paste.
-- The owner's corrections are decisions: an edit to your work, a value nudged until it lands, a revert, a rejected option. Record each in the project's record as a D-entry, at the level it applies to (a class of component, not one instance). Skip bugs and one-off content.
+- The owner's corrections are decisions: an edit to your work, a value nudged until it lands, a revert, a rejected option. Record each in the project's record as a D-entry, at the level it applies to (a class of component, not one instance). Skip bugs and one-off content, and the owner changing their mind about something they asked for: that is exploration, not a rule.
 - When a correction clearly holds beyond this project, offer to add it to `~/.considered/makers-mark.md`, in the owner's words, and only with their agreement.
 
 ## First run

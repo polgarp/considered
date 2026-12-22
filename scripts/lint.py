@@ -17,13 +17,13 @@ from pathlib import Path
 Problem = namedtuple("Problem", "path line rule message")
 
 WARN_RULES = {"VERSION"}
-JIG_RE = re.compile(r"^\[([a-z]+-\d{2,})\]\s+\S")
-LEDGER_RE = re.compile(r"^\[?([a-z]+-\d{2,})\]?\s*·\s*([a-z-]+)\s*·")
+JIG_RE = re.compile(r"^\[([a-z][a-z0-9]*-\d{2,})\]\s+\S")
+LEDGER_RE = re.compile(r"^\[?([a-z][a-z0-9]*-\d{2,})\]?\s*·\s*([a-z-]+)\s*·")
 LIVE_OUTCOMES = {"add", "reframe", "replace", "distill", "promote-to-stance"}
 OUTCOMES = LIVE_OUTCOMES | {"retire", "reject", "flag-gap", "hold"}
-CANON_LEDGER_RE = re.compile(r"^([a-z]+-\d{2,})\s·\s([a-z-]+)\s·\s[^·]+·\s[^·]+·\s.+$")
-ROW_CANDIDATE_RE = re.compile(r"^[\s|*\-\[]*[A-Za-z]+-\d{2,}")
-BRACKET_ID_RE = re.compile(r"\[[a-z]+-\d{2,}\]")
+CANON_LEDGER_RE = re.compile(r"^([a-z][a-z0-9]*-\d{2,})\s·\s([a-z-]+)\s·\s[^·]+·\s[^·]+·\s.+$")
+ROW_CANDIDATE_RE = re.compile(r"^[\s|*\-\[]*[A-Za-z][A-Za-z0-9]*-\d{2,}")
+BRACKET_ID_RE = re.compile(r"\[[a-z][a-z0-9]*-\d{2,}\]")
 PRACTICE_CAP = 120
 DESC_MAX = 1024
 TEMPLATE_LAYERS = {"principles", "practices", "checks", "calibrations"}

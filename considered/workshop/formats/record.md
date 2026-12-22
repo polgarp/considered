@@ -36,7 +36,7 @@ F1 · open · P1 · hierarchy: the sign-off button reads as secondary on tablet 
 F2 · resolved (2026-12-20) · P0 · error text below 4.5:1 on the tinted card
 ```
 
-Judge writes findings here with a severity (P0 blocks use or access, P1 breaks the brief, P2 weakens it, P3 polish) and, on its next pass, starts by updating their status (open, partly resolved, resolved). Refine marks a finding it worked on "addressed"; only judge calls it resolved. The list shows whether the design is converging.
+Judge writes findings here with a severity (P0 blocks use or access, and an access-floor failure is always P0: no accessible name, no visible focus, a pointer-only path, failing contrast, meaning carried by colour or motion alone, content unreachable at 320px or 200% zoom, even when a decision caused it, and then the finding is against that decision; P1 breaks the brief, P2 weakens it, P3 polish) and, on its next pass, starts by updating their status (open, partly resolved, resolved). Refine marks a finding it worked on "addressed"; only judge calls it resolved. The list shows whether the design is converging.
 
 A decision the owner made carries its date and "owner". A reason the designer supplied rather than heard is marked "(inferred)" until the owner confirms it.
 

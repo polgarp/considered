@@ -9,3 +9,9 @@ Observed: 2026-12-15 · opus (middle-dot strings in 12 of 12 cuts; monospace lab
 Why: a narrow repertoire makes unrelated products look related; the face is the cheapest place for the subject to show.
 Not when: the brand or an upstream style guide fixes the face, or the brief's needs (legibility for low vision, script coverage) narrow the choice to one of them; then say so.
 Observed: 2026-12-16 · opus (Atkinson Hyperlegible in 9 of 9 app cuts; Young Serif in 4 brand cuts; Figtree and Schibsted Grotesk recurring)
+
+[type-14] Set typographic punctuation: curly quotes and apostrophes, en dashes in ranges, a real ellipsis, non-breaking spaces where a break would strand a number or unit, and no faked bold or italic.
+Why: straight quotes and hyphen ranges are what code-written text defaults to, and they read as unedited.
+Not when: code, data or anything people copy as input.
+Check: no straight apostrophes or quotes in visible text.
+Observed: 2026-12-20 · opus (straight apostrophes in 37 of 56 testbench cuts)

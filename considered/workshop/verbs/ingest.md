@@ -42,4 +42,5 @@ When a newer workshop version exists (compare `workshop/VERSION` upstream with `
 ## Keep it lean
 
 - When the bare-model baseline shows a calibration's habit is gone, retire the calibration.
+- When a jig is loaded and the output still breaks it, move it up a rung instead of rewording it: a `Check:` line with a probe, then a calibration with `Observed:`, then a rule in `scripts/lint.py`. Writing it again changes nothing.
 - When a practices file nears its cap, run a distill pass before ingesting more.

@@ -96,3 +96,10 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 ## 1.1.1
 - Jigs only: copy-14 (write for the person's task; nothing leaked from the build, the brief or the data model). No workshop change.
 - Migration: none.
+
+## 1.2.0
+- refine chooses the cheapest fix that works and verifies every state of what changed and where a shared fix reaches. make and judge render at 320px, a wide desktop and both sides of each breakpoint, with menus and dialogs open; make replays its own motion slowed.
+- judge: a consistent convention is an inferred decision, not drift; one root cause is one finding; after a refine, check first that what held up still holds. An access-floor failure is always P0.
+- Corrections: the owner changing their mind is exploration, not a rule. Ingest: a jig that is loaded and still broken moves up a rung (Check with probe, calibration, lint) instead of being reworded.
+- New checks file `checks/a11y.md`. The lint and credits now recognise jig IDs with digits (`a11y`).
+- Migration: none for jigs.

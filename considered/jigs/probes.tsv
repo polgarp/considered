@@ -24,3 +24,8 @@ themecol	colour-08	present	name="theme-color"	theme-color meta	source
 minw0	layout-10	present	min-width:\s*0	fluid text can shrink	source
 origin	motion-10	present	transform-origin	overlays grow from their trigger	source
 stack-talk	copy-14	absent	\b(client-side|built with|in your browser|no mocks|powered by)\b	build talk in the page	text
+divaria	a11y-03	absent	<(div|span)\b(?![^>]*\brole=)[^>]*\baria-label=	label on a plain div or span	source
+skiplink	a11y-03	present	href="#(main|content)[^"]*"[^>]*>[^<]*[Ss]kip	skip link	source
+curly	type-14	absent	[A-Za-z]'[A-Za-z]	straight apostrophe	text
+scrollpad	layout-03	present	scroll-padding|scroll-margin	anchor offset under sticky header	source
+divtoken	colour-09	present	--[a-z-]*(divider|separator|rule|hairline)[a-z-]*\s*:	divider token	source

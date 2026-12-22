@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-LEDGER_RE = re.compile(r"^\[?([a-z]+)-(\d{2,})\]?\s*·\s*([a-z-]+)\s*·\s*([^·]+?)\s*·")
+LEDGER_RE = re.compile(r"^\[?([a-z][a-z0-9]*)-(\d{2,})\]?\s*·\s*([a-z-]+)\s*·\s*([^·]+?)\s*·")
 LIVE = {"add", "reframe", "replace", "distill", "promote-to-stance"}
 
 

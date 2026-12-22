@@ -71,3 +71,9 @@ class TestReframeKeepsCredit(unittest.TestCase):
             "layout-03 · add · base · 2026-12-15 · a\nlayout-03 · reframe · emil · 2026-12-20 · b\nlayout-03 · retire · own · 2027-01-02 · c\n", src))
         self.assertNotIn("base", out)
         self.assertNotIn("Emil", out)
+
+
+class TestA11yCredit(unittest.TestCase):
+    def test_a11y_jigs_are_credited(self):
+        out = credits.render(history("a11y-02 · add · emil · 2026-12-20 · a\n", SRC))
+        self.assertIn("shaped: a11y", out)
