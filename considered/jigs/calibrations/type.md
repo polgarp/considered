@@ -5,7 +5,7 @@ Why: these appear whatever the subject, so they mark the page as generated rathe
 Not when: the content is genuinely code, data or measurement (monospace), or the recorded voice chose one of them on purpose.
 Observed: 2026-12-15 · opus (middle-dot strings in 12 of 12 cuts; monospace labels in 8 of 12)
 
-[type-11] Don't reach for the faces you use on every brief (Atkinson Hyperlegible, Young Serif, Figtree, Schibsted Grotesk, Instrument Sans, Hanken Grotesk); choose a face like an object from the subject's world, in the mode's register. On operate and read surfaces a system stack or a plain workhorse face is a valid choice, as long as it's chosen.
+[type-11] Don't reach for the faces you use on every brief (Atkinson Hyperlegible, Young Serif, Figtree, Schibsted Grotesk, Instrument Sans, Hanken Grotesk); choose a face like an object from the subject's world, in the mode's register. On operate and read surfaces a system stack or a plain workhorse face is a valid choice, as long as it's chosen. Choose by construction and job, from two or three real candidates set in the brief's own words, numbers and sizes; on operate surfaces, test the look-alike characters (I l 1, O 0) at small sizes.
 Why: a narrow repertoire makes unrelated products look related; the face is the cheapest place for the subject to show.
 Not when: the brand or an upstream style guide fixes the face, or the brief's needs (legibility for low vision, script coverage) narrow the choice to one of them; then say so.
 Observed: 2026-12-16 · opus (Atkinson Hyperlegible in 9 of 9 app cuts; Young Serif in 4 brand cuts; Figtree and Schibsted Grotesk recurring)

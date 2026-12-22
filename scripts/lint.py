@@ -88,6 +88,9 @@ def check_template(skill, history=None, **_):
             for name in needed:
                 if field(lines, name) is None:
                     out.append(Problem(rel(skill, path), line, "TEMPLATE", f"[{jid}] has no '{name}:' line"))
+            for extra in lines[1:]:
+                if extra.strip() and not re.match(r"^(Why|Not when|Check|Note|Observed|Context):", extra):
+                    out.append(Problem(rel(skill, path), line, "TEMPLATE", f"[{jid}] has a line outside its fields: '{extra[:40]}'"))
     return out
 
 

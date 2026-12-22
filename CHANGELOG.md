@@ -117,3 +117,7 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 ## 1.3.2
 - Jigs only: colour from the owner's reading (colour-10; colour-04, system-01 and colour-09 reframed). Credits list a source's individual works. No workshop change.
 - Migration: none.
+
+## 1.3.3
+- Jigs only: typography from the owner's reading (type-15, new `direct-type` with type-16; type-11 and type-05 reframed; type-12 retired into type-15). The lint flags lines outside a jig's fields. No workshop change.
+- Migration: none.

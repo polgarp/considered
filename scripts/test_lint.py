@@ -100,6 +100,11 @@ class TestLint(unittest.TestCase):
                     "p1\tmotion-07\tabsent\tx\tn\tvisible\n", "p1\tmotion-07\tabsent\t(unclosed\tn\n"):
             self.assertIn("PROBE", rules(make_skill({"jigs/probes.tsv": head + bad})), bad)
 
+    def test_stray_line_in_a_jig_is_flagged(self):
+        stray = GOOD_JIG.replace("Why:", "An unlabelled sentence.\nWhy:")
+        self.assertIn("TEMPLATE", rules(make_skill({"jigs/practices/make-motion.md": stray})))
+        self.assertNotIn("TEMPLATE", rules(make_skill({})))
+
     def test_description_length(self):
         long = "---\nname: x\ndescription: " + "a" * 1025 + "\n---\n"
         self.assertIn("DESC_LEN", rules(make_skill({"SKILL.md": long})))

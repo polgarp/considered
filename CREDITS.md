@@ -49,5 +49,39 @@ Ideas in this framework came from these sources, rewritten in its own voice. Tha
   - [The Case for Monochrome Data Visualization](https://medium.com/design-bootcamp/the-case-for-monochrome-data-visualization-53d2c90c6eb8) · Kay
   - [Flexoki](https://stephango.com/flexoki) · Steph Ango
   - [Why Cancel Buttons Should Never Have a Color](https://uxmovement.com/buttons/why-cancel-buttons-should-never-have-a-color/) · UX Movement
+- Reading on typography · each article's own; ideas only, rewritten · shaped: type
+  - [The typography of dates, times, & filenames](https://designdebt.club/the-typography-of-dates-times-filenames/) · Dale de Silva
+  - [The essential guide to matching icons with typefaces](https://blog.streamlinehq.com/choosing-the-perfect-icons-for-your-typeface/) · unknown
+  - [Uniwidth typefaces for interface design](https://uxdesign.cc/uniwidth-typefaces-for-interface-design-b6e8078dc0f7) · Lisa Staudinger
+  - [The Magic Polygon: How to define type sizes, widths and spaces](https://www.fontshop.com/content/magic-polygon) · Ferdinand Ulrich
+  - [Sources for free and paid quality fonts for web and app design](https://pimpmytype.com/free-quality-fonts/) · Oliver Schöndorfer
+  - [Why is Vertical Rhythm an Important Typography Practice?](https://zellwk.com/blog/why-vertical-rhythms/) · Zell Liew
+  - [The New Wave of Indian Type](https://design.google/library/new-wave-indian-type-design/) · Google Fonts
+  - [How the Web Became Unreadable](https://www.wired.com/2016/10/how-the-web-became-unreadable/) · Kevin Marks
+  - [How I Choose Typefaces](https://danmall.com/posts/how-i-choose-typefaces/) · Dan Mall
+  - [8-Point Grid: Typography On The Web](https://medium.freecodecamp.org/8-point-grid-typography-on-the-web-be5dc97db6bc) · Elliot Dahl
+  - [FontCrafter](https://arcade.pirillo.com/fontcrafter.html) · Chris Pirillo
+  - [Hershey Noailles](http://hershey-noailles.luuse.io/www/) · unknown
+  - [Fontastic Space](https://fontastic.space/) · unknown
+  - [Font Matrix – See & Pair Typefaces Like Never Before](https://pimpmytype.com/font-matrix/) · Oliver Schöndorfer, Pimp my Type
+  - [Getting Started with Typeface Design](https://jonathanhoefler.com/articles/getting-started-with-typeface-design) · Jonathan Hoefler
+  - [A short history of body copy sizes on the Web](https://fvsch.com/body-copy-sizes) · Florens Verschelde
+  - [The typographic scale](http://spencermortensen.com/articles/typographic-scale/) · Spencer Mortensen
+  - [The 3 secrets to Font Pairing](https://maketypework.com/the-3-secrets-to-font-pairing/) · Jake, Make Type Work
+  - [All you need is 5 fonts](https://betterwebtype.com/all-you-need-is-5-fonts/) · Matej Latin
+  - [System fonts don't have to be ugly](https://iainbean.com/posts/2021/system-fonts-dont-have-to-be-ugly/) · Iain Bean
+  - [Improving the Typography of the iOS clock](https://pimpmytype.com/ios-clock/) · Oliver Schöndorfer, Pimp my Type
+  - [Using emoji on the web](https://fullystacked.net/posts/using-emoji-on-the-web/) · unknown
+  - [Icon transcendence: customizing icons to complement fonts](https://evilmartians.com/chronicles/icon-transcendence-customizing-icons-to-complement-fonts) · unknown
+  - [Typography for User Interfaces](https://viljamis.com/2016/typography-for-user-interfaces/) · Viljami Salminen
+  - [Choosing Fonts for Your Data Visualization](https://medium.com/nightingale/choosing-a-font-for-your-data-visualization-2ed37afea637) · unknown
+  - [8 micro tips for remarkably better typography](https://betterwebtype.com/8-tips-for-remarkably-better-typography/) · Matej Latin
+  - [8 more micro tips for remarkably better typography](https://betterwebtype.com/8-more-tips-for-remarkably-better-typography/) · Matej Latin
+  - [Alternatives to Using Pure Black (#000000) for Text and Backgrounds](https://uxplanet.org/alternatives-to-using-pure-black-000000-for-text-and-backgrounds-54ef0e733cdb) · Dmitry Sergushkin
+  - [Readability: The Optimal Line Length](https://baymard.com/blog/line-length-readability) · unknown
+  - [Font size is useless; let's fix it](https://tonsky.me/blog/font-size/) · Nikita Prokopov
+  - [To choose the right typeface, look at its x-height](https://blog.prototypr.io/to-choose-the-right-typeface-look-at-its-x-height-instead-d5ef0967d09c) · Ricardo Magalhães
+  - [Ligatures in programming fonts: hell no](https://practicaltypography.com/ligatures-in-programming-fonts-hell-no.html) · Matthew Butterick
+  - [Optical vs. Mathematical Alignment](https://pangrampangram.com/blogs/journal/optical-vs-mathematical-alignment) · Edde Desjardins
 - [Taste Skill (Leonxlnx)](https://github.com/Leonxlnx/taste-skill) · MIT · shaped: a11y, brand, copy, stance
 - [Web Interface Guidelines (Vercel)](https://github.com/vercel-labs/web-interface-guidelines) · MIT · shaped: colour, layout
