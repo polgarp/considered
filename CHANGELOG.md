@@ -113,3 +113,7 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 ## 1.3.1
 - Jigs only: Check lines for color-scheme on dark surfaces and contained overlay scroll (from Vercel's Web Interface Guidelines). No workshop change.
 - Migration: none.
+
+## 1.3.2
+- Jigs only: colour from the owner's reading (colour-10; colour-04, system-01 and colour-09 reframed). Credits list a source's individual works. No workshop change.
+- Migration: none.

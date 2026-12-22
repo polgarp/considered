@@ -32,6 +32,22 @@ def source_meta(history: Path, slug: str) -> tuple[str, str, str]:
     return title, url, lic
 
 
+def works(history: Path, slug: str) -> list[str]:
+    """Works listed under '## Works' in a source report: '- title · author · url'."""
+    report = history / "sources" / f"{slug}.md"
+    if not report.exists():
+        return []
+    m = re.search(r"^## Works\n(.*?)(?=^## |\Z)", report.read_text(), re.M | re.S)
+    out = []
+    for line in (m.group(1).splitlines() if m else []):
+        parts = [x.strip() for x in line.lstrip("- ").split("·")]
+        if len(parts) >= 2 and line.startswith("- "):
+            title, author = parts[0], parts[1]
+            url = parts[2] if len(parts) > 2 and parts[2].startswith("http") else ""
+            out.append(f"  - [{title}]({url}) · {author}" if url else f"  - {title} · {author}")
+    return out
+
+
 def render(history: Path) -> str:
     history = Path(history)
     latest, contributors = {}, {}
@@ -57,6 +73,7 @@ def render(history: Path) -> str:
         name = f"[{title}]({url})" if url else title
         extra = f" · {lic}" if lic else ""
         lines.append(f"- {name}{extra} · shaped: {', '.join(sorted(shaped[slug]))}")
+        lines += works(history, slug)
     if not shaped:
         lines.append("- None yet.")
     return "\n".join(lines) + "\n"

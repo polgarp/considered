@@ -9,5 +9,45 @@ Ideas in this framework came from these sources, rewritten in its own voice. Tha
 - [Impeccable (Paul Bakaus)](https://github.com/pbakaus/impeccable) · Apache-2.0 · shaped: colour, interaction, layout, motion, system, type, ux
 - [LLM UI Smells (birep)](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · public domain · shaped: copy
 - no-ai-slop (Peter Yang) · MIT · shaped: copy
+- Reading on colour · each article's own; ideas only, rewritten · shaped: colour, system
+  - [A detailed guide to colors in data vis style guides](https://www.datawrapper.de/blog/colors-for-data-vis-style-guides) · Lisa Charlotte Muth
+  - [The Underestimated Power Of Color In Mobile App Design](https://www.smashingmagazine.com/2017/01/underestimated-power-color-mobile-app-design/) · Nick Babich
+  - [Color in UI Design: A (Practical) Framework](https://marvelapp.com/blog/color-ui-design-practical-framework/) · Erik D. Kennedy
+  - [A Simple Web Developer's Guide To Color](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/) · Laura Elizabeth
+  - [Your Friendly Guide to Colors in Data Visualisation](https://blog.datawrapper.de/colorguide/) · Lisa Charlotte Rost
+  - [Does Your Product Actually Need Dark Mode?](https://www.commandbar.com/blog/dark-mode-considerations) · Cristina Bunea
+  - [OK, OKLCH: a color picker made to help think perceptively](https://evilmartians.com/chronicles/oklch-a-color-picker-made-to-help-think-perceptively) · Evil Martians
+  - [Accessibility: Improving The UX For Color-Blind Users](https://www.smashingmagazine.com/2016/06/improving-ux-for-color-blind-users/) · Adam Silver
+  - [How to create Dark mode for your designs in Figma](https://uxdesign.cc/how-to-create-dark-mode-for-your-designs-in-figma-f9dd28cf87c) · Rafael Sepeda
+  - [How to create a color ramp used in design systems](https://uxdesign.cc/how-to-create-a-color-ramp-used-in-design-systems-2edd5b93854c) · Katie Cooper
+  - [Building Your Color Palette](https://refactoringui.com/previews/building-your-color-palette/) · Refactoring UI
+  - [Accessible but never boring (Part 1)](https://medium.com/transferwise-design/accessible-but-never-boring-part-1-ec8222f1f364) · Stephanie Smith
+  - [Link colors and the rule of tincture](https://tess.oconnor.cx/2023/10/heraldic-link-colors) · Theresa O'Connor
+  - [The 12-bit rainbow palette](https://iamkate.com/data/12-bit-rainbow/) · Kate Morley
+  - [How to generate color palettes for design systems](https://mattstromawn.com/writing/generating-color-palettes/) · Matt Ström-Awn
+  - [Dark Mode: How Users Think About It and Issues to Avoid](https://www.nngroup.com/articles/dark-mode-users-issues/) · Nielsen Norman Group
+  - [Okay, Color Spaces](https://ericportis.com/posts/2024/okay-color-spaces/) · Eric Portis
+  - [How to pick more beautiful colors for your data visualizations](https://www.datawrapper.de/blog/beautifulcolors) · Lisa Charlotte Muth
+  - [Color Tools And Resources](https://www.smashingmagazine.com/2021/07/color-tools-resources/) · Cosima Mielke
+  - [Naming colors in design systems](https://adobe.design/stories/design-for-scale/naming-colors-in-design-systems) · Jess Sattell
+  - [Color in Design Systems](https://medium.com/eightshapes-llc/color-in-design-systems-a1c80f65fa3) · Nathan Curtis
+  - [Color within Constraints](https://medium.com/tap-to-dismiss/color-within-constraints-d6f777a3b72d) · Linzi Berry
+  - [The tortuous journey of enhancing our color palette](https://medium.com/doctolib/the-tortuous-journey-of-enhancing-our-color-palette-4616b5b9c43e) · Jérôme Benoit
+  - [The One Color Decision That Makes a UI Look Expensive](https://blog.stackademic.com/color-decision-premium-ui-design-d6890efe11ba) · Usman Writes
+  - [Color for brand designers working with product teams](https://uxdesign.cc/color-for-brand-designers-working-with-product-teams-3a0edb7b3cb9) · Katie Cooper
+  - [What are OKLCH colors?](https://jakub.kr/components/oklch-colors) · Jakub Krehel
+  - [6 Tips to Make Better Dark Theme](https://uxmisfit.com/2020/09/14/ui-tutorial-6-tips-to-make-better-dark-theme/) · UX Misfit
+  - [Color Spaces](https://ciechanow.ski/color-spaces/) · Bartosz Ciechanowski
+  - [Color for the Color-challenged](https://ferdychristant.com/color-for-the-color-challenged-884c7aa04a56) · Ferdy Christant
+  - [How to create a color palette for design systems](https://imperavi.com/blog/how-to-create-a-color-palette-for-design-systems/) · Alex Baranov
+  - [Color Psychology in UI Design: How Color Shapes User Behavior](https://palettevault.github.io/blog/color-psychology-ui-design/) · Palette Vault
+  - [Designing accessible color systems](https://stripe.com/blog/accessible-color-systems) · Daryl Koopersmith, Wilson Miner
+  - [Visual design rules you can safely follow every time](https://anthonyhobday.com/sideprojects/saferules/) · Anthony Hobday
+  - [Alternatives to Using Pure Black (#000000) for Text and Backgrounds](https://uxplanet.org/alternatives-to-using-pure-black-000000-for-text-and-backgrounds-54ef0e733cdb) · Dmitry Sergushkin
+  - [Building a Color Palette Framework](https://medium.com/sketch-app-sources/building-a-color-palette-framework-96dbda541c2e) · Rahul Chakraborty
+  - [How to start making pixel art #6](https://medium.com/pixel-grimoire/how-to-start-making-pixel-art-6-a74f562a4056) · Pedro Medeiros
+  - [The Case for Monochrome Data Visualization](https://medium.com/design-bootcamp/the-case-for-monochrome-data-visualization-53d2c90c6eb8) · Kay
+  - [Flexoki](https://stephango.com/flexoki) · Steph Ango
+  - [Why Cancel Buttons Should Never Have a Color](https://uxmovement.com/buttons/why-cancel-buttons-should-never-have-a-color/) · UX Movement
 - [Taste Skill (Leonxlnx)](https://github.com/Leonxlnx/taste-skill) · MIT · shaped: a11y, brand, copy, stance
 - [Web Interface Guidelines (Vercel)](https://github.com/vercel-labs/web-interface-guidelines) · MIT · shaped: colour, layout
