@@ -30,3 +30,4 @@ curly	type-14	absent	[A-Za-z]'[A-Za-z]	straight apostrophe	text
 scrollpad	layout-03	present	scroll-padding|scroll-margin	anchor offset under sticky header	source
 divtoken	colour-09	present	--[a-z-]*(divider|separator|rule|hairline)[a-z-]*\s*:	divider token	source
 house-voice	copy-16	absent	(spend (a|your) (saturday|weekend)|hands in (the )?clay|wobbly (bowl|mug|pot)|come and (make|throw))	house voice in the page	text
+overscroll	layout-03	present	overscroll-behavior	overlay scroll contained	source

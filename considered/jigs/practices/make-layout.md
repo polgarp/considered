@@ -8,7 +8,7 @@ Check: every numbered marker sits on a real sequence; every label above content 
 [layout-03] Size first screens and heroes with small viewport units (`svh`) and app shells and overlays with dynamic ones (`dvh`), and keep fixed elements clear of the device's safe areas, which needs `viewport-fit=cover`, and of the content they cover: anchors and focus land below a sticky header.
 Why: on phones `100vh` ignores the browser's toolbars and fixed bars sit under the home indicator or notch, so the layout breaks exactly where most visitors are.
 Not when: there is nothing full-height or fixed on the screen.
-Check: no `100vh` or `100vw` for full-size areas; fixed bars pad with `env(safe-area-inset-*)` and the viewport meta has `viewport-fit=cover`; a sticky header is matched by `scroll-padding-top`.
+Check: no `100vh` or `100vw` for full-size areas; fixed bars pad with `env(safe-area-inset-*)` and the viewport meta has `viewport-fit=cover`; a sticky header is matched by `scroll-padding-top`; a scrolling overlay contains its scroll (`overscroll-behavior: contain`).
 
 [layout-05] Group by space first, then by background, and only then by lines; keep the gap between groups clearly larger than the gaps inside them; use cards only for items that are equivalent and separable, and don't put a card inside a card.
 Why: cards are the lazy container: when everything is a card, grouping stops carrying meaning and the page reads as a kit.

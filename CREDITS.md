@@ -10,3 +10,4 @@ Ideas in this framework came from these sources, rewritten in its own voice. Tha
 - [LLM UI Smells (birep)](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · public domain · shaped: copy
 - no-ai-slop (Peter Yang) · MIT · shaped: copy
 - [Taste Skill (Leonxlnx)](https://github.com/Leonxlnx/taste-skill) · MIT · shaped: a11y, brand, copy, stance
+- [Web Interface Guidelines (Vercel)](https://github.com/vercel-labs/web-interface-guidelines) · MIT · shaped: colour, layout

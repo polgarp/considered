@@ -109,3 +109,7 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 - judge scrolls the whole page, looking every half screen, and looks at each picture on its own.
 - New: `direct-brand` practices, `calibrations/copy.md`, and the first stance, `jigs/stances/calm-film.md`.
 - Migration: none for jigs.
+
+## 1.3.1
+- Jigs only: Check lines for color-scheme on dark surfaces and contained overlay scroll (from Vercel's Web Interface Guidelines). No workshop change.
+- Migration: none.
