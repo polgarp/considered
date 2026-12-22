@@ -103,3 +103,9 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 - Corrections: the owner changing their mind is exploration, not a rule. Ingest: a jig that is loaded and still broken moves up a rung (Check with probe, calibration, lint) instead of being reworded.
 - New checks file `checks/a11y.md`. The lint and credits now recognise jig IDs with digits (`a11y`).
 - Migration: none for jigs.
+
+## 1.3.0
+- direct: each direction's samples include a hero line and an error message in its voice; on persuade surfaces it names the category default and the one element only this client could have; picture language joins the system.
+- judge scrolls the whole page, looking every half screen, and looks at each picture on its own.
+- New: `direct-brand` practices, `calibrations/copy.md`, and the first stance, `jigs/stances/calm-film.md`.
+- Migration: none for jigs.

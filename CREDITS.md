@@ -9,3 +9,4 @@ Ideas in this framework came from these sources, rewritten in its own voice. Tha
 - [Impeccable (Paul Bakaus)](https://github.com/pbakaus/impeccable) · Apache-2.0 · shaped: colour, interaction, layout, motion, system, type, ux
 - [LLM UI Smells (birep)](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · public domain · shaped: copy
 - no-ai-slop (Peter Yang) · MIT · shaped: copy
+- [Taste Skill (Leonxlnx)](https://github.com/Leonxlnx/taste-skill) · MIT · shaped: a11y, brand, copy, stance

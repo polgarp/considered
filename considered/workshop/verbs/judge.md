@@ -5,7 +5,7 @@ Use for critique, review, audit, and "does it still match what we decided".
 Fresh eyes: self-review is weak for design. Where the harness can run a separate agent or a fresh context, run judge there with only the record, the output and this file.
 
 1. Read the record: brief (including the surface's mode), upstream, stance, decisions, and earlier findings. Start by updating each earlier finding's status: open, partly resolved, resolved. After a refine, first check that what held up last time still holds (names, focus, reduced-motion rules, tokens).
-2. Look at the real output, rendered at 320px, a wide desktop and both sides of each breakpoint the project uses, with its menus and dialogs open, not only the code. Play motion slowed and interrupt it where you can. Say what you couldn't judge.
+2. Look at the real output, rendered at 320px, a wide desktop and both sides of each breakpoint the project uses, with its menus and dialogs open, not only the code. Scroll it top to bottom, looking every half screen, and look at each picture cropped on its own. Play motion slowed and interrupt it where you can. Say what you couldn't judge.
 3. Drift: compare against Decisions and Upstream. A departure without a D-entry is a finding, but a convention the project follows consistently is an inferred decision, not drift; the same thing done two ways is the finding. When the same decision is broken a second time, propose a sharper D-entry with the value or token that would have prevented it.
 4. Run `jigs/checks/<discipline>.md` for the disciplines in play, and look for the habits named in `jigs/calibrations/<discipline>.md`.
 5. Critique against the brief: does it serve the persona and the goal? Hierarchy, clarity, states, copy, accessibility.
