@@ -121,3 +121,7 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 ## 1.3.3
 - Jigs only: typography from the owner's reading (type-15, new `direct-type` with type-16; type-11 and type-05 reframed; type-12 retired into type-15). The lint flags lines outside a jig's fields. No workshop change.
 - Migration: none.
+
+## 1.3.4
+- Jigs only: interface copy from the owner's reading (copy-17 released and widened; copy-02, copy-03 and system-01 reframed). No workshop change.
+- Migration: none.

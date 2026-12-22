@@ -49,6 +49,58 @@ Ideas in this framework came from these sources, rewritten in its own voice. Tha
   - [The Case for Monochrome Data Visualization](https://medium.com/design-bootcamp/the-case-for-monochrome-data-visualization-53d2c90c6eb8) · Kay
   - [Flexoki](https://stephango.com/flexoki) · Steph Ango
   - [Why Cancel Buttons Should Never Have a Color](https://uxmovement.com/buttons/why-cancel-buttons-should-never-have-a-color/) · UX Movement
+- Reading on interface copy · each article's own; ideas only, rewritten · shaped: copy, system
+  - [Slack Copywriting: What They Say to 9.6 Million Pageviews Every Month](https://medium.com/swlh/slack-copywriting-what-they-say-to-9-6-million-pageviews-every-month-4351888f1c2c) · Herbert Lui
+  - [Testing Content](https://alistapart.com/article/testing-content/) · Angela Colter
+  - [Naming colors in design systems](https://adobe.design/stories/design-for-scale/naming-colors-in-design-systems) · Jess Sattell
+  - [Naming design tokens (UX Collective)](https://uxdesign.cc/naming-design-tokens-9454818ed7cb) · unknown in clip; likely Lukas Oppermann, confirm
+  - [13 Copywriting Tools For More Effective Writing](https://uxstudioteam.com/ux-blog/copywriting-tools/) · Dorka Kardos-Latif
+  - [The Decision You Make on Day One That Determines Whether Your Token System Survives Year Two](https://pixicstudio.medium.com/semantic-design-token-naming-that-survives-scale-af514ad4d521) · Usman Writes
+  - [How to Write Email Copy That Works (Without Being a Professional Writer)](https://www.campaignmonitor.com/blog/email-marketing/2019/06/how-to-write-email-copy-that-works-without-being-a-professional-writer/) · Amit Jain
+  - [A Practical Guide To Naming Things](https://www.smashingmagazine.com/2026/10/how-name-things/) · Vitaly Friedman
+  - [The Art of Voice and Tone in UX Writing](https://uxwritinghub.com/ux-writing-voice-and-tone/) · unknown
+  - [Stop Shaming Your Users for Micro Conversions](https://www.nngroup.com/articles/shaming-users/) · unknown in clip, check
+  - [185+ Action Verbs That'll Make Your Resume Shine](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) · The Muse editors
+  - [How to title your blog post or whatever](https://dynomight.net/titles/) · dynomight
+  - [10 Design Heuristics in UX Writing](https://uxwritinghub.com/10-design-heuristics-in-ux-writing/) · unknown
+  - [How To Test And Measure Content In UX](https://smart-interface-design-patterns.com/articles/content-testing/) · unknown in clip; likely Vitaly Friedman, confirm
+  - [The microcopyist: cancellation, confirmation, conflagration](https://uxdesign.cc/the-microcopyist-cancellation-confirmation-conflagration-8a6047a4cf9) · unknown; quotes Andrew Schmidt and Michael Strickland
+  - [How To Improve Your Microcopy: UX Writing Tips For Non-UX Writers](https://www.smashingmagazine.com/2024/06/how-improve-microcopy-ux-writing-tips-non-ux-writers/) · Irina Silyanova
+  - [Designing Better Error Messages UX](https://www.smashingmagazine.com/2022/08/error-messages-ux-design/) · Vitaly Friedman
+  - [The Language of Modular Design](https://alistapart.com/article/language-of-modular-design) · Alla Kholmatova
+  - [Reimagining a Token Taxonomy](https://medium.com/eightshapes-llc/reimagining-a-token-taxonomy-462d35b2b033) · Nathan Curtis
+  - [Onym (naming guide)](https://guide.onym.co/) · unknown
+  - [The Hawaii Missile Alert Culprit: Poorly Chosen File Names](https://articles.uie.com/the-hawaii-missile-alert-culprit-poorly-chosen-file-names/) · Jared M. Spool
+  - [GDPR as a mindset: Challenges of UX and microcopy (part 1)](https://blog.prototypr.io/gdpr-as-a-mindset-challenges-of-ux-and-microcopy-part-1-7f68cb9fc3c9) · Kinneret Yifrah
+  - [When life gives you lemons, write better error messages](https://wix-ux.com/when-life-gives-you-lemons-write-better-error-messages-46c5223e1a2f) · Jenni Nadler
+  - [The role of UX writing in design ethics](https://medium.com/dropbox-design/the-role-of-ux-writing-in-design-ethics-e9cbb456234c) · Andrea Drugay
+  - [Error-Message Guidelines](https://www.nngroup.com/articles/error-message-guidelines/) · Tanner Kohler, NN/g
+  - [Best Practices For Naming Design Tokens, Components And Variables](https://www.smashingmagazine.com/2024/05/naming-best-practices/) · Cosima Mielke
+  - [How to Name Your App](https://simplysecure.org/blog/how-to-name-your-app) · Ame Elliott
+  - [How to write (actually) good job descriptions](https://interviewing.io/blog/how-to-write-good-job-descriptions) · Aline Lerner
+  - [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98) · John Saito
+  - [Is this my interface or yours?](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256) · John Saito
+  - [Writing with respect](https://uxdesign.cc/writing-with-respect-fb3d9604a374) · Nick DiLallo
+  - [The Handy List of Human Words](https://medium.com/curiosity-by-design/the-handy-list-of-human-words-a70f13dde55e) · unknown
+  - [Micro-editing redundant words](https://sketchplanations.com/redundant-words) · Jono Hey
+  - [Finding Language/Market Fit: How to Make Customers Feel Like You've Read Their Minds](https://review.firstround.com/finding-language-market-fit-how-to-make-customers-feel-like-youve-read-their-minds) · Matt Lerner
+  - [Naming Tokens in Design Systems](https://medium.com/eightshapes-llc/naming-tokens-in-design-systems-9e86c7444676) · Nathan Curtis
+  - [We Value Your Privacy (At About $0.50): Dark Patterns in UI Copy](https://prototypr.io/post/we-value-your-privacy-at-about-0-50-dark-patterns-in-ui-copy/) · unknown
+  - [How To Write Inspiring Job Descriptions For UX](https://www.smashingmagazine.com/2015/11/writing-inspiring-job-descriptions-for-ux/) · Jay Kaufmann
+  - [Copy Docs: Make Your Microcopy Full And Consistent, And Maintain It](https://www.smashingmagazine.com/2020/11/copy-docs-microcopy/) · Valeriia Panina
+  - [Content Inventory and Auditing 101](https://www.nngroup.com/articles/content-audits/) · unknown
+  - [Testing Content with Users](https://www.nngroup.com/articles/testing-content-websites/) · Kate Moran
+  - [Indeed's Design Principles and How We Made Them](https://indeed.design/article/indeeds-design-principles-and-how-we-made-them) · Sam Burger
+  - [Error Messages Are an Anti-Pattern](https://www.uxmatters.com/mt/archives/2015/11/error-messages-are-an-anti-pattern.php) · Steven Hoober
+  - [A to Z of UX Writing for Product Managers & Designers](https://xplainerr.substack.com/p/a-to-z-of-ux-writing-for-product) · unknown
+  - [How to write a great error message](https://medium.com/@thomasfuchs/how-to-write-an-error-message-883718173322) · Thomas Fuchs
+  - [The technical side of UX Writing](https://uxwritinghub.com/the-technical-side-of-ux-writing/) · Gil Bouhnick
+  - [The anatomy of a people-first job ad](https://blog.peoplefirstjobs.com/the-anatomy-of-a-people-first-job-ad/) · unknown
+  - [Error states deserve more attention in product and design](https://javascript.plainenglish.io/error-state-ux-design-best-practices-for-forms-3479a9ab096d) · Usman Writes
+  - [Design words with data](https://medium.com/dropbox-design/design-words-with-data-fe3c525994e7) · John Saito
+  - [How to Write Microcopy That Improves the User Experience](https://blog.mozilla.org/ux/2020/11/how-to-write-microcopy-that-improves-the-user-experience/) · Betsy Mikel
+  - [A Guide to 'My' and 'Your' in UX Writing and Content Design](https://uxwritinghub.com/my-and-your-in-ux-writing/) · unknown
+  - [How to Test Your UX Copy (UX Knowledge Piece Sketch #19)](https://uxknowledgebase.com/how-to-test-your-ux-copy-ux-knowledge-piece-sketch-19-774eb67f3ad9) · Krisztina Szerovay
 - Reading on typography · each article's own; ideas only, rewritten · shaped: type
   - [The typography of dates, times, & filenames](https://designdebt.club/the-typography-of-dates-times-filenames/) · Dale de Silva
   - [The essential guide to matching icons with typefaces](https://blog.streamlinehq.com/choosing-the-perfect-icons-for-your-typeface/) · unknown

@@ -33,3 +33,4 @@ house-voice	copy-16	absent	(spend (a|your) (saturday|weekend)|hands in (the )?cl
 overscroll	layout-03	present	overscroll-behavior	overlay scroll contained	source
 oklch	system-01	present	oklch\(	perceptual ramps	source
 alphatint	system-01	absent	rgba\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*,\s*0?\.[0-9]+\s*\)	tints made with opacity (read hits: shadows and scrims are fine)	source
+announce	copy-17	absent	\b(please note|simply|just click|successfully)\b	words that only announce	text
