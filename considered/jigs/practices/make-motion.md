@@ -15,7 +15,17 @@ Why: slower feedback feels like lag; a duration that matches how far and how muc
 Not when: the motion explains a larger change of place (a sheet arriving, a page turning) that needs its own timing.
 Check: acknowledgements (hover, press) are 150 ms or less and routine state changes 300 ms or less; no exit is slower than its entrance.
 
-[motion-10] Let motion say where things come from: menus and popovers grow from their trigger, things leave the way they came, and moving forward and back go in opposite directions.
+[motion-10] Let motion tell the truth about structure: menus and popovers grow from their trigger, things leave the way they came, moving forward and back go in opposite directions, things that move together belong together, and what slides over sits above.
 Why: when origin and direction match the cause, people read what happened without thinking; a menu that swells from its own centre has come from nowhere.
 Not when: centred dialogs and sheets, which belong to the page rather than to a trigger.
 Check: anchored overlays set `transform-origin` towards their trigger.
+
+[motion-09] Give the one authored moment an idea: take it from the product's own objects (what the subject does when it is used), place it at the end of the main task, stage it by importance (what stays leads, the rest follows or simply goes), and let it end in the real, usable state.
+Why: a borrowed flourish (a button that morphs into a tick) is the category default and stops delighting once everyone has it; a moment drawn from the product says something only it could say, and ending in the usable state means it never stands between the person and the next step.
+Not when: operate surfaces and frequent actions (motion-01); there the moment is a quiet confirmation.
+Check: the record names the idea and its source; the moment stays within motion-03's durations for an authored moment and ends with the interface ready to use.
+
+[motion-11] Motion the person drives follows their input and can be reversed at any point: anything that can be triggered again uses a transition between two states, the state changes on the click rather than when the animation ends, and a closing overlay stops catching clicks at once.
+Why: keyframes restart and jump when someone clicks twice; making people wait for an animation is the product being slow.
+Not when: a one-off payoff after the person has committed (a confirmation, a first visit) may run once as keyframes.
+Check: toggles, menus and dialogs animate with transitions; a closing overlay gets `pointer-events: none`.

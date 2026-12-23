@@ -101,6 +101,57 @@ Ideas in this framework came from these sources, rewritten in its own voice. Tha
   - [How to Write Microcopy That Improves the User Experience](https://blog.mozilla.org/ux/2020/11/how-to-write-microcopy-that-improves-the-user-experience/) · Betsy Mikel
   - [A Guide to 'My' and 'Your' in UX Writing and Content Design](https://uxwritinghub.com/my-and-your-in-ux-writing/) · unknown
   - [How to Test Your UX Copy (UX Knowledge Piece Sketch #19)](https://uxknowledgebase.com/how-to-test-your-ux-copy-ux-knowledge-piece-sketch-19-774eb67f3ad9) · Krisztina Szerovay
+- Reading on motion and interaction · each article's own; ideas only, rewritten · shaped: motion
+  - [Designing The Perfect Slider](https://www.smashingmagazine.com/2017/07/designing-perfect-slider/) · Vitaly Friedman
+  - [A list of every interaction design concept](https://anthonyhobday.com/sideprojects/interactionconcepts/) · Anthony Hobday
+  - [On Designing For Children](https://shaneosullivan.wordpress.com/2025/07/28/on-designing-for-children/) · Shane O'Sullivan
+  - [Integrating Animation into a Design System](https://alistapart.com/article/integrating-animation-into-a-design-system) · Alla Kholmatova
+  - [The Sound of Software](https://www.notboring.software/words/the-sound-of-software) · Andy Allen and Thomas Williams
+  - [Tiny Wins](http://joelcalifa.com/blog/tiny-wins/) · Joel Califa
+  - [Transition animations: a practical guide](https://uxdesign.cc/transition-animations-a-practical-guide-5dba4d42f659) · Dongkyu Lee
+  - [How Functional Animation Helps Improve User Experience](https://www.smashingmagazine.com/2017/01/how-functional-animation-helps-improve-user-experience/) · unknown
+  - [Pleasure, Flow, and Meaning: The 3 Approaches to Designing for Delight](https://articles.uie.com/pleasure_flow_and_meaning/) · Jared M. Spool
+  - [Don't Prioritize Efficiency Over Expectations](https://www.nngroup.com/articles/efficiency-vs-expectations/) · Aurora Harley
+  - [Beyond the UX Tipping Point](https://medium.com/uie-brain-sparks/beyond-the-ux-tipping-point-ac5ee6c4a7e2) · Jared M. Spool
+  - [Improving products, one microinteraction at a time](https://medium.com/@mvharshavardhan/improving-products-one-microinteraction-at-a-time-5e9edc8b0be5) · Harshavardhan M V
+  - [An Introduction to Interaction Flows](https://uxplanet.org/an-introduction-to-interaction-flows-a4f783402529) · Havana Nguyen
+  - [Guiding principles to design for delight](https://uxplanet.org/guiding-principles-to-design-for-delight-a1d04a809fd9) · Tarek Sadi
+  - [Hidden vs. Disabled In UX](https://www.smashingmagazine.com/2024/05/hidden-vs-disabled-ux/) · Vitaly Friedman
+  - [Motion UI Design Principles](http://www.beyondkinetic.com/motion-ui-design-principles/) · unknown
+  - [A Designer's Guide to Documenting Accessibility & User Interactions](https://stephaniewalter.design/blog/a-designers-guide-to-documenting-accessibility-user-interactions/) · Stéphanie Walter
+  - [How Video Games Inspire Great UX](https://jenson.org/games/) · Scott Jenson
+  - [Adding Motion to the next decade of Atomic Design](https://uxdesign.cc/adding-motion-to-the-next-decade-of-atomic-design-c291abd043bc) · Darren Yeo
+  - [Responsible interaction design](https://www.vickyteinaki.com/blog/responsible-interaction-design/) · Vicky Teinaki
+  - [Stop Sprinkling Emotion, Start Creating Magic and Meaning (UX Magazine)](http://uxmag.com/articles/stop-sprinkling-emotion-start-creating-magic-and-meaning) · unknown
+  - [Microinteractions in User Experience](https://www.nngroup.com/articles/microinteractions/) · Alita Joyce
+  - [Designing for "delight" is dead](https://uxdesign.cc/designing-for-delight-is-dead-677bca6aebd1) · Alex Klein
+  - [Spatial Computing: A New Paradigm of Interaction (UXmatters)](https://www.uxmatters.com/mt/archives/2024/02/spatial-computing-a-new-paradigm-of-interaction.php) · Ken Olewiler
+  - [Three Pillars of User Delight](https://www.nngroup.com/articles/pillars-user-delight/) · unknown
+  - [Designing (and Learning From) a Teachable Machine](https://design.google/library/designing-and-learning-teachable-machine/) · Barron Webster
+  - [How to Boost Engagement by Celebrating Completed Tasks](https://uxplanet.org/how-to-boost-engagement-by-celebrating-completed-tasks-9de283812d3a) · Sofia Quintero
+  - [The UX of LEGO Interface Panels](https://interactionmagic.com/UX-LEGO-Interfaces/) · George Cave
+  - [A Brief Rant on the Future of Interaction Design](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign) · Bret Victor
+  - [Is 'Delight' the Best UX Design Intention?](https://jmspool.medium.com/is-delight-the-best-ux-design-intention-331053fca4b1) · Jared M. Spool
+  - [3 ways friction can improve your UX](http://blog.invisionapp.com/3-ways-friction-can-improve-your-ux/) · Dina Chaiffetz
+  - [The Psychological Reason Users Trust a Slower Animation More Than a Fast One](https://pixicstudio.medium.com/css-animations-user-psychology-1fcb8165db4a) · Usman Writes
+  - [MIX10: Developing Natural User Interfaces](https://www.lukew.com/ff/entry.asp?1027) · Luke Wroblewski
+  - [Using Artificial Intelligence to Augment Human Intelligence](https://distill.pub/2017/aia/) · Shan Carter and Michael Nielsen
+  - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc) · Issara Willenskomer
+  - [The invisible problem](https://jenson.org/text/) · Scott Jenson
+  - [Invisible Details of Interaction Design](https://rauno.me/craft/interaction-design) · Rauno Freiberg
+  - [Giving Your Product A Soul](https://www.smashingmagazine.com/2016/10/giving-your-product-a-soul/) · unknown
+  - [Game design, not gamification (7 principles of game design)](https://blog.superhuman.com/game-design-not-gamification/) · Rahul Vohra
+  - [The World's Most Satisfying Checkbox](https://www.andy.works/words/the-most-satisfying-checkbox) · unknown
+  - [How Do You Design Interaction?](http://www.smashingmagazine.com/2014/07/21/how-do-you-design-interaction/) · unknown
+  - [Affordances: The Designer's Secret Weapon](http://inside.envato.com/affordances-the-designers-secret-weapon/) · Jerry Cao
+  - [Understanding the Kano Model: A Tool for Sophisticated Designers](https://articles.centercentre.com/understanding-the-kano-model-a-tool-for-sophisticated-designers/) · Jared M. Spool
+  - [The Two UX Gulfs: Evaluation and Execution](https://www.nngroup.com/articles/two-ux-gulfs-evaluation-execution/) · Kathryn Whitenton
+  - [Working Memory and External Memory](https://www.nngroup.com/articles/working-memory-external-memory/) · Raluca Budiu
+  - [The Intuitive and the Unlearnable](https://medium.com/@cwodtke/the-intuitive-and-the-unlearnable-cccffd9a762) · Christina Wodtke
+  - [Fitting Animations into Your UX Strategy](https://medium.com/lukibear-stories/fitting-animations-into-your-ux-strategy-a9e3ac79f8e5) · unknown
+  - [The Importance of Cognitive Bias in Experience Design](https://uxdesign.cc/the-importance-of-cognitive-bias-in-experience-design-66feeef50c5b) · unknown
+  - [Success States Design](https://uxplanet.org/success-states-design-44572c2b3d1f) · Nick Babich
+  - [The Eight Golden Rules of Interface Design](https://www.cs.umd.edu/users/ben/goldenrules.html) · Ben Shneiderman
 - Reading on taste and craft · each article's own; ideas only, rewritten · shaped: copy, interaction, layout, ux
   - [Decentralizing quality](https://matthewstrom.com/writing/decentralizing-quality/) · Matthew Strom
   - [Dieter Rams avoids computers. His ten rules still fit designing for AI.](https://uxdesign.cc/dieter-rams-avoids-computers-his-ten-rules-still-fit-designing-for-ai-499229fd049e) · Patrick Neeman

@@ -136,3 +136,7 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 ## 1.4.1
 - frame pins each style adjective to one concrete referent; direct's picture language names the small marks; a redesign first keeps the elements that carry the core brand value.
 - Migration: none.
+
+## 1.4.2
+- make triggers motion ten times quickly as well as slowed. Jigs: motion-09 and motion-11 released from hold; motion-10 reframed.
+- Migration: none.
