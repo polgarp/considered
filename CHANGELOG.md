@@ -132,3 +132,7 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 - make reuses before adding and cuts scope, not finish; direct recommends one whole direction and brings samples to the same finish.
 - Jigs: layout-14 (optical over mechanical); layout-01, interaction-09, ux-04 and copy-03 reframed.
 - Migration: none for jigs.
+
+## 1.4.1
+- frame pins each style adjective to one concrete referent; direct's picture language names the small marks; a redesign first keeps the elements that carry the core brand value.
+- Migration: none.
