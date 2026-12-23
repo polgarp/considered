@@ -101,6 +101,85 @@ Ideas in this framework came from these sources, rewritten in its own voice. Tha
   - [How to Write Microcopy That Improves the User Experience](https://blog.mozilla.org/ux/2020/11/how-to-write-microcopy-that-improves-the-user-experience/) · Betsy Mikel
   - [A Guide to 'My' and 'Your' in UX Writing and Content Design](https://uxwritinghub.com/my-and-your-in-ux-writing/) · unknown
   - [How to Test Your UX Copy (UX Knowledge Piece Sketch #19)](https://uxknowledgebase.com/how-to-test-your-ux-copy-ux-knowledge-piece-sketch-19-774eb67f3ad9) · Krisztina Szerovay
+- Reading on taste and craft · each article's own; ideas only, rewritten · shaped: copy, interaction, layout, ux
+  - [Decentralizing quality](https://matthewstrom.com/writing/decentralizing-quality/) · Matthew Strom
+  - [Dieter Rams avoids computers. His ten rules still fit designing for AI.](https://uxdesign.cc/dieter-rams-avoids-computers-his-ten-rules-still-fit-designing-for-ai-499229fd049e) · Patrick Neeman
+  - [AI or No AI, Taste Is Not a Design Methodology](https://aiforux.substack.com/p/ai-or-no-ai-taste-is-not-a-design) · Patrick Neeman
+  - [What is design accountable for in a product company?](https://uxdesign.cc/what-is-design-accountable-for-in-a-product-company-e13a483a3d8d) · unknown
+  - [Optical Effects in User Interfaces (for True Nerds)](https://medium.muz.li/optical-effects-9fca82b4cd9a) · Slava Shestopalov
+  - [Notes on visual design](https://anthonyhobday.com/blog/20260411) · Anthony Hobday
+  - [Tiny Wins](http://joelcalifa.com/blog/tiny-wins/) · Joel Califa
+  - [Good designers don't make good design](https://blog.prototypr.io/good-designers-dont-make-good-design-be338b5b7f10) · Ákos Csertán
+  - [Creating Etsy's Design Principles](https://medium.com/etsy-design/creating-etsys-design-principles-4faf31914be3) · Magera Moon
+  - [The Aesthetic-Usability Effect](https://www.nngroup.com/articles/aesthetic-usability-effect/) · Kate Meyer
+  - [Marking Required Fields in Forms](https://www.nngroup.com/articles/required-fields/) · Raluca Budiu
+  - [Why is quality so rare?](https://linear.app/blog/why-is-quality-so-rare) · Karri Saarinen
+  - [The Vegas Buffet Paradox](https://www.rishidean.com/the-vegas-buffet-paradox/) · Rishi Dean
+  - [Designing Depth](https://rauno.me/craft/depth) · Rauno Freiberg
+  - [Google and the Resurgence of Italian Design](https://blog.prototypr.io/google-and-the-resurgence-of-italian-design-e9234cf3d073) · unknown
+  - [Dieter Rams' 10 Principles for Good Design](https://www.3pillarglobal.com/insights/dieter-rams-10-principles-good-design) · unknown
+  - [The art of prototyping](https://www.proofofconcept.pub/p/the-art-of-prototyping) · David Hoang
+  - [Why do we round corners?](https://uxdesign.cc/why-do-we-round-corners-5145a90da6ed) · Gonçalo Dias
+  - [Of course you can measure design quality](https://www.petermerholz.com/newsletter/of-course-you-can-measure-design-quality/) · Peter Merholz
+  - [The role of taste in design](https://cennydd.com/writing/the-role-of-taste-in-design) · Cennydd Bowles
+  - [Good design](https://www.vitsoe.com/us/about/good-design) · Dieter Rams, published by Vitsœ
+  - [Beliefs about quality I want to disprove](https://anthonyhobday.com/blog/20240428.html) · Anthony Hobday
+  - [Questions for an interface design critique](https://anthonyhobday.com/blog/20230207.html) · Anthony Hobday
+  - [Molly guard in reverse](https://unsung.aresluna.org/molly-guard-in-reverse/) · Marcin Wichary
+  - [The age of average](https://www.alexmurrell.co.uk/articles/the-age-of-average) · Alex Murrell
+  - [The typography of dates, times, & filenames](https://designdebt.club/the-typography-of-dates-times-filenames/) · Dale de Silva
+  - [The Cost of Craft](https://gk3fyi.substack.com/p/the-cost-of-craft) · George Kedenburg III
+  - [UI Density](https://matthewstrom.com/writing/ui-density/) · Matthew Ström
+  - [Is it good design, or does it just look good?](https://uxdesign.cc/is-it-good-design-or-does-it-just-look-good-e6c5d175627f) · James Harrison
+  - [Prioritizing Design Critique, Part 2](https://www.uxmatters.com/mt/archives/2019/08/prioritizing-design-critique-part-2.php) · Jonathan Walter
+  - [The Quality Cliff](https://www.wanderingwonderingstar.com/p/the-quality-cliff) · JoRoan Lazaro
+  - [Five Indispensable Skills for UX Mastery](http://www.uie.com/articles/indispensable_skills) · Jared M. Spool
+  - [Details That Make Interfaces Feel Better](https://jakub.kr/writing/details-that-make-interfaces-feel-better) · Jakub Krehel
+  - [Craft, Stewardship, & Choosing Your Own Destiny in a New Era of Design](https://chadsnewsletter.substack.com/p/craft-stewardship-and-choosing-your) · Chad Johnson
+  - [X to Close](https://medium.com/re-form/x-to-close-417936dfc0dc) · Lauren Archer
+  - [Part 2: Regenerating beauty in the age of AI](https://udanium.substack.com/p/part-2-regenerating-beauty-in-the) · Uday Gajendar
+  - [Beyond "done": prioritizing quality in product experiences](https://uxdesign.cc/beyond-done-prioritizing-quality-in-product-experiences-99f816ded79e) · Luke Anthony Firth
+  - [How designers can use unit testing to build resilient and happy design systems](http://product.voxmedia.com/2016/4/20/11458814/how-designers-can-use-unit-testing-to-build-resilient-and-happy-design-systems) · Alisha Ramos
+  - [Training design senses](https://www.proofofconcept.pub/p/training-design-senses) · David Hoang
+  - [Craft](https://www.doc.cc/articles/craft) · DOC
+  - [The polish paradox](https://matthewstrom.com/writing/the-polish-paradox/) · Matthew Ström
+  - [Stop talking about taste](https://somedesigners.substack.com/p/stop-talking-about-taste) · Raff Di Meo
+  - [Forget about the Golden Ratio and let's talk about Order vs Complexity](https://blog.prototypr.io/forget-about-the-golden-ratio-and-lets-talk-about-order-vs-complexity-23e1edc6a96b) · unknown
+  - [The Poop in the Ice Cream](http://www.helloerik.com/the-poop-in-the-ice-cream) · Erik Flowers
+  - [Signals of interface quality](https://www.proofofconcept.pub/p/signals-of-interface-quality) · David Hoang
+  - [Design Quality Components](https://medium.com/tap-to-dismiss/design-quality-components-a86ec8691fd2) · Linzi Berry
+  - [Design detail: crafting better shadows for interaction](https://uxdesign.cc/design-detail-crafting-better-shadows-for-interaction-b94796a29664) · David Hall
+  - [Stop talking about "quality" (Design Dept. newsletter)](https://mailchi.mp/cbf4013f9e46/stop-waiting-for-others-to-translate-design-20205326) · Mia Blume
+  - [Craft is mindset, quality is the output (LinkedIn post)](https://www.linkedin.com/posts/karrisaarinen_what-i-talked-about-at-stripe-sessions-activity-7189745129660780544-xdka/) · Karri Saarinen
+  - [Notes on software quality](https://anthonyhobday.com/blog/20260410) · Anthony Hobday
+  - [Craft: thoughts on elevating product quality](https://paulstamatiou.com/craft/) · Paul Stamatiou
+  - [The Making of Cursor's Icons](https://www.minoradventures.co/blog/the-making-of-cursors-icons) · Marek Minor
+  - [Prioritizing Design Critique, Part 1](https://www.uxmatters.com/mt/archives/2019/07/prioritizing-design-critique-part-1.php) · Jonathan Walter
+  - [I set out to create pixel perfect icons](https://blog.ginetta.net/i-set-out-to-create-pixel-perfect-icons-heres-what-i-discovered-along-the-way-4e46378932df) · unknown
+  - [Microinteractions in User Experience](https://www.nngroup.com/articles/microinteractions/) · Alita Joyce
+  - [Dieter Rams: 10 Timeless Commandments for Good Design](https://www.interaction-design.org/literature/article/dieter-rams-10-timeless-commandments-for-good-design) · Muriel Garreta Domingo
+  - [What is "good design," anyway?](https://www.petermerholz.com/blog/what-is-good-design-anyway-its-crucial-for-design-orgs-to-define-quality/) · Peter Merholz
+  - [Principles of Product Design](http://bokardo.com/principles-of-product-design/) · Joshua Porter
+  - [Are bad designers hiding behind the term "UX"?](https://uxdesign.cc/are-bad-designers-hiding-behind-the-term-ux-c3e30f0a4778) · Fabricio Teixeira
+  - [Craft in design: what it is and why it matters](https://slack.design/articles/craft-in-design-what-it-is-why-it-matters/) · unknown
+  - [How I review design work](https://uxdesign.cc/how-i-review-design-work-6323a06a4932) · unknown
+  - [Great software design looks underwhelming](https://www.seangoedecke.com/great-software-design/) · Sean Goedecke
+  - [The craft we forgot](https://udanium.substack.com/p/the-craft-we-forgot) · Uday Gajendar
+  - [The UX battle of 2023: craft vs. process](https://uxdesign.cc/the-ux-battle-of-2023-craft-vs-process-f426a9507ce0) · Nicole Gallardo
+  - [A design reset (part I)](https://linear.app/blog/a-design-reset) · unknown
+  - [Improving design quality in a fast growth company](https://medium.com/@MarcoSuarez/improving-design-quality-in-a-fast-growth-company-69dbb3318f85) · Marco Suarez
+  - [Improving the Typography of the iOS clock](https://pimpmytype.com/ios-clock/) · Oliver Schöndorfer
+  - [The obsession over craft](https://www.proofofconcept.pub/p/the-obsession-over-craft) · David Hoang
+  - [Why Designers Can No Longer Trust the Design Process (Hatch Conference talk)](https://www.youtube.com/watch?v=4u94juYwLLM) · Jenny Wen
+  - [What 10 Dieter Rams Products Reveal About the Principles of Good Design](http://www.fastcodesign.com/3047450/what-10-dieter-rams-products-reveal-about-the-principles-of-good-design) · unknown
+  - [Levels of design craft](https://medium.com/rosenfeld-media/levels-of-design-craft-5c0526c9dea8) · Uday Gajendar
+  - [Now is a great time to revisit your design principles](https://mailchi.mp/2b900d4b2200/open-registration-20216166) · unknown
+  - [The Business Value Framework for Designers (talk)](https://www.youtube.com/watch?v=BYhZxkLSSRQ) · Patrick Hertzog
+  - [taste.md](https://pablostanley.substack.com/p/tastemd) · Pablo Stanley
+  - [The Math Behind Nesting Rounded Corners](https://cloudfour.com/thinks/the-math-behind-nesting-rounded-corners/) · Paul Hebert
+  - [Advanced Icon Design: Dots](https://minoraxis.medium.com/advanced-icon-design-dots-590cf96bf279) · Helena Zhang
+  - [Taste](https://www.doc.cc/articles/taste) · DOC
+  - [Why do users prefer certain design? Insights from the landscape theory](https://www.doc.cc/articles/landscape-theory) · DOC
 - Reading on typography · each article's own; ideas only, rewritten · shaped: type
   - [The typography of dates, times, & filenames](https://designdebt.club/the-typography-of-dates-times-filenames/) · Dale de Silva
   - [The essential guide to matching icons with typefaces](https://blog.streamlinehq.com/choosing-the-perfect-icons-for-your-typeface/) · unknown

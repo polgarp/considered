@@ -1,9 +1,9 @@
 # Make · layout
 
-[layout-01] Use structural devices (numbers, rules, borders, labels, eyebrows) only when they carry information about the content.
+[layout-01] Use structural devices (numbers, rules, borders, labels, eyebrows, icons) only when they carry information about the content.
 Why: structure is read as meaning; numbering a list that isn't a sequence, or labelling what is already obvious, adds noise and looks templated.
 Not when: the content really is a sequence or a set that needs naming; then the device is the information.
-Check: every numbered marker sits on a real sequence; every label above content says something the content doesn't.
+Check: every numbered marker sits on a real sequence; every label above content says something the content doesn't; no row of icons in tinted tiles decorates a list of features.
 
 [layout-03] Size first screens and heroes with small viewport units (`svh`) and app shells and overlays with dynamic ones (`dvh`), and keep fixed elements clear of the device's safe areas, which needs `viewport-fit=cover`, and of the content they cover: anchors and focus land below a sticky header.
 Why: on phones `100vh` ignores the browser's toolbars and fixed bars sit under the home indicator or notch, so the layout breaks exactly where most visitors are.
@@ -29,3 +29,8 @@ Check: fluid text columns have `min-width: 0`; fixed parts don't shrink; long st
 Why: one blanket ellipsis hides the part that matters; a list of identical-looking truncated names is useless.
 Not when: content that is never longer than its space (content ranges say so).
 Check: no ellipsis on identifying fields or numbers; truncated values can be read in full by keyboard and touch, not only by hovering a title.
+
+[layout-14] Size and align by eye, not by the bounding box: icons, type and shapes sit on their visual centre and edge, round shapes overshoot square ones slightly, and a nested corner takes the outer radius minus the gap between them.
+Why: geometry that is exactly equal on paper looks wrong in use (a triangle in a circle looks off-centre, equal radii look pinched when nested), and these small misses are what makes a page feel unfinished.
+Not when: data and charts, where position encodes value and must stay exact.
+Check: icons beside text line up with the text, not their boxes; nested corners are concentric.

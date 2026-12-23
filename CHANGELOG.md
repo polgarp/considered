@@ -125,3 +125,10 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 ## 1.3.4
 - Jigs only: interface copy from the owner's reading (copy-17 released and widened; copy-02, copy-03 and system-01 reframed). No workshop change.
 - Migration: none.
+
+## 1.4.0
+- Doctrine (owner): deciding whether a thing should exist is most of the craft (6); raise the floor before polishing the peaks (7).
+- judge critiques in order: works, usable, pleasant; a craft finding never outranks one that loses work or blocks the task; a finding that traces to nothing is opinion, ranked last.
+- make reuses before adding and cuts scope, not finish; direct recommends one whole direction and brings samples to the same finish.
+- Jigs: layout-14 (optical over mechanical); layout-01, interaction-09, ux-04 and copy-03 reframed.
+- Migration: none for jigs.

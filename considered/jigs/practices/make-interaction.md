@@ -10,7 +10,7 @@ Why: feedback on release feels late, and a control that doesn't react to the fin
 Not when: inline text links, which show their state with colour and underline.
 Check: buttons and tappable cards have an `:active` state; `-webkit-tap-highlight-color` is cleared only where one exists; disabled controls show no pressed state.
 
-[interaction-09] Keep an element's size through its states: reserve the line an error message needs, size buttons for their widest label (a spinner included), and draw state borders in every state, transparent when off.
+[interaction-09] Keep things where the person left them: an element keeps its size through its states, the page keeps its scroll and position, and typed input survives leaving the screen. Within that, reserve the line an error message needs, size buttons for their widest label (a spinner included), and draw state borders in every state, transparent when off.
 Why: content that jumps under the pointer causes misclicks and reads as broken, and it happens exactly when someone is acting.
 Not when: the person asked for something to expand (a disclosure, "show more").
-Check: an error message doesn't move the controls below it; selected and unselected borders have the same width.
+Check: an error message doesn't move the controls below it; selected and unselected borders have the same width; going back restores position and anything typed.
