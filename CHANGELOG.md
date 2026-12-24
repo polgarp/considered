@@ -156,3 +156,7 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 - make and judge also render a phone on its side. Jigs: layout-03 (short screens) and system-01 (spacing steps even without a system) reframed.
 - Fixed: the record format's third decision sat under Trusted solutions.
 - Migration: none for jigs.
+
+## 1.6.1
+- Comparison pages show cuts in a sandbox: a cut can run its own scripts but can't reach the page around it.
+- Migration: none.

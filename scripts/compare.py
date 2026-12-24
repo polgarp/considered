@@ -37,7 +37,7 @@ def cell(variant: Path, brief: str, out: Path, label: str | None = None) -> str:
     cut = d / "files" / "cut.html"
     if cut.exists():
         src = html.escape(os.path.relpath(cut, out.parent))
-        view = f'<iframe src="{src}" loading="lazy"></iframe><div class="usage"><a href="{src}">open</a></div>'
+        view = f'<iframe sandbox="allow-scripts allow-forms" src="{src}" loading="lazy"></iframe><div class="usage"><a href="{src}">open</a></div>'
     else:
         view = '<div class="missing">no cut produced</div>'
     if (d / "INCOMPLETE").exists():

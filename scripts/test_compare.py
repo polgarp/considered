@@ -74,6 +74,11 @@ class TestCompare(unittest.TestCase):
         html = self.page(a, b)
         self.assertIn('src="A/landing/files/cut.html"', html)
 
+    def test_cuts_are_sandboxed_from_the_page(self):
+        a = variant(self.root, "A", {"landing": CUT})
+        self.assertIn('<iframe sandbox="allow-scripts allow-forms"', self.page(a))
+        self.assertIn("'sandbox', 'allow-scripts allow-forms'", compare.REVIEW.read_text())
+
 
 class TestBlind(unittest.TestCase):
     def setUp(self):
