@@ -33,7 +33,7 @@ def source_meta(history: Path, slug: str) -> tuple[str, str, str]:
 
 
 def works(history: Path, slug: str) -> list[str]:
-    """Works listed under '## Works' in a source report: '- title · author · url'."""
+    """Works listed under '## Works' in a source report ('- title · author · url'), rendered as linked titles only."""
     report = history / "sources" / f"{slug}.md"
     if not report.exists():
         return []
@@ -44,7 +44,7 @@ def works(history: Path, slug: str) -> list[str]:
         if len(parts) >= 2 and line.startswith("- "):
             title, author = parts[0], parts[1]
             url = parts[2] if len(parts) > 2 and parts[2].startswith("http") else ""
-            out.append(f"  - [{title}]({url}) · {author}" if url else f"  - {title} · {author}")
+            out.append(f"  - [{title}]({url})" if url else f"  - {title}")  # link only: clipped bylines can be wrong
     return out
 
 

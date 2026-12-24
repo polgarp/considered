@@ -1,23 +1,29 @@
 #!/usr/bin/env python3
-"""Build a side-by-side comparison page from testbench runs.
+"""Build a comparison page from testbench runs.
 
     python3 scripts/compare.py <variant-dir> [<variant-dir> [<variant-dir>]] --out <page.html>
 
 A variant dir holds one folder per brief, each as run-clean.sh leaves it:
 files/cut.html, transcript.md, usage.txt, and optionally scores.md (judge).
 Cuts are linked with paths relative to the page, so keep the page next to the runs.
+Page cuts are shown at true size, one width at a time (desktop, phone, phone on its
+side), since half a window squeezes a desktop page; other cuts sit side by side.
 """
 from __future__ import annotations
 
 import argparse
 import html
+import json
 import os
 import random
+import re
 import shutil
 from datetime import date
 from pathlib import Path
 
-TEMPLATE = Path(__file__).resolve().parent.parent / "considered" / "workshop" / "testbench" / "comparison-template.html"
+TESTBENCH = Path(__file__).resolve().parent.parent / "considered" / "workshop" / "testbench"
+TEMPLATE = TESTBENCH / "comparison-template.html"
+REVIEW = TESTBENCH / "review-template.html"
 
 
 def read(p: Path, fallback: str) -> str:
@@ -76,6 +82,31 @@ def blind_copies(variants: list[Path], out: Path, seed: int | None) -> tuple[lis
     return copies, list(labels)
 
 
+def success(brief: str) -> str:
+    """The brief's Success line: what the owner judges the page against."""
+    m = re.search(r"^\*\*Success:\*\*\s*(.+)$", read(TESTBENCH / "briefs" / f"{brief}.md", ""), re.M)
+    return m.group(1).strip() if m else ""
+
+
+def review_data(variants: list[Path], labels: list[str | None], briefs: list[str], out: Path, meta: str) -> str:
+    """Data for the true-size page, as JSON that is safe inside a script element."""
+    data = {"meta": meta, "briefs": {}}
+    for brief in briefs:
+        cuts = {}
+        for v, label in zip(variants, labels):
+            d = v / brief
+            cut = d / "files" / "cut.html"
+            why = read(d / "INCOMPLETE", "").strip()
+            notes = [read(d / f, "").strip() for f in (["scores.md"] if label else ["scores.md", "transcript.md", "usage.txt"])]
+            cuts[label or v.name] = {
+                "src": Path(os.path.relpath(cut, out.parent)).as_posix() if cut.exists() else "",
+                "warn": f"run did not finish ({why}): not a fair comparison" if (d / "INCOMPLETE").exists() else "",
+                "notes": "\n\n".join(n for n in notes if n),
+            }
+        data["briefs"][brief] = {"ask": success(brief), "cuts": cuts}
+    return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+
+
 def build(variants: list[Path], out: Path, title: str = "Testbench comparison",
           blind: bool = False, seed: int | None = None) -> None:
     variants = [Path(v) for v in variants]
@@ -88,17 +119,21 @@ def build(variants: list[Path], out: Path, title: str = "Testbench comparison",
     if blind:
         variants, labels = blind_copies(variants, out, seed)
     briefs = sorted({p.name for v in variants if v.is_dir() for p in v.iterdir() if p.is_dir()})
+    names = labels if blind else [v.name for v in variants]
+    meta = f"{date.today().isoformat()} · " + " vs ".join(names)
+    if blind:
+        meta += f" · blind: decide first, then open {out.stem}.key.md"
+    if kinds == {"page-cut"}:
+        out.write_text(REVIEW.read_text().replace("{{title}}", html.escape(title))
+                       .replace("{{data}}", review_data(variants, labels, briefs, out, meta)))
+        return
     rows = []
     for brief in briefs:
         cols = "".join(cell(v, brief, out, l) for v, l in zip(variants, labels))
         rows.append(f'<section><h2>{html.escape(brief)}</h2><div class="row">{cols}</div></section>')
-    names = labels if blind else [v.name for v in variants]
-    meta = f"{date.today().isoformat()} · " + " vs ".join(html.escape(n) for n in names)
-    if blind:
-        meta += f" · blind: decide first, then open {html.escape(out.stem)}.key.md"
     page = (TEMPLATE.read_text()
             .replace("{{title}}", html.escape(title))
-            .replace("{{meta}}", meta)
+            .replace("{{meta}}", html.escape(meta))
             .replace("{{columns}}", str(len(variants)))
             .replace("{{rows}}", "\n".join(rows)))
     out.write_text(page)

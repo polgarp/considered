@@ -47,6 +47,10 @@ Every verb reads the record first and writes back last; `workshop/formats/record
 - The owner's corrections are decisions: an edit to your work, a value nudged until it lands, a revert, a rejected option. Record each in the project's record as a D-entry, at the level it applies to (a class of component, not one instance). Skip bugs and one-off content, and the owner changing their mind about something they asked for: that is exploration, not a rule.
 - When a correction clearly holds beyond this project, offer to add it to `~/.considered/makers-mark.md`, in the owner's words, and only with their agreement.
 
+## Handing over
+
+Hand over the work first. Say only what needs the owner: a decision, an assumption, what you couldn't check. Reasons go in the record, not the reply, and a habit you avoided isn't news.
+
 ## First run
 
 The owner's taste and history live in `~/.considered/`, outside the skill, so updates never touch them. If it is missing, mention once that `workshop/interview.md` sets it up. Don't block the request.

@@ -1,5 +1,6 @@
 """Tests for compare.py. Run: python3 -m unittest discover -s scripts -v"""
 import sys
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -143,3 +144,45 @@ class TestCutKinds(unittest.TestCase):
             compare.build([a, b], root / "page.html")
         (a / "app" / "cut.txt").write_text("refine-cut\n")
         compare.build([a, b], root / "page.html")
+
+
+class TestPageCuts(unittest.TestCase):
+    """Page cuts get the true-size page: half a window would squeeze a desktop layout."""
+
+    def setUp(self):
+        self.root = Path(tempfile.mkdtemp())
+        for name in ("practice-v0", "bare"):
+            v = variant(self.root, name, {"app-overview": CUT})
+            (v / "app-overview" / "cut.txt").write_text("page-cut\n")
+            (v / "app-overview" / "transcript.md").write_text("</script><script>alert(1)</script>")
+        self.variants = [self.root / "practice-v0", self.root / "bare"]
+        self.out = self.root / "page.html"
+
+    def data(self):
+        page = self.out.read_text()
+        return page, json.loads(page.split('id="data">')[1].split("</script>")[0])
+
+    def test_open_page_links_cuts_shows_success_and_escapes_notes(self):
+        compare.build(self.variants, self.out)
+        page, data = self.data()
+        brief = data["briefs"]["app-overview"]
+        self.assertEqual(brief["cuts"]["bare"]["src"], "bare/app-overview/files/cut.html")
+        self.assertIn("ten seconds", brief["ask"])
+        self.assertIn("alert(1)", brief["cuts"]["bare"]["notes"])
+        self.assertNotIn("<script>alert(1)", page)
+
+    def test_blind_page_hides_names_and_notes(self):
+        compare.build(self.variants, self.out, blind=True, seed=1)
+        page, data = self.data()
+        self.assertEqual(set(data["briefs"]["app-overview"]["cuts"]), {"X", "Y"})
+        self.assertNotIn("practice-v0", page)
+        self.assertNotIn("alert(1)", page)
+
+    def test_missing_and_incomplete_runs_are_flagged(self):
+        d = self.root / "bare" / "app-overview"
+        (d / "files" / "cut.html").unlink()
+        (d / "INCOMPLETE").write_text("usage_limit_reached\n")
+        compare.build(self.variants, self.out)
+        cut = self.data()[1]["briefs"]["app-overview"]["cuts"]["bare"]
+        self.assertEqual(cut["src"], "")
+        self.assertIn("usage_limit_reached", cut["warn"])

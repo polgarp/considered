@@ -9,261 +9,405 @@ Ideas in this framework came from these sources, rewritten in its own voice. Tha
 - [Impeccable (Paul Bakaus)](https://github.com/pbakaus/impeccable) · Apache-2.0 · shaped: colour, interaction, layout, motion, system, type, ux
 - [LLM UI Smells (birep)](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · public domain · shaped: copy
 - no-ai-slop (Peter Yang) · MIT · shaped: copy
+- Reading on AI and design · each article's own; ideas only, rewritten · shaped: copy, ux
+  - [Intelligent Entities: Principals, Agents, and Assistants](https://medium.com/@jackkrupansky/intelligent-entities-principals-agents-and-assistants-8353639a4092)
+  - [39 Principles for Designing Human–AI Interaction](https://syntaxstream.substack.com/p/42-principles-for-designing-humanai)
+  - [Why Anticipatory Design Isn't Working For Businesses](https://www.smashingmagazine.com/2024/09/why-anticipatory-design-not-working-businesses/)
+  - [Writing Is Closer to Thought Than Code](https://danielmiessler.com/blog/writing-is-closer-to-thought-than-code)
+  - [How I use Claude Code (+ my best tips)](https://www.builder.io/blog/claude-code)
+  - [Designing with AI](http://uniform.net/about/blog/designing-with-ai)
+  - [The Expanding Dark Forest and Generative AI](https://maggieappleton.com/ai-dark-forest)
+  - [How to Meet User Expectations for Artificial Intelligence](https://medium.com/salesforce-ux/how-to-meet-user-expectations-for-artificial-intelligence-a51d3c82af6)
+  - [Design Principles for AI](https://medium.com/ui-for-ai/design-principles-for-ai-21b6fac23b04)
+  - [What is a Harness?](https://earendil.com/posts/what-is-a-harness/)
+  - [Design Systems are now Inference Systems](https://www.proofofconcept.pub/p/design-systems-are-now-inference)
+  - [From Assistant to Collaborator: How My AI Second Brain Grew Up](https://elezea.com/2026/03/from-assistant-to-collaborator-how-my-ai-second-brain-grew-up/)
+  - [We love to hate Clippy, but what if Clippy was right?](https://uxdesign.cc/we-love-to-hate-clippy-but-what-if-clippy-was-right-472883c55f2e)
+  - [Jobs of the future: AI Interaction Designer](https://x.ai/blog/jobs-of-the-future-ai-interaction-designer/)
+  - [Design for AI: What should people who design AI know?](https://halwuertz.medium.com/design-for-ai-what-should-people-who-design-ai-know-761e78fdabb)
+  - [The power of the incomplete](https://udanium.substack.com/p/the-power-of-the-incomplete)
+  - [Design makes AI smarter](https://uxdesign.cc/design-makes-ai-smarter-34a346e92b47)
+  - [A Designer's Guide to The Future](https://blog.prototypr.io/a-designers-guide-to-the-future-5b68566e36bf)
+  - [Product Design in the Era of the Algorithm](https://www.mindtheproduct.com/2017/11/product-design-era-algorithm-josh-clark/)
+  - [Design Systems for AI Agents](https://www.lukew.com/ff/2164/design-systems-for-ai-agents)
+  - [Design in the Era of the Algorithm](https://bigmedium.com/speaking/design-in-the-era-of-the-algorithm.html)
+  - [Beyond the Prompt: Claude Code](https://arps18.github.io/posts/claude-code-mastery/)
+  - [How to Use Claude Code: A Guide to Slash Commands, Agents, Skills, and Plug-Ins](https://www.producttalk.org/how-to-use-claude-code-features/)
+  - [Stop Chasing Design Tools. Start Building a Design Harness](https://rexandduckie.substack.com/p/stop-chasing-design-tools-start-building)
+  - [When Should You Disclose AI Use? The PACED Framework](https://www.nngroup.com/articles/disclose-ai-paced/)
+  - [AI in design systems: What's changing in 2026](https://zeroheight.com/blog/ai-in-design-systems-whats-changing-in-2026/)
+  - [The Four Design Jobs AI Created (So Far)](https://www.nngroup.com/articles/design-jobs-ai-created/)
+  - [Embracing AI as a material for design](https://uxdesign.cc/embracing-ai-as-a-material-for-design-b2986f7af7ed)
+  - [The agentic era of UX](https://uxdesign.cc/the-agentic-era-of-ux-4b58634e410b)
+  - [The New UX Skill Nobody Taught Us: Designing for AI Mistakes](https://medium.muz.li/aithe-new-ux-skill-nobody-taught-us-designing-for-ai-mistakes-a99a203ae5ee)
+  - [An AI that argues back?](https://udanium.substack.com/p/an-ai-that-argues-back)
+  - [Friction Is the Feature](https://pablostanley.substack.com/p/friction-is-the-feature)
+  - [Part 2: Regenerating beauty in the age of AI](https://udanium.substack.com/p/part-2-regenerating-beauty-in-the)
+  - [Why AI-Generated UX Still Feels Off](https://www.vandelaydesign.com/ai-ux-feels-off/)
+  - [The design process is dead. Here's what's replacing it.](https://www.youtube.com/watch?v=eh8bcBIAAFo)
+  - [Continuous Discovery at Scale: What Changed with AI](https://jocatorres.substack.com/p/continuous-discovery-at-scale-what)
+  - [GenAI has just made usability testing the most valuable research method](https://uxplanet.org/genai-has-just-made-usability-testing-the-most-valuable-research-method-16708bcd8f46)
+  - [Report From The AI Lab](https://joshuaseiden.substack.com/p/report-from-the-ai-lab)
+  - [The Crowdless Future? Generative AI and Creative Problem Solving](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4533642)
+  - [The practical 'human in the loop' framework](https://teybannerman.com/ai/2025/08/25/human-in-the-loop-framework.html)
+  - [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
+  - [Building AI-driven workflows powered by Claude Code and other tools](https://uxdesign.cc/designing-with-claude-code-and-codex-cli-building-ai-driven-workflows-powered-by-code-connect-ui-f10c136ec11f)
+  - [Dieter Rams avoids computers. His ten rules still fit designing for AI.](https://uxdesign.cc/dieter-rams-avoids-computers-his-ten-rules-still-fit-designing-for-ai-499229fd049e)
+  - [Design Principles for Generative AI Applications](https://medium.com/design-ibm/design-principles-for-generative-ai-applications-791d00529d6f)
+  - [How I Engineer Brand Design with an Agent](https://aiinterface.substack.com/p/how-i-engineer-brand-design-with)
+  - [Using CLAUDE.md files: Customizing Claude Code for your codebase](https://claude.com/blog/using-claude-md-files)
+  - [RationaleBot: Why Design's Near-Future Deliverable Is a Living Transcript](https://christophernoessel.medium.com/rationalebot-why-designs-near-future-deliverable-is-a-living-transcript-c70613215359)
+  - [The plateau of sad gray icons](https://yeseniaperezcruz.substack.com/p/the-plateau-of-sad-gray-icons)
+  - [Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md)
+  - [The Shape of Sentient Design](https://bigmedium.com/ideas/shape-of-sentient-design.html)
+  - [The Designer of the Future, Parts 1 to 3](https://medium.com/design-ibm/the-designer-of-the-future-51318481650)
+  - [The Vegas Buffet Paradox](https://www.rishidean.com/the-vegas-buffet-paradox/)
+  - [3 Problems With AI That Only Design Can Solve](https://www.fastcodesign.com/90144510/3-problems-with-ai-only-designers-can-solve)
+  - [Why Designers Can No Longer Trust the Design Process](https://www.youtube.com/watch?v=4u94juYwLLM)
+  - [How to Spot and Stop Discovery Slop](https://newsletter.herbig.co/posts/408)
+  - [AI Design process](https://vanjek.co/bits/design-process)
+  - [AI Operating Principles](https://buzzusborne.com/writing/ai-operating-principles/)
+  - [Central Tendency Bias in Human Selection of AI-Generated Design Variations](https://arxiv.org/abs/2607.09018)
+  - [Using Artificial Intelligence to Augment Human Intelligence](https://distill.pub/2017/aia/)
+  - [Systems Smart Enough To Know When They're Not Smart Enough](https://bigmedium.com/ideas/systems-smart-enough-to-know-theyre-not-smart-enough.html)
+  - [Can Users Control and Understand a UI Driven by Machine Learning?](https://www.nngroup.com/articles/machine-learning-ux/)
+  - [Human-Centered Machine Learning](https://medium.com/google-design/human-centered-machine-learning-a770d10562cd)
+  - [4 Metaphors for Working with AI: Intern, Coworker, Teacher, Coach](https://www.uxtigers.com/post/4-metaphors-work-with-ai)
+  - [A guide to AI prototyping for product managers](https://www.lennysnewsletter.com/p/a-guide-to-ai-prototyping-for-product)
+  - [A new navigation paradigm](https://www.doc.cc/articles/ai-navigation)
+  - [The Current State of Creative AI](https://attentionecono.me/creative-artificial-intelligence-music-writing-video-movies-2017-7e9c192594a3)
+  - [The Feature Is Dead. The Job Remains.](https://gregpetroff.substack.com/p/the-feature-is-dead-the-job-remains)
+  - [How To Design for Trust UX: 7 Best Practices](https://www.uxdesigninstitute.com/blog/how-to-design-for-trust-7-ux/)
+  - [Could AI Replace Design Researchers?](https://labs.ideo.com/2017/05/30/could-ai-replace-design-researchers/)
+  - [4 Degrees of Anthropomorphism in Using AI](https://www.uxtigers.com/post/anthropomorphism)
+  - [Turning Claude Code Into My Best Design Partner](https://betweentheprompts.com/design-partner/)
+  - [Expanding Conversational User Interfaces](https://www.lukew.com/ff/entry.asp?2018)
+  - [Toward Practices for Human-Centered Machine Learning](https://cacm.acm.org/magazines/2023/3/270209-toward-practices-for-human-centered-machine-learning/fulltext)
+  - [Designing For Agentic AI: Practical UX Patterns For Control, Consent, And Accountability](https://www.smashingmagazine.com/2026/02/designing-agentic-ai-practical-ux-patterns/)
+  - [Five Eras Of UX Design And The Lessons To Keep In The AI Era](https://aiforux.substack.com/p/five-eras-of-ux-design-and-the-lessons)
+  - [Onboarding people to AI experiences](https://www.kryshiggins.com/onboarding-to-ai-experiences/)
+  - [The UX of AI (Google Clips case study)](https://design.google/library/ux-ai/)
+  - [The screens are getting demoted](https://uxdesign.cc/the-screens-are-getting-demoted-6b40120fcf04)
+  - [Advancing AI to make shopping easier for everyone](https://ai.facebook.com/blog/advancing-ai-to-make-shopping-easier-for-everyone/)
+  - [Prompt to Design Interfaces: Why Vague Prompts Fail and How to Fix Them](https://www.nngroup.com/articles/vague-prototyping/)
+  - [Designing for AI: beyond the chatbot](https://uxdesign.cc/designing-for-ai-beyond-the-chatbot-5edc0efe84a3)
+  - [AI UX: 7 Principles of Designing Good AI Products](https://uxstudioteam.com/ux-blog/ai-ux/)
+  - [UX of AI](https://uxofai.com/)
+  - [Design principles for AI-driven UX](https://uxdesign.cc/ai-driven-ux-design-7735bdefbffc)
+  - [AI at Google: our principles](https://www.blog.google/topics/ai/ai-principles/)
+  - [The future of Information Architecture](https://uxdesign.cc/the-future-of-information-architecture-9141df58da9c)
+  - [The Pro-Human AI Declaration](https://humanstatement.org/)
+  - [Applications Of Machine Learning For Designers](https://www.smashingmagazine.com/2017/04/applications-machine-learning-designers/)
+  - [Building the Universal Menu of Tomorrow (Part 1)](https://uxplanet.org/building-the-universal-menu-of-tomorrow-4c2f06635197)
+  - [The End of Static Onboarding](https://learningloop.io/blog/the-end-of-static-user-onboarding)
+  - [Intelligences](https://sentiers.media/intelligences/)
+  - [Explaining the Unexplainable: Explainable AI (XAI) for UX](https://uxpamagazine.org/explaining-the-unexplainable-explainable-ai-xai-for-ux/)
+  - [Machine Learning is Very Much a UX Problem](https://medium.com/@yaelg/product-manager-guide-part-5-machine-learning-is-very-much-a-user-experience-ux-problem-82ad312678ae)
+  - [The Cost of Personalization](https://humanebydesign.com/articles/the-cost-of-personalization)
+  - [Designing (and Learning From) a Teachable Machine](https://design.google/library/designing-and-learning-teachable-machine/)
+  - [Pets, Aliens, Spirits, and Slaves](https://kk.org/thetechnium/pets-aliens-spirits-and-slaves/)
+  - [An intro to Machine Learning for designers](https://uxdesign.cc/an-intro-to-machine-learning-for-designers-5c74ba100257)
+  - [Don't Call AI "Magic"](https://points.datasociety.net/dont-call-ai-magic-142da16db408)
+  - [Design Patterns For AI Interfaces (Nordic.js 2025)](https://www.youtube.com/watch?v=ii_gpCkojew)
+  - [Read, nothing adopted: The Future Of Design: Human-Powered Or AI-Driven?](https://www.smashingmagazine.com/2022/12/future-design-human-powered-ai-driven/)
+  - [How AI has started to impact our work as designers](https://uxdesign.cc/how-ai-will-impact-your-routine-as-a-designer-2773a4b1728c)
+  - [UX design for implicit and explicit feedback in an AI product](https://becominghuman.ai/ux-design-for-implicit-and-explicit-feedback-in-an-ai-product-9497dce737ea)
 - Reading on colour · each article's own; ideas only, rewritten · shaped: colour, system
-  - [A detailed guide to colors in data vis style guides](https://www.datawrapper.de/blog/colors-for-data-vis-style-guides) · Lisa Charlotte Muth
-  - [The Underestimated Power Of Color In Mobile App Design](https://www.smashingmagazine.com/2017/01/underestimated-power-color-mobile-app-design/) · Nick Babich
-  - [Color in UI Design: A (Practical) Framework](https://marvelapp.com/blog/color-ui-design-practical-framework/) · Erik D. Kennedy
-  - [A Simple Web Developer's Guide To Color](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/) · Laura Elizabeth
-  - [Your Friendly Guide to Colors in Data Visualisation](https://blog.datawrapper.de/colorguide/) · Lisa Charlotte Rost
-  - [Does Your Product Actually Need Dark Mode?](https://www.commandbar.com/blog/dark-mode-considerations) · Cristina Bunea
-  - [OK, OKLCH: a color picker made to help think perceptively](https://evilmartians.com/chronicles/oklch-a-color-picker-made-to-help-think-perceptively) · Evil Martians
-  - [Accessibility: Improving The UX For Color-Blind Users](https://www.smashingmagazine.com/2016/06/improving-ux-for-color-blind-users/) · Adam Silver
-  - [How to create Dark mode for your designs in Figma](https://uxdesign.cc/how-to-create-dark-mode-for-your-designs-in-figma-f9dd28cf87c) · Rafael Sepeda
-  - [How to create a color ramp used in design systems](https://uxdesign.cc/how-to-create-a-color-ramp-used-in-design-systems-2edd5b93854c) · Katie Cooper
-  - [Building Your Color Palette](https://refactoringui.com/previews/building-your-color-palette/) · Refactoring UI
-  - [Accessible but never boring (Part 1)](https://medium.com/transferwise-design/accessible-but-never-boring-part-1-ec8222f1f364) · Stephanie Smith
-  - [Link colors and the rule of tincture](https://tess.oconnor.cx/2023/10/heraldic-link-colors) · Theresa O'Connor
-  - [The 12-bit rainbow palette](https://iamkate.com/data/12-bit-rainbow/) · Kate Morley
-  - [How to generate color palettes for design systems](https://mattstromawn.com/writing/generating-color-palettes/) · Matt Ström-Awn
-  - [Dark Mode: How Users Think About It and Issues to Avoid](https://www.nngroup.com/articles/dark-mode-users-issues/) · Nielsen Norman Group
-  - [Okay, Color Spaces](https://ericportis.com/posts/2024/okay-color-spaces/) · Eric Portis
-  - [How to pick more beautiful colors for your data visualizations](https://www.datawrapper.de/blog/beautifulcolors) · Lisa Charlotte Muth
-  - [Color Tools And Resources](https://www.smashingmagazine.com/2021/07/color-tools-resources/) · Cosima Mielke
-  - [Naming colors in design systems](https://adobe.design/stories/design-for-scale/naming-colors-in-design-systems) · Jess Sattell
-  - [Color in Design Systems](https://medium.com/eightshapes-llc/color-in-design-systems-a1c80f65fa3) · Nathan Curtis
-  - [Color within Constraints](https://medium.com/tap-to-dismiss/color-within-constraints-d6f777a3b72d) · Linzi Berry
-  - [The tortuous journey of enhancing our color palette](https://medium.com/doctolib/the-tortuous-journey-of-enhancing-our-color-palette-4616b5b9c43e) · Jérôme Benoit
-  - [The One Color Decision That Makes a UI Look Expensive](https://blog.stackademic.com/color-decision-premium-ui-design-d6890efe11ba) · Usman Writes
-  - [Color for brand designers working with product teams](https://uxdesign.cc/color-for-brand-designers-working-with-product-teams-3a0edb7b3cb9) · Katie Cooper
-  - [What are OKLCH colors?](https://jakub.kr/components/oklch-colors) · Jakub Krehel
-  - [6 Tips to Make Better Dark Theme](https://uxmisfit.com/2020/09/14/ui-tutorial-6-tips-to-make-better-dark-theme/) · UX Misfit
-  - [Color Spaces](https://ciechanow.ski/color-spaces/) · Bartosz Ciechanowski
-  - [Color for the Color-challenged](https://ferdychristant.com/color-for-the-color-challenged-884c7aa04a56) · Ferdy Christant
-  - [How to create a color palette for design systems](https://imperavi.com/blog/how-to-create-a-color-palette-for-design-systems/) · Alex Baranov
-  - [Color Psychology in UI Design: How Color Shapes User Behavior](https://palettevault.github.io/blog/color-psychology-ui-design/) · Palette Vault
-  - [Designing accessible color systems](https://stripe.com/blog/accessible-color-systems) · Daryl Koopersmith, Wilson Miner
-  - [Visual design rules you can safely follow every time](https://anthonyhobday.com/sideprojects/saferules/) · Anthony Hobday
-  - [Alternatives to Using Pure Black (#000000) for Text and Backgrounds](https://uxplanet.org/alternatives-to-using-pure-black-000000-for-text-and-backgrounds-54ef0e733cdb) · Dmitry Sergushkin
-  - [Building a Color Palette Framework](https://medium.com/sketch-app-sources/building-a-color-palette-framework-96dbda541c2e) · Rahul Chakraborty
-  - [How to start making pixel art #6](https://medium.com/pixel-grimoire/how-to-start-making-pixel-art-6-a74f562a4056) · Pedro Medeiros
-  - [The Case for Monochrome Data Visualization](https://medium.com/design-bootcamp/the-case-for-monochrome-data-visualization-53d2c90c6eb8) · Kay
-  - [Flexoki](https://stephango.com/flexoki) · Steph Ango
-  - [Why Cancel Buttons Should Never Have a Color](https://uxmovement.com/buttons/why-cancel-buttons-should-never-have-a-color/) · UX Movement
+  - [A detailed guide to colors in data vis style guides](https://www.datawrapper.de/blog/colors-for-data-vis-style-guides)
+  - [The Underestimated Power Of Color In Mobile App Design](https://www.smashingmagazine.com/2017/01/underestimated-power-color-mobile-app-design/)
+  - [Color in UI Design: A (Practical) Framework](https://marvelapp.com/blog/color-ui-design-practical-framework/)
+  - [A Simple Web Developer's Guide To Color](https://www.smashingmagazine.com/2016/04/web-developer-guide-color/)
+  - [Your Friendly Guide to Colors in Data Visualisation](https://blog.datawrapper.de/colorguide/)
+  - [Does Your Product Actually Need Dark Mode?](https://www.commandbar.com/blog/dark-mode-considerations)
+  - [OK, OKLCH: a color picker made to help think perceptively](https://evilmartians.com/chronicles/oklch-a-color-picker-made-to-help-think-perceptively)
+  - [Accessibility: Improving The UX For Color-Blind Users](https://www.smashingmagazine.com/2016/06/improving-ux-for-color-blind-users/)
+  - [How to create Dark mode for your designs in Figma](https://uxdesign.cc/how-to-create-dark-mode-for-your-designs-in-figma-f9dd28cf87c)
+  - [How to create a color ramp used in design systems](https://uxdesign.cc/how-to-create-a-color-ramp-used-in-design-systems-2edd5b93854c)
+  - [Building Your Color Palette](https://refactoringui.com/previews/building-your-color-palette/)
+  - [Accessible but never boring (Part 1)](https://medium.com/transferwise-design/accessible-but-never-boring-part-1-ec8222f1f364)
+  - [Link colors and the rule of tincture](https://tess.oconnor.cx/2023/10/heraldic-link-colors)
+  - [The 12-bit rainbow palette](https://iamkate.com/data/12-bit-rainbow/)
+  - [How to generate color palettes for design systems](https://mattstromawn.com/writing/generating-color-palettes/)
+  - [Dark Mode: How Users Think About It and Issues to Avoid](https://www.nngroup.com/articles/dark-mode-users-issues/)
+  - [Okay, Color Spaces](https://ericportis.com/posts/2024/okay-color-spaces/)
+  - [How to pick more beautiful colors for your data visualizations](https://www.datawrapper.de/blog/beautifulcolors)
+  - [Color Tools And Resources](https://www.smashingmagazine.com/2021/07/color-tools-resources/)
+  - [Naming colors in design systems](https://adobe.design/stories/design-for-scale/naming-colors-in-design-systems)
+  - [Color in Design Systems](https://medium.com/eightshapes-llc/color-in-design-systems-a1c80f65fa3)
+  - [Color within Constraints](https://medium.com/tap-to-dismiss/color-within-constraints-d6f777a3b72d)
+  - [The tortuous journey of enhancing our color palette](https://medium.com/doctolib/the-tortuous-journey-of-enhancing-our-color-palette-4616b5b9c43e)
+  - [The One Color Decision That Makes a UI Look Expensive](https://blog.stackademic.com/color-decision-premium-ui-design-d6890efe11ba)
+  - [Color for brand designers working with product teams](https://uxdesign.cc/color-for-brand-designers-working-with-product-teams-3a0edb7b3cb9)
+  - [What are OKLCH colors?](https://jakub.kr/components/oklch-colors)
+  - [6 Tips to Make Better Dark Theme](https://uxmisfit.com/2020/09/14/ui-tutorial-6-tips-to-make-better-dark-theme/)
+  - [Color Spaces](https://ciechanow.ski/color-spaces/)
+  - [Color for the Color-challenged](https://ferdychristant.com/color-for-the-color-challenged-884c7aa04a56)
+  - [How to create a color palette for design systems](https://imperavi.com/blog/how-to-create-a-color-palette-for-design-systems/)
+  - [Color Psychology in UI Design: How Color Shapes User Behavior](https://palettevault.github.io/blog/color-psychology-ui-design/)
+  - [Designing accessible color systems](https://stripe.com/blog/accessible-color-systems)
+  - [Visual design rules you can safely follow every time](https://anthonyhobday.com/sideprojects/saferules/)
+  - [Alternatives to Using Pure Black (#000000) for Text and Backgrounds](https://uxplanet.org/alternatives-to-using-pure-black-000000-for-text-and-backgrounds-54ef0e733cdb)
+  - [Building a Color Palette Framework](https://medium.com/sketch-app-sources/building-a-color-palette-framework-96dbda541c2e)
+  - [How to start making pixel art #6](https://medium.com/pixel-grimoire/how-to-start-making-pixel-art-6-a74f562a4056)
+  - [The Case for Monochrome Data Visualization](https://medium.com/design-bootcamp/the-case-for-monochrome-data-visualization-53d2c90c6eb8)
+  - [Flexoki](https://stephango.com/flexoki)
+  - [Why Cancel Buttons Should Never Have a Color](https://uxmovement.com/buttons/why-cancel-buttons-should-never-have-a-color/)
 - Reading on interface copy · each article's own; ideas only, rewritten · shaped: copy, system
-  - [Slack Copywriting: What They Say to 9.6 Million Pageviews Every Month](https://medium.com/swlh/slack-copywriting-what-they-say-to-9-6-million-pageviews-every-month-4351888f1c2c) · Herbert Lui
-  - [Testing Content](https://alistapart.com/article/testing-content/) · Angela Colter
-  - [Naming colors in design systems](https://adobe.design/stories/design-for-scale/naming-colors-in-design-systems) · Jess Sattell
-  - [Naming design tokens (UX Collective)](https://uxdesign.cc/naming-design-tokens-9454818ed7cb) · unknown in clip; likely Lukas Oppermann, confirm
-  - [13 Copywriting Tools For More Effective Writing](https://uxstudioteam.com/ux-blog/copywriting-tools/) · Dorka Kardos-Latif
-  - [The Decision You Make on Day One That Determines Whether Your Token System Survives Year Two](https://pixicstudio.medium.com/semantic-design-token-naming-that-survives-scale-af514ad4d521) · Usman Writes
-  - [How to Write Email Copy That Works (Without Being a Professional Writer)](https://www.campaignmonitor.com/blog/email-marketing/2019/06/how-to-write-email-copy-that-works-without-being-a-professional-writer/) · Amit Jain
-  - [A Practical Guide To Naming Things](https://www.smashingmagazine.com/2026/10/how-name-things/) · Vitaly Friedman
-  - [The Art of Voice and Tone in UX Writing](https://uxwritinghub.com/ux-writing-voice-and-tone/) · unknown
-  - [Stop Shaming Your Users for Micro Conversions](https://www.nngroup.com/articles/shaming-users/) · unknown in clip, check
-  - [185+ Action Verbs That'll Make Your Resume Shine](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) · The Muse editors
-  - [How to title your blog post or whatever](https://dynomight.net/titles/) · dynomight
-  - [10 Design Heuristics in UX Writing](https://uxwritinghub.com/10-design-heuristics-in-ux-writing/) · unknown
-  - [How To Test And Measure Content In UX](https://smart-interface-design-patterns.com/articles/content-testing/) · unknown in clip; likely Vitaly Friedman, confirm
-  - [The microcopyist: cancellation, confirmation, conflagration](https://uxdesign.cc/the-microcopyist-cancellation-confirmation-conflagration-8a6047a4cf9) · unknown; quotes Andrew Schmidt and Michael Strickland
-  - [How To Improve Your Microcopy: UX Writing Tips For Non-UX Writers](https://www.smashingmagazine.com/2024/06/how-improve-microcopy-ux-writing-tips-non-ux-writers/) · Irina Silyanova
-  - [Designing Better Error Messages UX](https://www.smashingmagazine.com/2022/08/error-messages-ux-design/) · Vitaly Friedman
-  - [The Language of Modular Design](https://alistapart.com/article/language-of-modular-design) · Alla Kholmatova
-  - [Reimagining a Token Taxonomy](https://medium.com/eightshapes-llc/reimagining-a-token-taxonomy-462d35b2b033) · Nathan Curtis
-  - [Onym (naming guide)](https://guide.onym.co/) · unknown
-  - [The Hawaii Missile Alert Culprit: Poorly Chosen File Names](https://articles.uie.com/the-hawaii-missile-alert-culprit-poorly-chosen-file-names/) · Jared M. Spool
-  - [GDPR as a mindset: Challenges of UX and microcopy (part 1)](https://blog.prototypr.io/gdpr-as-a-mindset-challenges-of-ux-and-microcopy-part-1-7f68cb9fc3c9) · Kinneret Yifrah
-  - [When life gives you lemons, write better error messages](https://wix-ux.com/when-life-gives-you-lemons-write-better-error-messages-46c5223e1a2f) · Jenni Nadler
-  - [The role of UX writing in design ethics](https://medium.com/dropbox-design/the-role-of-ux-writing-in-design-ethics-e9cbb456234c) · Andrea Drugay
-  - [Error-Message Guidelines](https://www.nngroup.com/articles/error-message-guidelines/) · Tanner Kohler, NN/g
-  - [Best Practices For Naming Design Tokens, Components And Variables](https://www.smashingmagazine.com/2024/05/naming-best-practices/) · Cosima Mielke
-  - [How to Name Your App](https://simplysecure.org/blog/how-to-name-your-app) · Ame Elliott
-  - [How to write (actually) good job descriptions](https://interviewing.io/blog/how-to-write-good-job-descriptions) · Aline Lerner
-  - [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98) · John Saito
-  - [Is this my interface or yours?](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256) · John Saito
-  - [Writing with respect](https://uxdesign.cc/writing-with-respect-fb3d9604a374) · Nick DiLallo
-  - [The Handy List of Human Words](https://medium.com/curiosity-by-design/the-handy-list-of-human-words-a70f13dde55e) · unknown
-  - [Micro-editing redundant words](https://sketchplanations.com/redundant-words) · Jono Hey
-  - [Finding Language/Market Fit: How to Make Customers Feel Like You've Read Their Minds](https://review.firstround.com/finding-language-market-fit-how-to-make-customers-feel-like-youve-read-their-minds) · Matt Lerner
-  - [Naming Tokens in Design Systems](https://medium.com/eightshapes-llc/naming-tokens-in-design-systems-9e86c7444676) · Nathan Curtis
-  - [We Value Your Privacy (At About $0.50): Dark Patterns in UI Copy](https://prototypr.io/post/we-value-your-privacy-at-about-0-50-dark-patterns-in-ui-copy/) · unknown
-  - [How To Write Inspiring Job Descriptions For UX](https://www.smashingmagazine.com/2015/11/writing-inspiring-job-descriptions-for-ux/) · Jay Kaufmann
-  - [Copy Docs: Make Your Microcopy Full And Consistent, And Maintain It](https://www.smashingmagazine.com/2020/11/copy-docs-microcopy/) · Valeriia Panina
-  - [Content Inventory and Auditing 101](https://www.nngroup.com/articles/content-audits/) · unknown
-  - [Testing Content with Users](https://www.nngroup.com/articles/testing-content-websites/) · Kate Moran
-  - [Indeed's Design Principles and How We Made Them](https://indeed.design/article/indeeds-design-principles-and-how-we-made-them) · Sam Burger
-  - [Error Messages Are an Anti-Pattern](https://www.uxmatters.com/mt/archives/2015/11/error-messages-are-an-anti-pattern.php) · Steven Hoober
-  - [A to Z of UX Writing for Product Managers & Designers](https://xplainerr.substack.com/p/a-to-z-of-ux-writing-for-product) · unknown
-  - [How to write a great error message](https://medium.com/@thomasfuchs/how-to-write-an-error-message-883718173322) · Thomas Fuchs
-  - [The technical side of UX Writing](https://uxwritinghub.com/the-technical-side-of-ux-writing/) · Gil Bouhnick
-  - [The anatomy of a people-first job ad](https://blog.peoplefirstjobs.com/the-anatomy-of-a-people-first-job-ad/) · unknown
-  - [Error states deserve more attention in product and design](https://javascript.plainenglish.io/error-state-ux-design-best-practices-for-forms-3479a9ab096d) · Usman Writes
-  - [Design words with data](https://medium.com/dropbox-design/design-words-with-data-fe3c525994e7) · John Saito
-  - [How to Write Microcopy That Improves the User Experience](https://blog.mozilla.org/ux/2020/11/how-to-write-microcopy-that-improves-the-user-experience/) · Betsy Mikel
-  - [A Guide to 'My' and 'Your' in UX Writing and Content Design](https://uxwritinghub.com/my-and-your-in-ux-writing/) · unknown
-  - [How to Test Your UX Copy (UX Knowledge Piece Sketch #19)](https://uxknowledgebase.com/how-to-test-your-ux-copy-ux-knowledge-piece-sketch-19-774eb67f3ad9) · Krisztina Szerovay
+  - [Slack Copywriting: What They Say to 9.6 Million Pageviews Every Month](https://medium.com/swlh/slack-copywriting-what-they-say-to-9-6-million-pageviews-every-month-4351888f1c2c)
+  - [Testing Content](https://alistapart.com/article/testing-content/)
+  - [Naming colors in design systems](https://adobe.design/stories/design-for-scale/naming-colors-in-design-systems)
+  - [Naming design tokens (UX Collective)](https://uxdesign.cc/naming-design-tokens-9454818ed7cb)
+  - [13 Copywriting Tools For More Effective Writing](https://uxstudioteam.com/ux-blog/copywriting-tools/)
+  - [The Decision You Make on Day One That Determines Whether Your Token System Survives Year Two](https://pixicstudio.medium.com/semantic-design-token-naming-that-survives-scale-af514ad4d521)
+  - [How to Write Email Copy That Works (Without Being a Professional Writer)](https://www.campaignmonitor.com/blog/email-marketing/2019/06/how-to-write-email-copy-that-works-without-being-a-professional-writer/)
+  - [A Practical Guide To Naming Things](https://www.smashingmagazine.com/2026/10/how-name-things/)
+  - [The Art of Voice and Tone in UX Writing](https://uxwritinghub.com/ux-writing-voice-and-tone/)
+  - [Stop Shaming Your Users for Micro Conversions](https://www.nngroup.com/articles/shaming-users/)
+  - [185+ Action Verbs That'll Make Your Resume Shine](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome)
+  - [How to title your blog post or whatever](https://dynomight.net/titles/)
+  - [10 Design Heuristics in UX Writing](https://uxwritinghub.com/10-design-heuristics-in-ux-writing/)
+  - [How To Test And Measure Content In UX](https://smart-interface-design-patterns.com/articles/content-testing/)
+  - [The microcopyist: cancellation, confirmation, conflagration](https://uxdesign.cc/the-microcopyist-cancellation-confirmation-conflagration-8a6047a4cf9)
+  - [How To Improve Your Microcopy: UX Writing Tips For Non-UX Writers](https://www.smashingmagazine.com/2024/06/how-improve-microcopy-ux-writing-tips-non-ux-writers/)
+  - [Designing Better Error Messages UX](https://www.smashingmagazine.com/2022/08/error-messages-ux-design/)
+  - [The Language of Modular Design](https://alistapart.com/article/language-of-modular-design)
+  - [Reimagining a Token Taxonomy](https://medium.com/eightshapes-llc/reimagining-a-token-taxonomy-462d35b2b033)
+  - [Onym (naming guide)](https://guide.onym.co/)
+  - [The Hawaii Missile Alert Culprit: Poorly Chosen File Names](https://articles.uie.com/the-hawaii-missile-alert-culprit-poorly-chosen-file-names/)
+  - [GDPR as a mindset: Challenges of UX and microcopy (part 1)](https://blog.prototypr.io/gdpr-as-a-mindset-challenges-of-ux-and-microcopy-part-1-7f68cb9fc3c9)
+  - [When life gives you lemons, write better error messages](https://wix-ux.com/when-life-gives-you-lemons-write-better-error-messages-46c5223e1a2f)
+  - [The role of UX writing in design ethics](https://medium.com/dropbox-design/the-role-of-ux-writing-in-design-ethics-e9cbb456234c)
+  - [Error-Message Guidelines](https://www.nngroup.com/articles/error-message-guidelines/)
+  - [Best Practices For Naming Design Tokens, Components And Variables](https://www.smashingmagazine.com/2024/05/naming-best-practices/)
+  - [How to Name Your App](https://simplysecure.org/blog/how-to-name-your-app)
+  - [How to write (actually) good job descriptions](https://interviewing.io/blog/how-to-write-good-job-descriptions)
+  - [Making a case for letter case](https://medium.com/@jsaito/making-a-case-for-letter-case-19d09f653c98)
+  - [Is this my interface or yours?](https://medium.com/@jsaito/is-this-my-interface-or-yours-b09a7a795256)
+  - [Writing with respect](https://uxdesign.cc/writing-with-respect-fb3d9604a374)
+  - [The Handy List of Human Words](https://medium.com/curiosity-by-design/the-handy-list-of-human-words-a70f13dde55e)
+  - [Micro-editing redundant words](https://sketchplanations.com/redundant-words)
+  - [Finding Language/Market Fit: How to Make Customers Feel Like You've Read Their Minds](https://review.firstround.com/finding-language-market-fit-how-to-make-customers-feel-like-youve-read-their-minds)
+  - [Naming Tokens in Design Systems](https://medium.com/eightshapes-llc/naming-tokens-in-design-systems-9e86c7444676)
+  - [We Value Your Privacy (At About $0.50): Dark Patterns in UI Copy](https://prototypr.io/post/we-value-your-privacy-at-about-0-50-dark-patterns-in-ui-copy/)
+  - [How To Write Inspiring Job Descriptions For UX](https://www.smashingmagazine.com/2015/11/writing-inspiring-job-descriptions-for-ux/)
+  - [Copy Docs: Make Your Microcopy Full And Consistent, And Maintain It](https://www.smashingmagazine.com/2020/11/copy-docs-microcopy/)
+  - [Content Inventory and Auditing 101](https://www.nngroup.com/articles/content-audits/)
+  - [Testing Content with Users](https://www.nngroup.com/articles/testing-content-websites/)
+  - [Indeed's Design Principles and How We Made Them](https://indeed.design/article/indeeds-design-principles-and-how-we-made-them)
+  - [Error Messages Are an Anti-Pattern](https://www.uxmatters.com/mt/archives/2015/11/error-messages-are-an-anti-pattern.php)
+  - [A to Z of UX Writing for Product Managers & Designers](https://xplainerr.substack.com/p/a-to-z-of-ux-writing-for-product)
+  - [How to write a great error message](https://medium.com/@thomasfuchs/how-to-write-an-error-message-883718173322)
+  - [The technical side of UX Writing](https://uxwritinghub.com/the-technical-side-of-ux-writing/)
+  - [The anatomy of a people-first job ad](https://blog.peoplefirstjobs.com/the-anatomy-of-a-people-first-job-ad/)
+  - [Error states deserve more attention in product and design](https://javascript.plainenglish.io/error-state-ux-design-best-practices-for-forms-3479a9ab096d)
+  - [Design words with data](https://medium.com/dropbox-design/design-words-with-data-fe3c525994e7)
+  - [How to Write Microcopy That Improves the User Experience](https://blog.mozilla.org/ux/2020/11/how-to-write-microcopy-that-improves-the-user-experience/)
+  - [A Guide to 'My' and 'Your' in UX Writing and Content Design](https://uxwritinghub.com/my-and-your-in-ux-writing/)
+  - [How to Test Your UX Copy (UX Knowledge Piece Sketch #19)](https://uxknowledgebase.com/how-to-test-your-ux-copy-ux-knowledge-piece-sketch-19-774eb67f3ad9)
+- Reading on layout and systems · each article's own; ideas only, rewritten · shaped: layout, system
+  - [How To Use Spaces In Web Design With Gestalt Principles](https://www.smashingmagazine.com/2019/04/spaces-web-design-gestalt-principles/)
+  - [UI Density](https://matthewstrom.com/writing/ui-density/)
+  - [The Negative Impact of Mobile-First Web Design on Desktop](https://www.nngroup.com/articles/content-dispersion/)
+  - [Design Principles: Introduction To Hierarchy](https://uxplanet.org/design-principles-introduction-to-hierarchy-ec56fcbd0306)
+  - [The story of Swiss Design: from visionary masters to modern branding](https://admindagency.com/exploring-the-depths-of-swiss-design/)
+  - [Space in Design Systems](https://medium.com/eightshapes-llc/space-in-design-systems-188bcbae0d62)
+  - [Responsive Strategy](http://bradfrost.com/blog/post/responsive-strategy/)
+  - [The ideal viewport doesn't exist](https://viewports.fyi/)
+  - [Designing with a fluid space palette](https://utopia.fyi/blog/designing-with-a-fluid-space-palette/)
+  - [Saying bye to 4px spacing and hello to Fibonacci](https://medium.com/@disco_lu/saying-bye-to-4px-spacing-and-hello-to-fibonacci-58477e3ecca3)
+  - [8-Point Grid: Borders and Layouts](https://builttoadapt.io/8-point-grid-borders-and-layouts-e91eb97f5091)
+  - [8pt Material Design GUI Templates](https://medium.com/@_bklmn/8pt-gui-templates-ed8798badab3)
+  - [Pinball User Interface](https://www.lukew.com/ff/entry.asp?2059)
+  - [Exploring Universal And Cognitive-Friendly UX Design Through Pivot Tables And Grids](https://www.smashingmagazine.com/2023/06/universal-cognitive-friendly-ux-design-tables-grids/)
+  - [An Introduction to Constraint Based Design Systems](https://www.colepeters.dev/posts/an-introduction-to-constraint-based-design-systems)
+  - [Design Tokens beyond colors, typography, and spacing](https://medium.com/bumble-tech/design-tokens-beyond-colors-typography-and-spacing-ad7c98f4f228)
+  - [Design APIs: The Evolution of Design Systems](https://mattstromawn.com/writing/design-apis/)
+  - [Naming design tokens](https://uxdesign.cc/naming-design-tokens-9454818ed7cb)
+  - [A beginner's guide to Design Tokens](https://uxdesign.cc/a-beginners-guide-to-design-tokens-191e90fac9c8)
+  - [My Five Biggest Design System Mistakes](https://medium.com/@subcide/my-five-biggest-design-system-mistakes-4725859926c2)
+  - [Design tokens demystified](https://medium.com/design-bootcamp/design-tokens-demystified-8c301c97fe2f)
+  - [Design Tokens- Future of Design Systems](https://bootcamp.uxdesign.cc/design-tokens-future-of-design-systems-ccdb15ee2db)
+  - [The Multi-All-The-Things Organization](https://bradfrost.com/blog/post/the-multi-all-the-things-organization/)
+  - [How to make Claude Code follow your design system in Figma](https://uxdesign.cc/how-to-make-claude-code-follow-your-design-system-in-figma-559618cffaa9)
+  - [Designing a styleguide: elements that go into building compelling products](https://medium.freecodecamp.com/designing-a-styleguide-elements-that-go-into-functional-and-beautiful-products-ff1621e00a0e)
+  - [From Good To Great In Dashboard Design: Research, Decluttering And Data Viz](https://www.smashingmagazine.com/2021/11/dashboard-design-research-decluttering-data-viz/)
+  - [Designing memorable dashboards](https://uxdesign.cc/designing-memorable-dashboards-4a4fc2d829a4)
+  - [Rethinking Data Visualisation: A UX Approach To Dashboards That Actually Drives Decisions](https://www.smashingmagazine.com/2026/08/rethinking-data-visualisation-ux-approach-dashboards/)
+  - [7 deadly sins of data visualization](https://medium.com/design-bridges/dataviz-sins-976f3a08948c)
+  - [Metric Display Standards](https://medium.com/salesforce-ux/metric-display-standards-54736533c81)
+  - [Dashboards: Making Charts and Graphs Easier to Understand](https://www.nngroup.com/articles/dashboards-preattentive/)
+  - [How Narrative strategies were used to counter information overload](https://medium.com/awful-awkward-awesome-the-in-betweens/how-narrative-strategies-enhance-user-experience-and-counter-information-overload-e136c65a3956)
+  - [What is good and bad about the F-35 cockpit: A 'Panther' pilot's guide to modern cockpits](https://hushkit.net/2021/01/21/what-is-good-and-bad-about-the-f-35-cockpit-a-panthers-pilots-guide-to-modern-cockpits/)
+  - [Designing better tables for enterprise applications](https://uxdesign.cc/designing-better-tables-for-enterprise-applications-f9ef545e9fbd)
+  - [Are data dashboards vanity projects?](https://uxdesign.cc/are-data-dashboards-vanity-projects-e19929bb1c41)
+  - [Mobile Tables: Comparisons and Other Data Tables](https://www.nngroup.com/articles/mobile-tables/)
+  - [Design Better Data Tables](https://medium.com/mission-log/design-better-data-tables-430a30a00d8c)
+  - [Resizing Tables with Sketch 39](https://medium.com/sketch-app-sources/https-medium-com-megaroeny-resizing-tables-with-sketch-3-9-2e02e6382d3d)
+  - [How to design data tables for phones](https://uxdesign.cc/how-to-design-data-tables-for-phones-7ed6b04da10)
+  - [Dashboard Design Patterns](https://dashboarddesignpatterns.github.io/)
 - Reading on motion and interaction · each article's own; ideas only, rewritten · shaped: motion
-  - [Designing The Perfect Slider](https://www.smashingmagazine.com/2017/07/designing-perfect-slider/) · Vitaly Friedman
-  - [A list of every interaction design concept](https://anthonyhobday.com/sideprojects/interactionconcepts/) · Anthony Hobday
-  - [On Designing For Children](https://shaneosullivan.wordpress.com/2025/07/28/on-designing-for-children/) · Shane O'Sullivan
-  - [Integrating Animation into a Design System](https://alistapart.com/article/integrating-animation-into-a-design-system) · Alla Kholmatova
-  - [The Sound of Software](https://www.notboring.software/words/the-sound-of-software) · Andy Allen and Thomas Williams
-  - [Tiny Wins](http://joelcalifa.com/blog/tiny-wins/) · Joel Califa
-  - [Transition animations: a practical guide](https://uxdesign.cc/transition-animations-a-practical-guide-5dba4d42f659) · Dongkyu Lee
-  - [How Functional Animation Helps Improve User Experience](https://www.smashingmagazine.com/2017/01/how-functional-animation-helps-improve-user-experience/) · unknown
-  - [Pleasure, Flow, and Meaning: The 3 Approaches to Designing for Delight](https://articles.uie.com/pleasure_flow_and_meaning/) · Jared M. Spool
-  - [Don't Prioritize Efficiency Over Expectations](https://www.nngroup.com/articles/efficiency-vs-expectations/) · Aurora Harley
-  - [Beyond the UX Tipping Point](https://medium.com/uie-brain-sparks/beyond-the-ux-tipping-point-ac5ee6c4a7e2) · Jared M. Spool
-  - [Improving products, one microinteraction at a time](https://medium.com/@mvharshavardhan/improving-products-one-microinteraction-at-a-time-5e9edc8b0be5) · Harshavardhan M V
-  - [An Introduction to Interaction Flows](https://uxplanet.org/an-introduction-to-interaction-flows-a4f783402529) · Havana Nguyen
-  - [Guiding principles to design for delight](https://uxplanet.org/guiding-principles-to-design-for-delight-a1d04a809fd9) · Tarek Sadi
-  - [Hidden vs. Disabled In UX](https://www.smashingmagazine.com/2024/05/hidden-vs-disabled-ux/) · Vitaly Friedman
-  - [Motion UI Design Principles](http://www.beyondkinetic.com/motion-ui-design-principles/) · unknown
-  - [A Designer's Guide to Documenting Accessibility & User Interactions](https://stephaniewalter.design/blog/a-designers-guide-to-documenting-accessibility-user-interactions/) · Stéphanie Walter
-  - [How Video Games Inspire Great UX](https://jenson.org/games/) · Scott Jenson
-  - [Adding Motion to the next decade of Atomic Design](https://uxdesign.cc/adding-motion-to-the-next-decade-of-atomic-design-c291abd043bc) · Darren Yeo
-  - [Responsible interaction design](https://www.vickyteinaki.com/blog/responsible-interaction-design/) · Vicky Teinaki
-  - [Stop Sprinkling Emotion, Start Creating Magic and Meaning (UX Magazine)](http://uxmag.com/articles/stop-sprinkling-emotion-start-creating-magic-and-meaning) · unknown
-  - [Microinteractions in User Experience](https://www.nngroup.com/articles/microinteractions/) · Alita Joyce
-  - [Designing for "delight" is dead](https://uxdesign.cc/designing-for-delight-is-dead-677bca6aebd1) · Alex Klein
-  - [Spatial Computing: A New Paradigm of Interaction (UXmatters)](https://www.uxmatters.com/mt/archives/2024/02/spatial-computing-a-new-paradigm-of-interaction.php) · Ken Olewiler
-  - [Three Pillars of User Delight](https://www.nngroup.com/articles/pillars-user-delight/) · unknown
-  - [Designing (and Learning From) a Teachable Machine](https://design.google/library/designing-and-learning-teachable-machine/) · Barron Webster
-  - [How to Boost Engagement by Celebrating Completed Tasks](https://uxplanet.org/how-to-boost-engagement-by-celebrating-completed-tasks-9de283812d3a) · Sofia Quintero
-  - [The UX of LEGO Interface Panels](https://interactionmagic.com/UX-LEGO-Interfaces/) · George Cave
-  - [A Brief Rant on the Future of Interaction Design](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign) · Bret Victor
-  - [Is 'Delight' the Best UX Design Intention?](https://jmspool.medium.com/is-delight-the-best-ux-design-intention-331053fca4b1) · Jared M. Spool
-  - [3 ways friction can improve your UX](http://blog.invisionapp.com/3-ways-friction-can-improve-your-ux/) · Dina Chaiffetz
-  - [The Psychological Reason Users Trust a Slower Animation More Than a Fast One](https://pixicstudio.medium.com/css-animations-user-psychology-1fcb8165db4a) · Usman Writes
-  - [MIX10: Developing Natural User Interfaces](https://www.lukew.com/ff/entry.asp?1027) · Luke Wroblewski
-  - [Using Artificial Intelligence to Augment Human Intelligence](https://distill.pub/2017/aia/) · Shan Carter and Michael Nielsen
-  - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc) · Issara Willenskomer
-  - [The invisible problem](https://jenson.org/text/) · Scott Jenson
-  - [Invisible Details of Interaction Design](https://rauno.me/craft/interaction-design) · Rauno Freiberg
-  - [Giving Your Product A Soul](https://www.smashingmagazine.com/2016/10/giving-your-product-a-soul/) · unknown
-  - [Game design, not gamification (7 principles of game design)](https://blog.superhuman.com/game-design-not-gamification/) · Rahul Vohra
-  - [The World's Most Satisfying Checkbox](https://www.andy.works/words/the-most-satisfying-checkbox) · unknown
-  - [How Do You Design Interaction?](http://www.smashingmagazine.com/2014/07/21/how-do-you-design-interaction/) · unknown
-  - [Affordances: The Designer's Secret Weapon](http://inside.envato.com/affordances-the-designers-secret-weapon/) · Jerry Cao
-  - [Understanding the Kano Model: A Tool for Sophisticated Designers](https://articles.centercentre.com/understanding-the-kano-model-a-tool-for-sophisticated-designers/) · Jared M. Spool
-  - [The Two UX Gulfs: Evaluation and Execution](https://www.nngroup.com/articles/two-ux-gulfs-evaluation-execution/) · Kathryn Whitenton
-  - [Working Memory and External Memory](https://www.nngroup.com/articles/working-memory-external-memory/) · Raluca Budiu
-  - [The Intuitive and the Unlearnable](https://medium.com/@cwodtke/the-intuitive-and-the-unlearnable-cccffd9a762) · Christina Wodtke
-  - [Fitting Animations into Your UX Strategy](https://medium.com/lukibear-stories/fitting-animations-into-your-ux-strategy-a9e3ac79f8e5) · unknown
-  - [The Importance of Cognitive Bias in Experience Design](https://uxdesign.cc/the-importance-of-cognitive-bias-in-experience-design-66feeef50c5b) · unknown
-  - [Success States Design](https://uxplanet.org/success-states-design-44572c2b3d1f) · Nick Babich
-  - [The Eight Golden Rules of Interface Design](https://www.cs.umd.edu/users/ben/goldenrules.html) · Ben Shneiderman
+  - [Designing The Perfect Slider](https://www.smashingmagazine.com/2017/07/designing-perfect-slider/)
+  - [A list of every interaction design concept](https://anthonyhobday.com/sideprojects/interactionconcepts/)
+  - [On Designing For Children](https://shaneosullivan.wordpress.com/2025/07/28/on-designing-for-children/)
+  - [Integrating Animation into a Design System](https://alistapart.com/article/integrating-animation-into-a-design-system)
+  - [The Sound of Software](https://www.notboring.software/words/the-sound-of-software)
+  - [Tiny Wins](http://joelcalifa.com/blog/tiny-wins/)
+  - [Transition animations: a practical guide](https://uxdesign.cc/transition-animations-a-practical-guide-5dba4d42f659)
+  - [How Functional Animation Helps Improve User Experience](https://www.smashingmagazine.com/2017/01/how-functional-animation-helps-improve-user-experience/)
+  - [Pleasure, Flow, and Meaning: The 3 Approaches to Designing for Delight](https://articles.uie.com/pleasure_flow_and_meaning/)
+  - [Don't Prioritize Efficiency Over Expectations](https://www.nngroup.com/articles/efficiency-vs-expectations/)
+  - [Beyond the UX Tipping Point](https://medium.com/uie-brain-sparks/beyond-the-ux-tipping-point-ac5ee6c4a7e2)
+  - [Improving products, one microinteraction at a time](https://medium.com/@mvharshavardhan/improving-products-one-microinteraction-at-a-time-5e9edc8b0be5)
+  - [An Introduction to Interaction Flows](https://uxplanet.org/an-introduction-to-interaction-flows-a4f783402529)
+  - [Guiding principles to design for delight](https://uxplanet.org/guiding-principles-to-design-for-delight-a1d04a809fd9)
+  - [Hidden vs. Disabled In UX](https://www.smashingmagazine.com/2024/05/hidden-vs-disabled-ux/)
+  - [Motion UI Design Principles](http://www.beyondkinetic.com/motion-ui-design-principles/)
+  - [A Designer's Guide to Documenting Accessibility & User Interactions](https://stephaniewalter.design/blog/a-designers-guide-to-documenting-accessibility-user-interactions/)
+  - [How Video Games Inspire Great UX](https://jenson.org/games/)
+  - [Adding Motion to the next decade of Atomic Design](https://uxdesign.cc/adding-motion-to-the-next-decade-of-atomic-design-c291abd043bc)
+  - [Responsible interaction design](https://www.vickyteinaki.com/blog/responsible-interaction-design/)
+  - [Stop Sprinkling Emotion, Start Creating Magic and Meaning (UX Magazine)](http://uxmag.com/articles/stop-sprinkling-emotion-start-creating-magic-and-meaning)
+  - [Microinteractions in User Experience](https://www.nngroup.com/articles/microinteractions/)
+  - [Designing for "delight" is dead](https://uxdesign.cc/designing-for-delight-is-dead-677bca6aebd1)
+  - [Spatial Computing: A New Paradigm of Interaction (UXmatters)](https://www.uxmatters.com/mt/archives/2024/02/spatial-computing-a-new-paradigm-of-interaction.php)
+  - [Three Pillars of User Delight](https://www.nngroup.com/articles/pillars-user-delight/)
+  - [Designing (and Learning From) a Teachable Machine](https://design.google/library/designing-and-learning-teachable-machine/)
+  - [How to Boost Engagement by Celebrating Completed Tasks](https://uxplanet.org/how-to-boost-engagement-by-celebrating-completed-tasks-9de283812d3a)
+  - [The UX of LEGO Interface Panels](https://interactionmagic.com/UX-LEGO-Interfaces/)
+  - [A Brief Rant on the Future of Interaction Design](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign)
+  - [Is 'Delight' the Best UX Design Intention?](https://jmspool.medium.com/is-delight-the-best-ux-design-intention-331053fca4b1)
+  - [3 ways friction can improve your UX](http://blog.invisionapp.com/3-ways-friction-can-improve-your-ux/)
+  - [The Psychological Reason Users Trust a Slower Animation More Than a Fast One](https://pixicstudio.medium.com/css-animations-user-psychology-1fcb8165db4a)
+  - [MIX10: Developing Natural User Interfaces](https://www.lukew.com/ff/entry.asp?1027)
+  - [Using Artificial Intelligence to Augment Human Intelligence](https://distill.pub/2017/aia/)
+  - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
+  - [The invisible problem](https://jenson.org/text/)
+  - [Invisible Details of Interaction Design](https://rauno.me/craft/interaction-design)
+  - [Giving Your Product A Soul](https://www.smashingmagazine.com/2016/10/giving-your-product-a-soul/)
+  - [Game design, not gamification (7 principles of game design)](https://blog.superhuman.com/game-design-not-gamification/)
+  - [The World's Most Satisfying Checkbox](https://www.andy.works/words/the-most-satisfying-checkbox)
+  - [How Do You Design Interaction?](http://www.smashingmagazine.com/2014/07/21/how-do-you-design-interaction/)
+  - [Affordances: The Designer's Secret Weapon](http://inside.envato.com/affordances-the-designers-secret-weapon/)
+  - [Understanding the Kano Model: A Tool for Sophisticated Designers](https://articles.centercentre.com/understanding-the-kano-model-a-tool-for-sophisticated-designers/)
+  - [The Two UX Gulfs: Evaluation and Execution](https://www.nngroup.com/articles/two-ux-gulfs-evaluation-execution/)
+  - [Working Memory and External Memory](https://www.nngroup.com/articles/working-memory-external-memory/)
+  - [The Intuitive and the Unlearnable](https://medium.com/@cwodtke/the-intuitive-and-the-unlearnable-cccffd9a762)
+  - [Fitting Animations into Your UX Strategy](https://medium.com/lukibear-stories/fitting-animations-into-your-ux-strategy-a9e3ac79f8e5)
+  - [The Importance of Cognitive Bias in Experience Design](https://uxdesign.cc/the-importance-of-cognitive-bias-in-experience-design-66feeef50c5b)
+  - [Success States Design](https://uxplanet.org/success-states-design-44572c2b3d1f)
+  - [The Eight Golden Rules of Interface Design](https://www.cs.umd.edu/users/ben/goldenrules.html)
 - Reading on taste and craft · each article's own; ideas only, rewritten · shaped: copy, interaction, layout, ux
-  - [Decentralizing quality](https://matthewstrom.com/writing/decentralizing-quality/) · Matthew Strom
-  - [Dieter Rams avoids computers. His ten rules still fit designing for AI.](https://uxdesign.cc/dieter-rams-avoids-computers-his-ten-rules-still-fit-designing-for-ai-499229fd049e) · Patrick Neeman
-  - [AI or No AI, Taste Is Not a Design Methodology](https://aiforux.substack.com/p/ai-or-no-ai-taste-is-not-a-design) · Patrick Neeman
-  - [What is design accountable for in a product company?](https://uxdesign.cc/what-is-design-accountable-for-in-a-product-company-e13a483a3d8d) · unknown
-  - [Optical Effects in User Interfaces (for True Nerds)](https://medium.muz.li/optical-effects-9fca82b4cd9a) · Slava Shestopalov
-  - [Notes on visual design](https://anthonyhobday.com/blog/20260411) · Anthony Hobday
-  - [Tiny Wins](http://joelcalifa.com/blog/tiny-wins/) · Joel Califa
-  - [Good designers don't make good design](https://blog.prototypr.io/good-designers-dont-make-good-design-be338b5b7f10) · Ákos Csertán
-  - [Creating Etsy's Design Principles](https://medium.com/etsy-design/creating-etsys-design-principles-4faf31914be3) · Magera Moon
-  - [The Aesthetic-Usability Effect](https://www.nngroup.com/articles/aesthetic-usability-effect/) · Kate Meyer
-  - [Marking Required Fields in Forms](https://www.nngroup.com/articles/required-fields/) · Raluca Budiu
-  - [Why is quality so rare?](https://linear.app/blog/why-is-quality-so-rare) · Karri Saarinen
-  - [The Vegas Buffet Paradox](https://www.rishidean.com/the-vegas-buffet-paradox/) · Rishi Dean
-  - [Designing Depth](https://rauno.me/craft/depth) · Rauno Freiberg
-  - [Google and the Resurgence of Italian Design](https://blog.prototypr.io/google-and-the-resurgence-of-italian-design-e9234cf3d073) · unknown
-  - [Dieter Rams' 10 Principles for Good Design](https://www.3pillarglobal.com/insights/dieter-rams-10-principles-good-design) · unknown
-  - [The art of prototyping](https://www.proofofconcept.pub/p/the-art-of-prototyping) · David Hoang
-  - [Why do we round corners?](https://uxdesign.cc/why-do-we-round-corners-5145a90da6ed) · Gonçalo Dias
-  - [Of course you can measure design quality](https://www.petermerholz.com/newsletter/of-course-you-can-measure-design-quality/) · Peter Merholz
-  - [The role of taste in design](https://cennydd.com/writing/the-role-of-taste-in-design) · Cennydd Bowles
-  - [Good design](https://www.vitsoe.com/us/about/good-design) · Dieter Rams, published by Vitsœ
-  - [Beliefs about quality I want to disprove](https://anthonyhobday.com/blog/20240428.html) · Anthony Hobday
-  - [Questions for an interface design critique](https://anthonyhobday.com/blog/20230207.html) · Anthony Hobday
-  - [Molly guard in reverse](https://unsung.aresluna.org/molly-guard-in-reverse/) · Marcin Wichary
-  - [The age of average](https://www.alexmurrell.co.uk/articles/the-age-of-average) · Alex Murrell
-  - [The typography of dates, times, & filenames](https://designdebt.club/the-typography-of-dates-times-filenames/) · Dale de Silva
-  - [The Cost of Craft](https://gk3fyi.substack.com/p/the-cost-of-craft) · George Kedenburg III
-  - [UI Density](https://matthewstrom.com/writing/ui-density/) · Matthew Ström
-  - [Is it good design, or does it just look good?](https://uxdesign.cc/is-it-good-design-or-does-it-just-look-good-e6c5d175627f) · James Harrison
-  - [Prioritizing Design Critique, Part 2](https://www.uxmatters.com/mt/archives/2019/08/prioritizing-design-critique-part-2.php) · Jonathan Walter
-  - [The Quality Cliff](https://www.wanderingwonderingstar.com/p/the-quality-cliff) · JoRoan Lazaro
-  - [Five Indispensable Skills for UX Mastery](http://www.uie.com/articles/indispensable_skills) · Jared M. Spool
-  - [Details That Make Interfaces Feel Better](https://jakub.kr/writing/details-that-make-interfaces-feel-better) · Jakub Krehel
-  - [Craft, Stewardship, & Choosing Your Own Destiny in a New Era of Design](https://chadsnewsletter.substack.com/p/craft-stewardship-and-choosing-your) · Chad Johnson
-  - [X to Close](https://medium.com/re-form/x-to-close-417936dfc0dc) · Lauren Archer
-  - [Part 2: Regenerating beauty in the age of AI](https://udanium.substack.com/p/part-2-regenerating-beauty-in-the) · Uday Gajendar
-  - [Beyond "done": prioritizing quality in product experiences](https://uxdesign.cc/beyond-done-prioritizing-quality-in-product-experiences-99f816ded79e) · Luke Anthony Firth
-  - [How designers can use unit testing to build resilient and happy design systems](http://product.voxmedia.com/2016/4/20/11458814/how-designers-can-use-unit-testing-to-build-resilient-and-happy-design-systems) · Alisha Ramos
-  - [Training design senses](https://www.proofofconcept.pub/p/training-design-senses) · David Hoang
-  - [Craft](https://www.doc.cc/articles/craft) · DOC
-  - [The polish paradox](https://matthewstrom.com/writing/the-polish-paradox/) · Matthew Ström
-  - [Stop talking about taste](https://somedesigners.substack.com/p/stop-talking-about-taste) · Raff Di Meo
-  - [Forget about the Golden Ratio and let's talk about Order vs Complexity](https://blog.prototypr.io/forget-about-the-golden-ratio-and-lets-talk-about-order-vs-complexity-23e1edc6a96b) · unknown
-  - [The Poop in the Ice Cream](http://www.helloerik.com/the-poop-in-the-ice-cream) · Erik Flowers
-  - [Signals of interface quality](https://www.proofofconcept.pub/p/signals-of-interface-quality) · David Hoang
-  - [Design Quality Components](https://medium.com/tap-to-dismiss/design-quality-components-a86ec8691fd2) · Linzi Berry
-  - [Design detail: crafting better shadows for interaction](https://uxdesign.cc/design-detail-crafting-better-shadows-for-interaction-b94796a29664) · David Hall
-  - [Stop talking about "quality" (Design Dept. newsletter)](https://mailchi.mp/cbf4013f9e46/stop-waiting-for-others-to-translate-design-20205326) · Mia Blume
-  - [Craft is mindset, quality is the output (LinkedIn post)](https://www.linkedin.com/posts/karrisaarinen_what-i-talked-about-at-stripe-sessions-activity-7189745129660780544-xdka/) · Karri Saarinen
-  - [Notes on software quality](https://anthonyhobday.com/blog/20260410) · Anthony Hobday
-  - [Craft: thoughts on elevating product quality](https://paulstamatiou.com/craft/) · Paul Stamatiou
-  - [The Making of Cursor's Icons](https://www.minoradventures.co/blog/the-making-of-cursors-icons) · Marek Minor
-  - [Prioritizing Design Critique, Part 1](https://www.uxmatters.com/mt/archives/2019/07/prioritizing-design-critique-part-1.php) · Jonathan Walter
-  - [I set out to create pixel perfect icons](https://blog.ginetta.net/i-set-out-to-create-pixel-perfect-icons-heres-what-i-discovered-along-the-way-4e46378932df) · unknown
-  - [Microinteractions in User Experience](https://www.nngroup.com/articles/microinteractions/) · Alita Joyce
-  - [Dieter Rams: 10 Timeless Commandments for Good Design](https://www.interaction-design.org/literature/article/dieter-rams-10-timeless-commandments-for-good-design) · Muriel Garreta Domingo
-  - [What is "good design," anyway?](https://www.petermerholz.com/blog/what-is-good-design-anyway-its-crucial-for-design-orgs-to-define-quality/) · Peter Merholz
-  - [Principles of Product Design](http://bokardo.com/principles-of-product-design/) · Joshua Porter
-  - [Are bad designers hiding behind the term "UX"?](https://uxdesign.cc/are-bad-designers-hiding-behind-the-term-ux-c3e30f0a4778) · Fabricio Teixeira
-  - [Craft in design: what it is and why it matters](https://slack.design/articles/craft-in-design-what-it-is-why-it-matters/) · unknown
-  - [How I review design work](https://uxdesign.cc/how-i-review-design-work-6323a06a4932) · unknown
-  - [Great software design looks underwhelming](https://www.seangoedecke.com/great-software-design/) · Sean Goedecke
-  - [The craft we forgot](https://udanium.substack.com/p/the-craft-we-forgot) · Uday Gajendar
-  - [The UX battle of 2023: craft vs. process](https://uxdesign.cc/the-ux-battle-of-2023-craft-vs-process-f426a9507ce0) · Nicole Gallardo
-  - [A design reset (part I)](https://linear.app/blog/a-design-reset) · unknown
-  - [Improving design quality in a fast growth company](https://medium.com/@MarcoSuarez/improving-design-quality-in-a-fast-growth-company-69dbb3318f85) · Marco Suarez
-  - [Improving the Typography of the iOS clock](https://pimpmytype.com/ios-clock/) · Oliver Schöndorfer
-  - [The obsession over craft](https://www.proofofconcept.pub/p/the-obsession-over-craft) · David Hoang
-  - [Why Designers Can No Longer Trust the Design Process (Hatch Conference talk)](https://www.youtube.com/watch?v=4u94juYwLLM) · Jenny Wen
-  - [What 10 Dieter Rams Products Reveal About the Principles of Good Design](http://www.fastcodesign.com/3047450/what-10-dieter-rams-products-reveal-about-the-principles-of-good-design) · unknown
-  - [Levels of design craft](https://medium.com/rosenfeld-media/levels-of-design-craft-5c0526c9dea8) · Uday Gajendar
-  - [Now is a great time to revisit your design principles](https://mailchi.mp/2b900d4b2200/open-registration-20216166) · unknown
-  - [The Business Value Framework for Designers (talk)](https://www.youtube.com/watch?v=BYhZxkLSSRQ) · Patrick Hertzog
-  - [taste.md](https://pablostanley.substack.com/p/tastemd) · Pablo Stanley
-  - [The Math Behind Nesting Rounded Corners](https://cloudfour.com/thinks/the-math-behind-nesting-rounded-corners/) · Paul Hebert
-  - [Advanced Icon Design: Dots](https://minoraxis.medium.com/advanced-icon-design-dots-590cf96bf279) · Helena Zhang
-  - [Taste](https://www.doc.cc/articles/taste) · DOC
-  - [Why do users prefer certain design? Insights from the landscape theory](https://www.doc.cc/articles/landscape-theory) · DOC
+  - [Decentralizing quality](https://matthewstrom.com/writing/decentralizing-quality/)
+  - [Dieter Rams avoids computers. His ten rules still fit designing for AI.](https://uxdesign.cc/dieter-rams-avoids-computers-his-ten-rules-still-fit-designing-for-ai-499229fd049e)
+  - [AI or No AI, Taste Is Not a Design Methodology](https://aiforux.substack.com/p/ai-or-no-ai-taste-is-not-a-design)
+  - [What is design accountable for in a product company?](https://uxdesign.cc/what-is-design-accountable-for-in-a-product-company-e13a483a3d8d)
+  - [Optical Effects in User Interfaces (for True Nerds)](https://medium.muz.li/optical-effects-9fca82b4cd9a)
+  - [Notes on visual design](https://anthonyhobday.com/blog/20260411)
+  - [Tiny Wins](http://joelcalifa.com/blog/tiny-wins/)
+  - [Good designers don't make good design](https://blog.prototypr.io/good-designers-dont-make-good-design-be338b5b7f10)
+  - [Creating Etsy's Design Principles](https://medium.com/etsy-design/creating-etsys-design-principles-4faf31914be3)
+  - [The Aesthetic-Usability Effect](https://www.nngroup.com/articles/aesthetic-usability-effect/)
+  - [Marking Required Fields in Forms](https://www.nngroup.com/articles/required-fields/)
+  - [Why is quality so rare?](https://linear.app/blog/why-is-quality-so-rare)
+  - [The Vegas Buffet Paradox](https://www.rishidean.com/the-vegas-buffet-paradox/)
+  - [Designing Depth](https://rauno.me/craft/depth)
+  - [Google and the Resurgence of Italian Design](https://blog.prototypr.io/google-and-the-resurgence-of-italian-design-e9234cf3d073)
+  - [Dieter Rams' 10 Principles for Good Design](https://www.3pillarglobal.com/insights/dieter-rams-10-principles-good-design)
+  - [The art of prototyping](https://www.proofofconcept.pub/p/the-art-of-prototyping)
+  - [Why do we round corners?](https://uxdesign.cc/why-do-we-round-corners-5145a90da6ed)
+  - [Of course you can measure design quality](https://www.petermerholz.com/newsletter/of-course-you-can-measure-design-quality/)
+  - [The role of taste in design](https://cennydd.com/writing/the-role-of-taste-in-design)
+  - [Good design](https://www.vitsoe.com/us/about/good-design)
+  - [Beliefs about quality I want to disprove](https://anthonyhobday.com/blog/20240428.html)
+  - [Questions for an interface design critique](https://anthonyhobday.com/blog/20230207.html)
+  - [Molly guard in reverse](https://unsung.aresluna.org/molly-guard-in-reverse/)
+  - [The age of average](https://www.alexmurrell.co.uk/articles/the-age-of-average)
+  - [The typography of dates, times, & filenames](https://designdebt.club/the-typography-of-dates-times-filenames/)
+  - [The Cost of Craft](https://gk3fyi.substack.com/p/the-cost-of-craft)
+  - [UI Density](https://matthewstrom.com/writing/ui-density/)
+  - [Is it good design, or does it just look good?](https://uxdesign.cc/is-it-good-design-or-does-it-just-look-good-e6c5d175627f)
+  - [Prioritizing Design Critique, Part 2](https://www.uxmatters.com/mt/archives/2019/08/prioritizing-design-critique-part-2.php)
+  - [The Quality Cliff](https://www.wanderingwonderingstar.com/p/the-quality-cliff)
+  - [Five Indispensable Skills for UX Mastery](http://www.uie.com/articles/indispensable_skills)
+  - [Details That Make Interfaces Feel Better](https://jakub.kr/writing/details-that-make-interfaces-feel-better)
+  - [Craft, Stewardship, & Choosing Your Own Destiny in a New Era of Design](https://chadsnewsletter.substack.com/p/craft-stewardship-and-choosing-your)
+  - [X to Close](https://medium.com/re-form/x-to-close-417936dfc0dc)
+  - [Part 2: Regenerating beauty in the age of AI](https://udanium.substack.com/p/part-2-regenerating-beauty-in-the)
+  - [Beyond "done": prioritizing quality in product experiences](https://uxdesign.cc/beyond-done-prioritizing-quality-in-product-experiences-99f816ded79e)
+  - [How designers can use unit testing to build resilient and happy design systems](http://product.voxmedia.com/2016/4/20/11458814/how-designers-can-use-unit-testing-to-build-resilient-and-happy-design-systems)
+  - [Training design senses](https://www.proofofconcept.pub/p/training-design-senses)
+  - [Craft](https://www.doc.cc/articles/craft)
+  - [The polish paradox](https://matthewstrom.com/writing/the-polish-paradox/)
+  - [Stop talking about taste](https://somedesigners.substack.com/p/stop-talking-about-taste)
+  - [Forget about the Golden Ratio and let's talk about Order vs Complexity](https://blog.prototypr.io/forget-about-the-golden-ratio-and-lets-talk-about-order-vs-complexity-23e1edc6a96b)
+  - [The Poop in the Ice Cream](http://www.helloerik.com/the-poop-in-the-ice-cream)
+  - [Signals of interface quality](https://www.proofofconcept.pub/p/signals-of-interface-quality)
+  - [Design Quality Components](https://medium.com/tap-to-dismiss/design-quality-components-a86ec8691fd2)
+  - [Design detail: crafting better shadows for interaction](https://uxdesign.cc/design-detail-crafting-better-shadows-for-interaction-b94796a29664)
+  - [Stop talking about "quality" (Design Dept. newsletter)](https://mailchi.mp/cbf4013f9e46/stop-waiting-for-others-to-translate-design-20205326)
+  - [Craft is mindset, quality is the output (LinkedIn post)](https://www.linkedin.com/posts/karrisaarinen_what-i-talked-about-at-stripe-sessions-activity-7189745129660780544-xdka/)
+  - [Notes on software quality](https://anthonyhobday.com/blog/20260410)
+  - [Craft: thoughts on elevating product quality](https://paulstamatiou.com/craft/)
+  - [The Making of Cursor's Icons](https://www.minoradventures.co/blog/the-making-of-cursors-icons)
+  - [Prioritizing Design Critique, Part 1](https://www.uxmatters.com/mt/archives/2019/07/prioritizing-design-critique-part-1.php)
+  - [I set out to create pixel perfect icons](https://blog.ginetta.net/i-set-out-to-create-pixel-perfect-icons-heres-what-i-discovered-along-the-way-4e46378932df)
+  - [Microinteractions in User Experience](https://www.nngroup.com/articles/microinteractions/)
+  - [Dieter Rams: 10 Timeless Commandments for Good Design](https://www.interaction-design.org/literature/article/dieter-rams-10-timeless-commandments-for-good-design)
+  - [What is "good design," anyway?](https://www.petermerholz.com/blog/what-is-good-design-anyway-its-crucial-for-design-orgs-to-define-quality/)
+  - [Principles of Product Design](http://bokardo.com/principles-of-product-design/)
+  - [Are bad designers hiding behind the term "UX"?](https://uxdesign.cc/are-bad-designers-hiding-behind-the-term-ux-c3e30f0a4778)
+  - [Craft in design: what it is and why it matters](https://slack.design/articles/craft-in-design-what-it-is-why-it-matters/)
+  - [How I review design work](https://uxdesign.cc/how-i-review-design-work-6323a06a4932)
+  - [Great software design looks underwhelming](https://www.seangoedecke.com/great-software-design/)
+  - [The craft we forgot](https://udanium.substack.com/p/the-craft-we-forgot)
+  - [The UX battle of 2023: craft vs. process](https://uxdesign.cc/the-ux-battle-of-2023-craft-vs-process-f426a9507ce0)
+  - [A design reset (part I)](https://linear.app/blog/a-design-reset)
+  - [Improving design quality in a fast growth company](https://medium.com/@MarcoSuarez/improving-design-quality-in-a-fast-growth-company-69dbb3318f85)
+  - [Improving the Typography of the iOS clock](https://pimpmytype.com/ios-clock/)
+  - [The obsession over craft](https://www.proofofconcept.pub/p/the-obsession-over-craft)
+  - [Why Designers Can No Longer Trust the Design Process (Hatch Conference talk)](https://www.youtube.com/watch?v=4u94juYwLLM)
+  - [What 10 Dieter Rams Products Reveal About the Principles of Good Design](http://www.fastcodesign.com/3047450/what-10-dieter-rams-products-reveal-about-the-principles-of-good-design)
+  - [Levels of design craft](https://medium.com/rosenfeld-media/levels-of-design-craft-5c0526c9dea8)
+  - [Now is a great time to revisit your design principles](https://mailchi.mp/2b900d4b2200/open-registration-20216166)
+  - [The Business Value Framework for Designers (talk)](https://www.youtube.com/watch?v=BYhZxkLSSRQ)
+  - [taste.md](https://pablostanley.substack.com/p/tastemd)
+  - [The Math Behind Nesting Rounded Corners](https://cloudfour.com/thinks/the-math-behind-nesting-rounded-corners/)
+  - [Advanced Icon Design: Dots](https://minoraxis.medium.com/advanced-icon-design-dots-590cf96bf279)
+  - [Taste](https://www.doc.cc/articles/taste)
+  - [Why do users prefer certain design? Insights from the landscape theory](https://www.doc.cc/articles/landscape-theory)
 - Reading on typography · each article's own; ideas only, rewritten · shaped: type
-  - [The typography of dates, times, & filenames](https://designdebt.club/the-typography-of-dates-times-filenames/) · Dale de Silva
-  - [The essential guide to matching icons with typefaces](https://blog.streamlinehq.com/choosing-the-perfect-icons-for-your-typeface/) · unknown
-  - [Uniwidth typefaces for interface design](https://uxdesign.cc/uniwidth-typefaces-for-interface-design-b6e8078dc0f7) · Lisa Staudinger
-  - [The Magic Polygon: How to define type sizes, widths and spaces](https://www.fontshop.com/content/magic-polygon) · Ferdinand Ulrich
-  - [Sources for free and paid quality fonts for web and app design](https://pimpmytype.com/free-quality-fonts/) · Oliver Schöndorfer
-  - [Why is Vertical Rhythm an Important Typography Practice?](https://zellwk.com/blog/why-vertical-rhythms/) · Zell Liew
-  - [The New Wave of Indian Type](https://design.google/library/new-wave-indian-type-design/) · Google Fonts
-  - [How the Web Became Unreadable](https://www.wired.com/2016/10/how-the-web-became-unreadable/) · Kevin Marks
-  - [How I Choose Typefaces](https://danmall.com/posts/how-i-choose-typefaces/) · Dan Mall
-  - [8-Point Grid: Typography On The Web](https://medium.freecodecamp.org/8-point-grid-typography-on-the-web-be5dc97db6bc) · Elliot Dahl
-  - [FontCrafter](https://arcade.pirillo.com/fontcrafter.html) · Chris Pirillo
-  - [Hershey Noailles](http://hershey-noailles.luuse.io/www/) · unknown
-  - [Fontastic Space](https://fontastic.space/) · unknown
-  - [Font Matrix – See & Pair Typefaces Like Never Before](https://pimpmytype.com/font-matrix/) · Oliver Schöndorfer, Pimp my Type
-  - [Getting Started with Typeface Design](https://jonathanhoefler.com/articles/getting-started-with-typeface-design) · Jonathan Hoefler
-  - [A short history of body copy sizes on the Web](https://fvsch.com/body-copy-sizes) · Florens Verschelde
-  - [The typographic scale](http://spencermortensen.com/articles/typographic-scale/) · Spencer Mortensen
-  - [The 3 secrets to Font Pairing](https://maketypework.com/the-3-secrets-to-font-pairing/) · Jake, Make Type Work
-  - [All you need is 5 fonts](https://betterwebtype.com/all-you-need-is-5-fonts/) · Matej Latin
-  - [System fonts don't have to be ugly](https://iainbean.com/posts/2021/system-fonts-dont-have-to-be-ugly/) · Iain Bean
-  - [Improving the Typography of the iOS clock](https://pimpmytype.com/ios-clock/) · Oliver Schöndorfer, Pimp my Type
-  - [Using emoji on the web](https://fullystacked.net/posts/using-emoji-on-the-web/) · unknown
-  - [Icon transcendence: customizing icons to complement fonts](https://evilmartians.com/chronicles/icon-transcendence-customizing-icons-to-complement-fonts) · unknown
-  - [Typography for User Interfaces](https://viljamis.com/2016/typography-for-user-interfaces/) · Viljami Salminen
-  - [Choosing Fonts for Your Data Visualization](https://medium.com/nightingale/choosing-a-font-for-your-data-visualization-2ed37afea637) · unknown
-  - [8 micro tips for remarkably better typography](https://betterwebtype.com/8-tips-for-remarkably-better-typography/) · Matej Latin
-  - [8 more micro tips for remarkably better typography](https://betterwebtype.com/8-more-tips-for-remarkably-better-typography/) · Matej Latin
-  - [Alternatives to Using Pure Black (#000000) for Text and Backgrounds](https://uxplanet.org/alternatives-to-using-pure-black-000000-for-text-and-backgrounds-54ef0e733cdb) · Dmitry Sergushkin
-  - [Readability: The Optimal Line Length](https://baymard.com/blog/line-length-readability) · unknown
-  - [Font size is useless; let's fix it](https://tonsky.me/blog/font-size/) · Nikita Prokopov
-  - [To choose the right typeface, look at its x-height](https://blog.prototypr.io/to-choose-the-right-typeface-look-at-its-x-height-instead-d5ef0967d09c) · Ricardo Magalhães
-  - [Ligatures in programming fonts: hell no](https://practicaltypography.com/ligatures-in-programming-fonts-hell-no.html) · Matthew Butterick
-  - [Optical vs. Mathematical Alignment](https://pangrampangram.com/blogs/journal/optical-vs-mathematical-alignment) · Edde Desjardins
+  - [The typography of dates, times, & filenames](https://designdebt.club/the-typography-of-dates-times-filenames/)
+  - [The essential guide to matching icons with typefaces](https://blog.streamlinehq.com/choosing-the-perfect-icons-for-your-typeface/)
+  - [Uniwidth typefaces for interface design](https://uxdesign.cc/uniwidth-typefaces-for-interface-design-b6e8078dc0f7)
+  - [The Magic Polygon: How to define type sizes, widths and spaces](https://www.fontshop.com/content/magic-polygon)
+  - [Sources for free and paid quality fonts for web and app design](https://pimpmytype.com/free-quality-fonts/)
+  - [Why is Vertical Rhythm an Important Typography Practice?](https://zellwk.com/blog/why-vertical-rhythms/)
+  - [The New Wave of Indian Type](https://design.google/library/new-wave-indian-type-design/)
+  - [How the Web Became Unreadable](https://www.wired.com/2016/10/how-the-web-became-unreadable/)
+  - [How I Choose Typefaces](https://danmall.com/posts/how-i-choose-typefaces/)
+  - [8-Point Grid: Typography On The Web](https://medium.freecodecamp.org/8-point-grid-typography-on-the-web-be5dc97db6bc)
+  - [FontCrafter](https://arcade.pirillo.com/fontcrafter.html)
+  - [Hershey Noailles](http://hershey-noailles.luuse.io/www/)
+  - [Fontastic Space](https://fontastic.space/)
+  - [Font Matrix – See & Pair Typefaces Like Never Before](https://pimpmytype.com/font-matrix/)
+  - [Getting Started with Typeface Design](https://jonathanhoefler.com/articles/getting-started-with-typeface-design)
+  - [A short history of body copy sizes on the Web](https://fvsch.com/body-copy-sizes)
+  - [The typographic scale](http://spencermortensen.com/articles/typographic-scale/)
+  - [The 3 secrets to Font Pairing](https://maketypework.com/the-3-secrets-to-font-pairing/)
+  - [All you need is 5 fonts](https://betterwebtype.com/all-you-need-is-5-fonts/)
+  - [System fonts don't have to be ugly](https://iainbean.com/posts/2021/system-fonts-dont-have-to-be-ugly/)
+  - [Improving the Typography of the iOS clock](https://pimpmytype.com/ios-clock/)
+  - [Using emoji on the web](https://fullystacked.net/posts/using-emoji-on-the-web/)
+  - [Icon transcendence: customizing icons to complement fonts](https://evilmartians.com/chronicles/icon-transcendence-customizing-icons-to-complement-fonts)
+  - [Typography for User Interfaces](https://viljamis.com/2016/typography-for-user-interfaces/)
+  - [Choosing Fonts for Your Data Visualization](https://medium.com/nightingale/choosing-a-font-for-your-data-visualization-2ed37afea637)
+  - [8 micro tips for remarkably better typography](https://betterwebtype.com/8-tips-for-remarkably-better-typography/)
+  - [8 more micro tips for remarkably better typography](https://betterwebtype.com/8-more-tips-for-remarkably-better-typography/)
+  - [Alternatives to Using Pure Black (#000000) for Text and Backgrounds](https://uxplanet.org/alternatives-to-using-pure-black-000000-for-text-and-backgrounds-54ef0e733cdb)
+  - [Readability: The Optimal Line Length](https://baymard.com/blog/line-length-readability)
+  - [Font size is useless; let's fix it](https://tonsky.me/blog/font-size/)
+  - [To choose the right typeface, look at its x-height](https://blog.prototypr.io/to-choose-the-right-typeface-look-at-its-x-height-instead-d5ef0967d09c)
+  - [Ligatures in programming fonts: hell no](https://practicaltypography.com/ligatures-in-programming-fonts-hell-no.html)
+  - [Optical vs. Mathematical Alignment](https://pangrampangram.com/blogs/journal/optical-vs-mathematical-alignment)
 - [Taste Skill (Leonxlnx)](https://github.com/Leonxlnx/taste-skill) · MIT · shaped: a11y, brand, copy, stance
 - [Web Interface Guidelines (Vercel)](https://github.com/vercel-labs/web-interface-guidelines) · MIT · shaped: colour, layout

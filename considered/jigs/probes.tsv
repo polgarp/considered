@@ -34,3 +34,7 @@ overscroll	layout-03	present	overscroll-behavior	overlay scroll contained	source
 oklch	system-01	present	oklch\(	perceptual ramps	source
 alphatint	system-01	absent	rgba\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*,\s*0?\.[0-9]+\s*\)	tints made with opacity (read hits: shadows and scrims are fine)	source
 announce	copy-17	absent	\b(please note|simply|just click|successfully)\b	words that only announce	text
+ai-label	ux-16	present	\b(draft(ed)? by|suggested|generated|assistant)\b	generated content labelled in words	text
+null-link	copy-02	absent	href="#"	links to nowhere	source
+short-screen	layout-03	present	@media[^{]*(max-height|height\s*<|orientation:\s*landscape)	rule for short screens	source
+raw-gap	system-01	absent	(?<![\w-])(?:gap|margin|padding)(?:-[a-z-]+)?\s*:[^;{}]*(?<![\w.-])(?:[4-9]|\d{2,})px	spacing typed past the scale	source

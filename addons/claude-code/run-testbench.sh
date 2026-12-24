@@ -1,8 +1,8 @@
 #!/bin/bash
-# One testbench variant: run each brief's test cut cleanly, in parallel.
+# One testbench variant: run each brief's cut cleanly, in parallel.
 #   run-testbench.sh <skill-dir|none> <out-variant-dir> <model> <brief-name>...
 # e.g. run-testbench.sh none runs/bare opus landing-persuade app-operate brand-site
-# CUT picks the kind of cut: test-cut (default), flow-cut, or refine-cut (each brief then
+# CUT picks the kind of cut: page-cut (default), test-cut, flow-cut, or refine-cut (each brief then
 # needs a starting page in testbench/fixtures/<brief>.html, seeded into the run as cut.html).
 set -euo pipefail
 # The body is one function, parsed whole before it runs, and the last line exits, so
@@ -12,7 +12,7 @@ main() {
   TB="$HERE/../../considered/workshop/testbench"
   [ $# -ge 4 ] || { echo "usage: run-testbench.sh <skill-dir|none> <out-dir> <model> <brief>..." >&2; exit 2; }
   SKILL="$1"; OUT="$2"; MODEL="$3"; shift 3
-  CUT="${CUT:-test-cut}"
+  CUT="${CUT:-page-cut}"
   [[ "$CUT" =~ ^[a-z]+-cut$ ]] || { echo "CUT must be a cut name like flow-cut" >&2; exit 2; }
   [ -f "$TB/$CUT.md" ] || { echo "no cut spec: $TB/$CUT.md" >&2; exit 2; }
   for brief in "$@"; do

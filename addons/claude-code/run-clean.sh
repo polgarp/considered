@@ -48,7 +48,7 @@ main() {
   SHOT="$HERE/screenshot.sh"
   PROMPT="$PROMPT
 
-  To look at what you built, render it with: \`$SHOT <file.html> <width> <out.png>\` (e.g. widths 1240 and 390), run from the folder that holds the file, then read the PNG. Widths under 520 render inside a frame of that width on a grey page: the grey is not part of your design."
+  To look at what you built, render it with: \`$SHOT <file.html> <width> <out.png> [height]\` (e.g. widths 1240 and 390; the height is 1400 unless you give one), run from the folder that holds the file, then read the PNG. Widths under 520 render inside a frame of that width on a grey page: the grey is not part of your design."
 
   cd "$WORK/files"
   set +e

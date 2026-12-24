@@ -83,6 +83,7 @@ class TestWorksList(unittest.TestCase):
     def test_a_source_lists_its_works(self):
         src = {"reading": "# Source: Reading on colour\nType: own-note · URL: · Version: 2026-12 · License: various · Ingested: 2026-12-22\n\n## Works\n- Color Spaces · Bartosz Ciechanowski · https://ciechanow.ski/color-spaces/\n- Flexoki · Steph Ango · https://stephango.com/flexoki\n\n## Notes\nnot listed\n"}
         out = credits.render(history("colour-10 · add · reading · 2026-12-22 · a\n", src))
-        self.assertIn("  - [Color Spaces](https://ciechanow.ski/color-spaces/) · Bartosz Ciechanowski", out)
-        self.assertIn("  - [Flexoki](https://stephango.com/flexoki) · Steph Ango", out)
+        self.assertIn("  - [Color Spaces](https://ciechanow.ski/color-spaces/)\n", out)
+        self.assertNotIn("Bartosz", out)
+        self.assertNotIn("Steph Ango", out)
         self.assertNotIn("not listed", out)

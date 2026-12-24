@@ -2,7 +2,7 @@
 
 Agentic design skills go stale with new model capabilities and don't work together well with other skills. They don't work as a system.
 
-Considered is an evolving design framework for AI agents to make systematic decisions. One skill includes the process (the **workshop**) and the guidance to be applied (**jigs**). Choices trace to a clear rationale, kept in a per-project **record**. To learn and improve, it absorbs other design skills via **ingestion**: blind tests new guidelines to either reject or keep.
+Considered is an evolving design framework for AI agents to make systematic decisions. One skill includes the process (the **workshop**) and the guidance to be applied (**jigs**). Choices trace to a clear rationale, kept in a per-project **record**. To learn and improve, it **ingests** other design skills: new guidance is tested blind, then kept or rejected.
 
 ## Install
 

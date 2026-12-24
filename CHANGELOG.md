@@ -140,3 +140,19 @@ Workshop versions and migration notes. Only the workshop is versioned; jigs have
 ## 1.4.2
 - make triggers motion ten times quickly as well as slowed. Jigs: motion-09 and motion-11 released from hold; motion-10 reframed.
 - Migration: none.
+
+## 1.5.0
+- SKILL.md: "Handing over": the work first; say only what needs the owner; reasons go in the record; a habit avoided isn't news.
+- Record: Success as checkable statements; a decision may name its `given:`; Trusted solutions; keep it skimmable for people. judge checks Success first, flags decisions whose given no longer holds, and asks whether a twice-broken decision is itself wrong.
+- frame and make cover AI features (what the AI does, what a wrong answer costs; build its wrong, partial, empty and slow output). make hides every paragraph before handing over.
+- Doctrine (owner): the persona wins over the maker's mark; size the process by how hard a choice is to undo; give agents checks, questions or examples.
+- Jigs: ux-15, ux-16, ux-17 (AI features); copy-02 Check. New testbench brief `app-operate-ai`. Credits show each work as its linked title.
+- Migration: records add Success statements, givens and Trusted solutions when next touched.
+
+## 1.6.0
+- Testbench: the page cut (`page-cut.md`), a whole page at real length, is the runner's new default; `compare.py` shows page cuts at true size on desktop, phone and a phone on its side. New brief `app-overview` (an overview and a table of 46 rows). `CUT=test-cut` still makes the old panel, and earlier baselines compare only with test cuts. `screenshot.sh` takes a height.
+- direct: one spacing scale for every gap, from inside controls to between sections, and a line beside each token role saying what it is for. make lists what already exists before adding, and treats a gap the scale lacks as a missing step. judge searches the source for values that go round the tokens.
+- frame lists the questions people bring to a screen that gathers information; judge puts them to the result.
+- make and judge also render a phone on its side. Jigs: layout-03 (short screens) and system-01 (spacing steps even without a system) reframed.
+- Fixed: the record format's third decision sat under Trusted solutions.
+- Migration: none for jigs.

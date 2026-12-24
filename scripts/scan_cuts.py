@@ -79,7 +79,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("runs_dir", type=Path)
     ap.add_argument("--probes", type=Path, default=DEFAULT)
-    ap.add_argument("--kind", default="test-cut", help="test-cut, refine-cut or flow-cut")
+    ap.add_argument("--kind", default="test-cut", help="test-cut, refine-cut, flow-cut or page-cut")
     a = ap.parse_args(argv)
     for pid, r in scan(a.runs_dir, a.probes, a.kind).items():
         print(f"{pid:<14} {r['jig']:<10} want {r['want']:<7} ok {r['ok']}/{r['total']}  · {r['note']}")

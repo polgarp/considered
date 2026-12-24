@@ -1,9 +1,10 @@
 #!/bin/bash
 # Render an HTML file to PNG with headless Chrome. The only shell command clean runs may use,
 # so it refuses anything outside the run's working directory ($PWD).
-#   screenshot.sh <file.html> <width> <out.png>
+#   screenshot.sh <file.html> <width> <out.png> [height]   (height defaults to 1400)
 set -euo pipefail
-[ $# -eq 3 ] || { echo "usage: screenshot.sh <file.html> <width> <out.png>" >&2; exit 2; }
+[ $# -eq 3 ] || [ $# -eq 4 ] || { echo "usage: screenshot.sh <file.html> <width> <out.png> [height]" >&2; exit 2; }
+height="${4:-1400}"
 CHROME="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
 [ -x "$CHROME" ] || { echo "no Chrome at $CHROME (set CHROME)" >&2; exit 2; }
 
@@ -15,6 +16,7 @@ inside() {  # inside <path>: resolved path must sit under $root
 [[ "$1" == *.html ]] && [ -f "$1" ] && inside "$1" || { echo "input must be an existing .html inside $root" >&2; exit 2; }
 [[ "$3" == *.png ]] && inside "$3" || { echo "output must be a .png inside $root" >&2; exit 2; }
 [[ "$2" =~ ^[0-9]{3,4}$ ]] || { echo "width must be 3-4 digits" >&2; exit 2; }
+[[ "$height" =~ ^[0-9]{3,4}$ ]] || { echo "height must be 3-4 digits" >&2; exit 2; }
 
 out="$(cd "$(dirname "$3")" && pwd -P)/$(basename "$3")"
 server=""; profile="$(mktemp -d)"; site="$(mktemp -d)"
@@ -27,7 +29,7 @@ cp "$1" "$site/cut.html"
 # iframe of exactly that width on a grey page (the screenshot is wider; the frame is on the left).
 page="cut.html"; win="$2"
 if [ "$2" -lt 520 ]; then
-  printf '<!doctype html><body style="margin:0;background:#8a8a8a"><iframe src="cut.html" style="border:0;background:#fff;width:%spx;height:1400px;display:block"></iframe></body>' "$2" > "$site/frame.html"
+  printf '<!doctype html><body style="margin:0;background:#8a8a8a"><iframe src="cut.html" style="border:0;background:#fff;width:%spx;height:%spx;display:block"></iframe></body>' "$2" "$height" > "$site/frame.html"
   page="frame.html"; win=520
 fi
 # A free port can be taken between picking and binding it (parallel runs), so prove the
@@ -48,6 +50,6 @@ done
 [ -n "$server" ] || { echo "could not start a local server for the cut" >&2; exit 1; }
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --user-data-dir="$profile" \
   --proxy-server="127.0.0.1:9" --proxy-bypass-list="<-loopback>;127.0.0.1:$port;fonts.googleapis.com;fonts.gstatic.com" \
-  --window-size="$win",1400 --virtual-time-budget=3000 --screenshot="$out" \
+  --window-size="$win","$height" --virtual-time-budget=3000 --screenshot="$out" \
   "http://127.0.0.1:$port/$page" 2>/dev/null
 ls -la "$out" 2>/dev/null; kill $server 2>/dev/null; wait $server 2>/dev/null || true
